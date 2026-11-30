@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "entries": {
   "rtx-5090": [
    {
@@ -10258,7 +10258,26 @@
   ],
   "global_assumption": 0.55
  },
- "community": [],
+ "community": [
+  {
+   "id": "sub-caf229da137d",
+   "hw_id": "rtx-5070ti",
+   "hardware_other": "",
+   "memory_gb": 16.0,
+   "model": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+   "quant": "Q2_0",
+   "backend": "CUDA",
+   "pp_tps": 1852.614189,
+   "pp_n": 512,
+   "tg_tps": 68.456487,
+   "tg_n": 64,
+   "build": "b12760",
+   "os": "Windows",
+   "flash_attn": false,
+   "date": "2026-11-30",
+   "verified": false
+  }
+ ],
  "attribution": [
   {
    "name": "own measurements (llm-advisor, llama.cpp b11658)",
@@ -10293,6 +10312,6 @@
   "rows_used": 990,
   "hardware": 27,
   "points": 347,
-  "community": 0
+  "community": 1
  }
 }

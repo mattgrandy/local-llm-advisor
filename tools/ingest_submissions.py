@@ -38,7 +38,7 @@ def parse_issue_body(t):
         v = m.group(2).strip()
         if k: d[k] = '' if v == '_No response_' else v
     if 'flash_attn' in d: d['flash_attn'] = d['flash_attn'].lower() in ('yes', 'true', '1')
-    d['consent'] = 'Consent' in t and 'agree it may be published' in t
+    d['consent'] = 'Consent' in t and bool(re.search(r'agree (it|that these benchmark figures) may be published', t))
     return d
 
 def num(x):
