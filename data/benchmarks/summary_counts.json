@@ -1,17 +1,17 @@
 {
- "rows_total": 9743,
+ "rows_total": 10423,
  "dropped_dup_of_scoreboard": 425,
  "dropped_author_flagged_invalid": 2,
  "dropped_nonpositive": 0,
  "counts_by_source_raw": {
   "discussion-15013-scoreboard-tables": 112,
-  "discussion-15013-comments": 1406,
+  "discussion-15013-comments": 1408,
   "discussion-4167-scoreboard-tables": 108,
   "discussion-4167-comments": 259,
   "discussion-15021-scoreboard-tables": 46,
   "discussion-15021-comments": 451,
   "discussion-10879-scoreboard-tables": 234,
-  "discussion-10879-comments": 1476,
+  "discussion-10879-comments": 1480,
   "discussion-16578-body": 0,
   "discussion-16578-comments": 318,
   "discussion-23659-body": 28,
@@ -34,14 +34,14 @@
  },
  "counts_by_source_final": {
   "llamacpp-discussion-15013-scoreboard": 112,
-  "llamacpp-discussion-15013-comments": 1303,
+  "llamacpp-discussion-15013-comments": 1305,
   "llamacpp-discussion-4167-summary": 96,
   "llamacpp-discussion-4167-m2ultra-history": 12,
   "llamacpp-discussion-4167-comments": 172,
   "llamacpp-discussion-15021-scoreboard": 46,
   "llamacpp-discussion-15021-comments": 412,
   "llamacpp-discussion-10879-scoreboard": 234,
-  "llamacpp-discussion-10879-comments": 1278,
+  "llamacpp-discussion-10879-comments": 1282,
   "llamacpp-discussion-16578-comments": 318,
   "llamacpp-discussion-23659-body": 28,
   "llamacpp-benches-dgx-spark": 138,
@@ -61,31 +61,31 @@
  "notes": {
   "discussion-15013": {
    "title": "Performance of llama.cpp on Nvidia CUDA",
-   "comments_total": 238,
+   "comments_total": 239,
    "replies_included_in_comment_list": 106,
-   "top_level": 132,
-   "comments_with_bench_tables": 140
+   "top_level": 133,
+   "comments_with_bench_tables": 141
   },
   "discussion-4167": {
    "title": "Performance of llama.cpp on Apple Silicon M-series",
-   "comments_total": 281,
-   "replies_included_in_comment_list": 183,
+   "comments_total": 286,
+   "replies_included_in_comment_list": 188,
    "top_level": 98,
    "comments_with_bench_tables": 76
   },
   "discussion-15021": {
    "title": "Performance of llama.cpp on AMD ROCm (HIP)",
-   "comments_total": 219,
+   "comments_total": 220,
    "replies_included_in_comment_list": 140,
-   "top_level": 79,
+   "top_level": 80,
    "comments_with_bench_tables": 102
   },
   "discussion-10879": {
    "title": "Performance of llama.cpp with Vulkan",
-   "comments_total": 808,
+   "comments_total": 811,
    "replies_included_in_comment_list": 489,
-   "top_level": 319,
-   "comments_with_bench_tables": 401
+   "top_level": 322,
+   "comments_with_bench_tables": 402
   },
   "discussion-16578": {
    "title": "Performance of llama.cpp on NVIDIA DGX Spark",
@@ -142,19 +142,19 @@
    "license": "CC-BY-4.0"
   }
  },
- "rows_with_hw_id": 2328,
+ "rows_with_hw_id": 2545,
  "rows_device_unknown": 759,
- "generated": "2026-11-23 09:24 MST",
+ "generated": "2026-11-30 09:22 MST",
  "localscore": {
-  "rows": 1783,
-  "model_page_rows": 1773,
+  "rows": 1815,
+  "model_page_rows": 1805,
   "latest_rows": 10,
-  "hw_matched": 173,
-  "retrieved": "2026-11-16"
+  "hw_matched": 166,
+  "retrieved": "2026-11-30"
  },
  "pass2": {
-  "date": "2026-11-23",
-  "new_rows": 2450,
+  "date": "2026-11-30",
+  "new_rows": 3092,
   "by_source": {
    "llamacpp-discussion-15396": 942,
    "llamacpp-pr-16634": 26,
@@ -182,9 +182,10 @@
    "hf-steven0226-speculative-decoding-bench-rtx4090": 5,
    "hf-studioburnside-mlx-local-inference-benchmarks": 4,
    "hf-pgmharikrishnan-mlx-serve-local-llm-benchmarks-2026-10": 3,
-   "hf-tristanbes-m5-ultra-llm-bench": 17
+   "hf-tristanbes-m5-ultra-llm-bench": 17,
+   "hf-ggml-org-install-sh-benches": 642
   },
-  "hw_matched": 492,
+  "hw_matched": 716,
   "refilled_hw_id": 0,
   "notes": {
    "threads": {
@@ -348,7 +349,7 @@
    "steven": {
     "license": "cc-by-4.0",
     "url": "https://huggingface.co/datasets/steven0226/speculative-decoding-bench-rtx4090",
-    "hf_last_modified": "2026-07-24",
+    "hf_last_modified": "2026-11-26",
     "rows": 5
    },
    "mlx_apple": {
@@ -360,6 +361,13 @@
     "url": "https://huggingface.co/datasets/tristanbes/m5-ultra-llm-bench",
     "hf_last_modified": "2026-10-30",
     "rows": 17
+   },
+   "ggml_amd": {
+    "license": "none stated (official ggml-org data; numbers + attribution only)",
+    "url": "https://huggingface.co/buckets/ggml-org/install.sh-benches-data",
+    "blog": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "files": 327,
+    "rows": 642
    }
   }
  }

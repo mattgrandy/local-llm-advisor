@@ -51,6 +51,9 @@ ALIASES += [
     (r'glm[ -]?4\.7[ -]?flash', 'zai-org/GLM-4.7-Flash'), (r'gemma[ -]?4[ -]?e4b', 'google/gemma-4-E4B-it'),
     (r'laguna[ -]?xs[ -.]?2\.1', 'poolside/Laguna-XS-2.1'), (r'llama[ -]?3\.3[ -]?70b', 'meta-llama/Llama-3.3-70B-Instruct'),
     (r'^flint[ -]?40b', 'RecursiveSI/flint'), (r'^nanbeige[ -]?4\.3[ -]?33b', 'Nanbeige/Nanbeige4.3-33B'),
+    (r'^(thinkingmachines[_/ -])?inkling[ -]?2[ -]?mini', 'thinkingmachines/Inkling-2-Mini'),
+    (r'^(jetbrains[_/ -])?mellum[ -]?2\.1[ -]?12b[ -]?a2\.5b[ -]?instruct', 'JetBrains/Mellum2.1-12B-A2.5B-Instruct'),
+    (r'^(inclusionai[_/ -])?ling[ -]?3\.2[ -]?air', 'inclusionAI/Ling-3.2-air'),
 ]
 SITE = {m['id']: m for m in MODELS}
 # fine-tunes / spec-decode / pruned / re-quantised variants must NOT inherit the base model's identity
@@ -194,6 +197,7 @@ def main():
                      dict(name='witcheer/rtx-5090-benchmarks (Hugging Face, MIT)', url='https://huggingface.co/datasets/witcheer/rtx-5090-benchmarks'),
                      dict(name='iBlessi/rtx-5080-llm-throughput (Hugging Face, CC-BY-4.0)', url='https://huggingface.co/datasets/iBlessi/rtx-5080-llm-throughput'),
                      dict(name='steven0226/speculative-decoding-bench-rtx4090 (Hugging Face, CC-BY-4.0)', url='https://huggingface.co/datasets/steven0226/speculative-decoding-bench-rtx4090'),
+                     dict(name='llama.cpp x AMD benchmark dashboard (ggml-org/install.sh-benches-data on Hugging Face, llama.cpp maintainers with AMD)', url='https://huggingface.co/blog/ggml-org/llamacpp-amd-bench'),
                      dict(name='Hugging Face / GitHub open-licensed benchmark repos (see data/benchmarks/README.md)', url='')],
         counts=dict(rows_used=len(rows), hardware=len(entries), points=sum(len(v) for v in entries.values()), community=len(comm)))
     json.dump(out, open(f'{ROOT}/site/data/measured.json', 'w'), indent=1)

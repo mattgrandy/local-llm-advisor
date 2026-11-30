@@ -155,6 +155,36 @@
       "hw": "macbook-pro-m6-32gb",
       "model": "thinkingmachines/Inkling-2-Mini",
       "added": "2026-11-23"
+    },
+    {
+      "hw": "strix-halo-128gb",
+      "model": "inclusionAI/Ling-3.2-air",
+      "added": "2026-11-30"
+    },
+    {
+      "hw": "dgx-spark-128gb",
+      "model": "inclusionAI/Ling-3.2-air",
+      "added": "2026-11-30"
+    },
+    {
+      "hw": "macbook-pro-m5-max-128gb",
+      "model": "inclusionAI/Ling-3.2-air",
+      "added": "2026-11-30"
+    },
+    {
+      "hw": "rtx-4060ti-16gb",
+      "model": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "added": "2026-11-30"
+    },
+    {
+      "hw": "rtx-3060-12gb",
+      "model": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "added": "2026-11-30"
+    },
+    {
+      "hw": "mac-m4-16gb",
+      "model": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "added": "2026-11-30"
     }
   ]
 }

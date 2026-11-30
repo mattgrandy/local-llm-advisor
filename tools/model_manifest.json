@@ -440,6 +440,31 @@
       ],
       "vision": true,
       "active_source": "model card text: \"26.4B, 3.4B active\" and \"each extra pass through the looped layers adds about 1.0B effective active parameters. Since the model runs with three passes, there are 5.4B effective active parameters per token.\" 5.4B used because the looped layers' weights are read once per pass."
+    },
+    {
+      "id": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "name": "Mellum2.1 12B-A2.5B Instruct",
+      "gguf": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF",
+      "active_b": 2.5,
+      "moe": true,
+      "tags": [
+        "coding"
+      ],
+      "vision": false,
+      "active_source": "model card text: \"Number of Parameters: 12B total, 2.5B active\""
+    },
+    {
+      "id": "inclusionAI/Ling-3.2-air",
+      "name": "Ling-3.2-air 124B-A5.5B",
+      "gguf": "bartowski/Ling-3.2-air-GGUF",
+      "active_b": 5.5,
+      "moe": true,
+      "tags": [
+        "chat",
+        "coding"
+      ],
+      "vision": true,
+      "active_source": "model card text: \"Total 124B, Activated 5.5B\"; layers \"35 KDA + 7 Gated MLA (5:1)\""
     }
   ]
 }

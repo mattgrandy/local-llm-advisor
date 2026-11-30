@@ -54,6 +54,13 @@ def kv_from_config(c):
             per = t["hidden_size"] * t["conv_L_cache"] * 4
             lin_layers, lin_bytes = nconv, nconv * per
             lin_note = "Short-convolution (LFM2/LFM3) layers keep a tiny fixed-size state (does not grow with context); computed from config.json hidden_size and conv_L_cache."
+    elif t.get("model_type") == "bailing_hybrid" and t.get("layer_group_size"):  # Ling 3.x hybrid-linear: one Gated MLA layer per group of layer_group_size, the rest are KDA (Kimi Delta Attention)
+        g = t["layer_group_size"]; full, swa = L // g, 0; nlin = L - full
+        nh, dh, kc = t["num_attention_heads"], t["head_dim"], t.get("short_conv_kernel_size") or 4
+        per = nh * dh * dh * 4 + 3 * nh * dh * (kc - 1) * 4  # f32 delta-rule state (heads x head_dim^2) + q/k/v short-conv state
+        lin_layers, lin_bytes = nlin, nlin * per
+        lin_note = (f"KDA (Kimi Delta Attention) linear layers keep a fixed-size f32 state (does not grow with context); {nlin} KDA + {full} MLA layers "
+                    f"(one MLA layer per {g}, matching the model card's 5:1 layout); computed from config.json num_attention_heads, head_dim, short_conv_kernel_size.")
     elif t.get("loop_config") and t.get("local_layer_ids") is not None:  # looped transformer (Inkling 2 inkling2_loop): layers core_start..core_end-1 run num_passes times, each pass with its own KV cache
         lc = t["loop_config"]; local = set(t["local_layer_ids"])
         passes = [lc["num_passes"] if lc["core_start"] <= i < lc["core_end"] else 1 for i in range(L)]

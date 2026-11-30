@@ -34,7 +34,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -610,7 +610,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -633,7 +633,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -656,7 +656,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Nemotron 3 Nano 30B-A3B",
@@ -1387,7 +1387,7 @@
      "CUDA"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-13"
+    "latest": "2026-11-28"
    },
    {
     "model": "GLM-4.5-Air",
@@ -2043,7 +2043,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -2066,7 +2066,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -2089,7 +2089,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "rtx-4090": [
@@ -2129,7 +2129,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -2606,7 +2606,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -2629,7 +2629,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -2652,7 +2652,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.1 8B",
@@ -2793,7 +2793,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -3100,7 +3100,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -3123,7 +3123,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -3146,7 +3146,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "qwen2.5-14b",
@@ -3336,7 +3336,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -3638,7 +3638,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -3661,7 +3661,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -3684,7 +3684,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "rtx-3090": [
@@ -3725,7 +3725,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -4202,7 +4202,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -4225,7 +4225,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -4248,7 +4248,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "rtx-5070": [
@@ -4275,7 +4275,7 @@
      "CUDA"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-13"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -4473,7 +4473,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -4496,7 +4496,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -4519,7 +4519,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "rtx-5060ti-16": [
@@ -4546,7 +4546,7 @@
      "CUDA"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-13"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -4844,7 +4844,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -4867,7 +4867,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -4890,7 +4890,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "rtx-3060-12": [
@@ -4921,7 +4921,7 @@
      "CUDA"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-13"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -5119,7 +5119,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -5128,27 +5128,21 @@
     "params_b": 14.77,
     "active_b": null,
     "moe": false,
-    "tg": 16.59,
-    "pp": 747.3,
-    "n": 5,
-    "tg_min": 15.79,
+    "tg": 25.14,
+    "pp": 761.3,
+    "n": 1,
+    "tg_min": 25.14,
     "tg_max": 25.14,
     "sources": [
-     {
-      "id": "localscore-latest-runs",
-      "url": "https://www.localscore.ai/latest"
-     },
      {
       "id": "localscore-model-pages",
       "url": "https://www.localscore.ai/model/2"
      }
     ],
     "size_gb": null,
-    "backends": [
-     "llamafile"
-    ],
+    "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -5171,7 +5165,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "dgx-spark": [
@@ -5211,7 +5205,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "nemotron_h_moe 31B.A3.5B",
@@ -5627,7 +5621,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -5650,7 +5644,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -5673,7 +5667,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "strix-halo": [
@@ -5713,7 +5707,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-03"
+    "latest": "2026-11-28"
    },
    {
     "model": "qwen35moe 122B.A10B",
@@ -5777,23 +5771,28 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 14.37,
-    "pp": null,
-    "n": 1,
+    "tg": 15.5,
+    "pp": 369.9,
+    "n": 5,
     "tg_min": 14.37,
-    "tg_max": 14.37,
+    "tg_max": 16.89,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
       "url": "https://huggingface.co/datasets/axjns/strix-halo-inference-bench"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": 13.58,
+    "size_gb": 13.57,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-08-17"
+    "latest": "2026-11-28"
    },
    {
     "model": "Qwen3.6 27B",
@@ -5803,22 +5802,27 @@
     "active_b": null,
     "moe": false,
     "tg": 13.36,
-    "pp": null,
-    "n": 1,
-    "tg_min": 13.36,
-    "tg_max": 13.36,
+    "pp": 384.3,
+    "n": 9,
+    "tg_min": 12.54,
+    "tg_max": 13.7,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
       "url": "https://huggingface.co/datasets/axjns/strix-halo-inference-bench"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": 15.79,
+    "size_gb": 15.85,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-08-17"
+    "latest": "2026-11-28"
    },
    {
     "model": "Qwen3.6 27B",
@@ -5827,23 +5831,28 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 11.01,
-    "pp": null,
-    "n": 1,
+    "tg": 11.24,
+    "pp": 359.6,
+    "n": 5,
     "tg_min": 11.01,
-    "tg_max": 11.01,
+    "tg_max": 11.57,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
       "url": "https://huggingface.co/datasets/axjns/strix-halo-inference-bench"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": 19.51,
+    "size_gb": 19.5,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-08-17"
+    "latest": "2026-11-28"
    },
    {
     "model": "Qwen3.6 27B",
@@ -5852,23 +5861,28 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 9.48,
-    "pp": null,
-    "n": 1,
+    "tg": 9.77,
+    "pp": 339.1,
+    "n": 3,
     "tg_min": 9.48,
-    "tg_max": 9.48,
+    "tg_max": 9.82,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
       "url": "https://huggingface.co/datasets/axjns/strix-halo-inference-bench"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": 22.53,
+    "size_gb": 22.52,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-08-17"
+    "latest": "2026-11-28"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -5877,23 +5891,28 @@
     "params_b": 35.95,
     "active_b": 3,
     "moe": true,
-    "tg": 53.47,
-    "pp": null,
-    "n": 1,
-    "tg_min": 53.47,
+    "tg": 50.23,
+    "pp": 1486.5,
+    "n": 3,
+    "tg_min": 49.74,
     "tg_max": 53.47,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
       "url": "https://huggingface.co/datasets/axjns/strix-halo-inference-bench"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": 36.9,
+    "size_gb": 36.89,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-08-17"
+    "latest": "2026-11-28"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -5902,10 +5921,10 @@
     "params_b": 35.95,
     "active_b": 3,
     "moe": true,
-    "tg": 63.41,
-    "pp": 1106.0,
-    "n": 6,
-    "tg_min": 62.21,
+    "tg": 59.75,
+    "pp": 1653.7,
+    "n": 12,
+    "tg_min": 54.74,
     "tg_max": 81.3,
     "sources": [
      {
@@ -5915,14 +5934,19 @@
      {
       "id": "hf-axjns-strix-halo-inference-bench",
       "url": "https://huggingface.co/datasets/axjns/strix-halo-inference-bench"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": 22.13,
+    "size_gb": 21.7,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-10-03"
+    "latest": "2026-11-28"
    },
    {
     "model": "Qwen3.8 27B",
@@ -5931,23 +5955,28 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 11.88,
-    "pp": null,
-    "n": 1,
+    "tg": 13.14,
+    "pp": 399.2,
+    "n": 9,
     "tg_min": 11.88,
-    "tg_max": 11.88,
+    "tg_max": 13.95,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
       "url": "https://huggingface.co/datasets/axjns/strix-halo-inference-bench"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": 17.92,
+    "size_gb": 16.56,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-08-17"
+    "latest": "2026-11-28"
    },
    {
     "model": "cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-Q6_K",
@@ -5981,11 +6010,11 @@
     "params_b": 116.83,
     "active_b": 5.1,
     "moe": true,
-    "tg": 56.39,
-    "pp": 727.0,
-    "n": 2,
-    "tg_min": 55.57,
-    "tg_max": 57.2,
+    "tg": 55.07,
+    "pp": 900.9,
+    "n": 10,
+    "tg_min": 52.42,
+    "tg_max": 57.37,
     "sources": [
      {
       "id": "github-strix-halo-guide-BENCHMARKS",
@@ -5994,14 +6023,19 @@
      {
       "id": "hf-axjns-strix-halo-inference-bench",
       "url": "https://huggingface.co/datasets/axjns/strix-halo-inference-bench"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": 49.63,
+    "size_gb": 62.71,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-10-03"
+    "latest": "2026-11-28"
    },
    {
     "model": "ornith-1.0-35b-Q4_K_M",
@@ -6135,23 +6169,28 @@
     "params_b": 25.81,
     "active_b": 3.8,
     "moe": true,
-    "tg": 61.63,
-    "pp": 1287.0,
-    "n": 2,
-    "tg_min": 48.46,
+    "tg": 49.1,
+    "pp": 1587.0,
+    "n": 8,
+    "tg_min": 46.48,
     "tg_max": 74.8,
     "sources": [
      {
       "id": "github-strix-halo-guide-BENCHMARKS",
       "url": "https://github.com/hogeheer499-commits/strix-halo-guide/blob/main/BENCHMARKS.md"
+     },
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
      }
     ],
-    "size_gb": null,
+    "size_gb": 16.54,
     "backends": [
+     "ROCm",
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-10-03"
+    "latest": "2026-11-28"
    },
    {
     "model": "Nemotron 3 Super 120B-A12B",
@@ -6324,7 +6363,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -6347,7 +6386,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -6370,7 +6409,1407 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
+   },
+   {
+    "model": "Inkling 2 Mini",
+    "site_id": "thinkingmachines/Inkling-2-Mini",
+    "qclass": "F16",
+    "params_b": 26.39,
+    "active_b": 5.4,
+    "moe": true,
+    "tg": 15.25,
+    "pp": 521.5,
+    "n": 2,
+    "tg_min": 14.98,
+    "tg_max": 15.51,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 52.22,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Inkling 2 Mini",
+    "site_id": "thinkingmachines/Inkling-2-Mini",
+    "qclass": "Q4",
+    "params_b": 26.39,
+    "active_b": 5.4,
+    "moe": true,
+    "tg": 30.63,
+    "pp": 701.5,
+    "n": 2,
+    "tg_min": 29.63,
+    "tg_max": 31.63,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 17.62,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Inkling 2 Mini",
+    "site_id": "thinkingmachines/Inkling-2-Mini",
+    "qclass": "Q8",
+    "params_b": 26.39,
+    "active_b": 5.4,
+    "moe": true,
+    "tg": 25.67,
+    "pp": 606.7,
+    "n": 2,
+    "tg_min": 24.97,
+    "tg_max": 26.37,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 27.81,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "LFM3-Omni-2B",
+    "site_id": null,
+    "qclass": "F16",
+    "params_b": 1.73,
+    "active_b": null,
+    "moe": false,
+    "tg": 47.14,
+    "pp": 4410.3,
+    "n": 2,
+    "tg_min": 46.95,
+    "tg_max": 47.33,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 3.46,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "LFM3-Omni-2B",
+    "site_id": null,
+    "qclass": "Q4",
+    "params_b": 1.73,
+    "active_b": null,
+    "moe": false,
+    "tg": 154.18,
+    "pp": 6285.9,
+    "n": 4,
+    "tg_min": 149.25,
+    "tg_max": 159.3,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 1.07,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "LFM3-Omni-2B",
+    "site_id": null,
+    "qclass": "Q8",
+    "params_b": 1.73,
+    "active_b": null,
+    "moe": false,
+    "tg": 102.46,
+    "pp": 5908.9,
+    "n": 2,
+    "tg_min": 101.65,
+    "tg_max": 103.27,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 1.84,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.5-0.8B",
+    "site_id": null,
+    "qclass": "F16",
+    "params_b": 0.75,
+    "active_b": null,
+    "moe": false,
+    "tg": 104.38,
+    "pp": 9540.4,
+    "n": 2,
+    "tg_min": 103.95,
+    "tg_max": 104.8,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 1.5,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.5-0.8B",
+    "site_id": null,
+    "qclass": "Q3",
+    "params_b": 0.75,
+    "active_b": null,
+    "moe": false,
+    "tg": 240.53,
+    "pp": 10836.6,
+    "n": 4,
+    "tg_min": 234.13,
+    "tg_max": 247.18,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 0.45,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.5-0.8B",
+    "site_id": null,
+    "qclass": "Q4",
+    "params_b": 0.75,
+    "active_b": null,
+    "moe": false,
+    "tg": 224.8,
+    "pp": 11093.5,
+    "n": 8,
+    "tg_min": 219.74,
+    "tg_max": 229.73,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 0.51,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.5-0.8B",
+    "site_id": null,
+    "qclass": "Q5",
+    "params_b": 0.75,
+    "active_b": null,
+    "moe": false,
+    "tg": 212.37,
+    "pp": 10431.5,
+    "n": 4,
+    "tg_min": 209.08,
+    "tg_max": 216.07,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 0.57,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.5-0.8B",
+    "site_id": null,
+    "qclass": "Q6",
+    "params_b": 0.75,
+    "active_b": null,
+    "moe": false,
+    "tg": 201.66,
+    "pp": 10078.9,
+    "n": 2,
+    "tg_min": 200.29,
+    "tg_max": 203.03,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 0.62,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.5-0.8B",
+    "site_id": null,
+    "qclass": "Q8",
+    "params_b": 0.75,
+    "active_b": null,
+    "moe": false,
+    "tg": 175.3,
+    "pp": 11006.6,
+    "n": 2,
+    "tg_min": 174.09,
+    "tg_max": 176.51,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 0.81,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.6 27B",
+    "site_id": "Qwen/Qwen3.6-27B",
+    "qclass": "F16",
+    "params_b": 27.78,
+    "active_b": null,
+    "moe": false,
+    "tg": 4.12,
+    "pp": 408.4,
+    "n": 2,
+    "tg_min": 4.11,
+    "tg_max": 4.12,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 53.79,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.6 27B",
+    "site_id": "Qwen/Qwen3.6-27B",
+    "qclass": "Q8",
+    "params_b": 27.78,
+    "active_b": null,
+    "moe": false,
+    "tg": 7.9,
+    "pp": 387.6,
+    "n": 2,
+    "tg_min": 7.88,
+    "tg_max": 7.92,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 28.58,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.6 35B-A3B",
+    "site_id": "Qwen/Qwen3.6-35B-A3B",
+    "qclass": "F16",
+    "params_b": 35.95,
+    "active_b": 3,
+    "moe": true,
+    "tg": 22.52,
+    "pp": 632.0,
+    "n": 2,
+    "tg_min": 22.47,
+    "tg_max": 22.58,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 69.36,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.6 35B-A3B",
+    "site_id": "Qwen/Qwen3.6-35B-A3B",
+    "qclass": "Q3",
+    "params_b": 35.95,
+    "active_b": 3,
+    "moe": true,
+    "tg": 57.83,
+    "pp": 1704.8,
+    "n": 4,
+    "tg_min": 57.37,
+    "tg_max": 58.42,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 15.97,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.6 35B-A3B",
+    "site_id": "Qwen/Qwen3.6-35B-A3B",
+    "qclass": "Q5",
+    "params_b": 35.95,
+    "active_b": 3,
+    "moe": true,
+    "tg": 53.41,
+    "pp": 1639.4,
+    "n": 4,
+    "tg_min": 52.77,
+    "tg_max": 54.1,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 25.69,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.6 35B-A3B",
+    "site_id": "Qwen/Qwen3.6-35B-A3B",
+    "qclass": "Q6",
+    "params_b": 35.95,
+    "active_b": 3,
+    "moe": true,
+    "tg": 51.95,
+    "pp": 1517.5,
+    "n": 2,
+    "tg_min": 51.68,
+    "tg_max": 52.21,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 29.3,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.8 27B",
+    "site_id": "Qwen/Qwen3.8-27B",
+    "qclass": "F16",
+    "params_b": 27.78,
+    "active_b": null,
+    "moe": false,
+    "tg": 4.01,
+    "pp": 398.1,
+    "n": 2,
+    "tg_min": 4.01,
+    "tg_max": 4.02,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 54.64,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.8 27B",
+    "site_id": "Qwen/Qwen3.8-27B",
+    "qclass": "Q5",
+    "params_b": 27.78,
+    "active_b": null,
+    "moe": false,
+    "tg": 11.34,
+    "pp": 365.5,
+    "n": 4,
+    "tg_min": 11.0,
+    "tg_max": 11.69,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 19.31,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.8 27B",
+    "site_id": "Qwen/Qwen3.8-27B",
+    "qclass": "Q6",
+    "params_b": 27.78,
+    "active_b": null,
+    "moe": false,
+    "tg": 10.14,
+    "pp": 347.0,
+    "n": 2,
+    "tg_min": 10.12,
+    "tg_max": 10.17,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 21.97,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Qwen3.8 27B",
+    "site_id": "Qwen/Qwen3.8-27B",
+    "qclass": "Q8",
+    "params_b": 27.78,
+    "active_b": null,
+    "moe": false,
+    "tg": 7.9,
+    "pp": 387.1,
+    "n": 2,
+    "tg_min": 7.89,
+    "tg_max": 7.92,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 29.03,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 12B",
+    "site_id": "google/gemma-4-12B-it",
+    "qclass": "F16",
+    "params_b": 11.96,
+    "active_b": null,
+    "moe": false,
+    "tg": 8.63,
+    "pp": 986.3,
+    "n": 2,
+    "tg_min": 8.56,
+    "tg_max": 8.7,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 23.82,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 12B",
+    "site_id": "google/gemma-4-12B-it",
+    "qclass": "Q3",
+    "params_b": 11.96,
+    "active_b": null,
+    "moe": false,
+    "tg": 34.03,
+    "pp": 823.9,
+    "n": 4,
+    "tg_min": 31.71,
+    "tg_max": 36.84,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 5.4,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 12B",
+    "site_id": "google/gemma-4-12B-it",
+    "qclass": "Q4",
+    "params_b": 11.96,
+    "active_b": null,
+    "moe": false,
+    "tg": 27.82,
+    "pp": 916.8,
+    "n": 8,
+    "tg_min": 25.81,
+    "tg_max": 29.69,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 6.93,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 12B",
+    "site_id": "google/gemma-4-12B-it",
+    "qclass": "Q5",
+    "params_b": 11.96,
+    "active_b": null,
+    "moe": false,
+    "tg": 23.8,
+    "pp": 844.3,
+    "n": 4,
+    "tg_min": 23.0,
+    "tg_max": 24.64,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 8.29,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 12B",
+    "site_id": "google/gemma-4-12B-it",
+    "qclass": "Q6",
+    "params_b": 11.96,
+    "active_b": null,
+    "moe": false,
+    "tg": 20.78,
+    "pp": 756.6,
+    "n": 2,
+    "tg_min": 20.36,
+    "tg_max": 21.2,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 9.77,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 12B",
+    "site_id": "google/gemma-4-12B-it",
+    "qclass": "Q8",
+    "params_b": 11.96,
+    "active_b": null,
+    "moe": false,
+    "tg": 15.91,
+    "pp": 883.9,
+    "n": 2,
+    "tg_min": 15.67,
+    "tg_max": 16.16,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 12.65,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 26B-A4B",
+    "site_id": "google/gemma-4-26B-A4B-it",
+    "qclass": "F16",
+    "params_b": 25.81,
+    "active_b": 3.8,
+    "moe": true,
+    "tg": 23.38,
+    "pp": 919.8,
+    "n": 2,
+    "tg_min": 22.81,
+    "tg_max": 23.96,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 50.49,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 26B-A4B",
+    "site_id": "google/gemma-4-26B-A4B-it",
+    "qclass": "Q3",
+    "params_b": 25.81,
+    "active_b": 3.8,
+    "moe": true,
+    "tg": 52.27,
+    "pp": 1348.0,
+    "n": 2,
+    "tg_min": 50.44,
+    "tg_max": 54.1,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 12.71,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 26B-A4B",
+    "site_id": "google/gemma-4-26B-A4B-it",
+    "qclass": "Q5",
+    "params_b": 25.81,
+    "active_b": 3.8,
+    "moe": true,
+    "tg": 46.53,
+    "pp": 1608.6,
+    "n": 4,
+    "tg_min": 44.61,
+    "tg_max": 48.59,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 19.98,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 26B-A4B",
+    "site_id": "google/gemma-4-26B-A4B-it",
+    "qclass": "Q6",
+    "params_b": 25.81,
+    "active_b": 3.8,
+    "moe": true,
+    "tg": 44.8,
+    "pp": 1444.2,
+    "n": 2,
+    "tg_min": 43.51,
+    "tg_max": 46.08,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 23.16,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 26B-A4B",
+    "site_id": "google/gemma-4-26B-A4B-it",
+    "qclass": "Q8",
+    "params_b": 25.81,
+    "active_b": 3.8,
+    "moe": true,
+    "tg": 43.08,
+    "pp": 1295.6,
+    "n": 2,
+    "tg_min": 41.88,
+    "tg_max": 44.27,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 26.84,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gemma-4-E2B-it",
+    "site_id": null,
+    "qclass": "F16",
+    "params_b": 4.65,
+    "active_b": null,
+    "moe": false,
+    "tg": 40.13,
+    "pp": 6838.1,
+    "n": 2,
+    "tg_min": 39.9,
+    "tg_max": 40.37,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 9.3,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gemma-4-E2B-it",
+    "site_id": null,
+    "qclass": "Q3",
+    "params_b": 4.65,
+    "active_b": null,
+    "moe": false,
+    "tg": 115.09,
+    "pp": 8662.2,
+    "n": 4,
+    "tg_min": 109.06,
+    "tg_max": 121.37,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 2.47,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gemma-4-E2B-it",
+    "site_id": null,
+    "qclass": "Q4",
+    "params_b": 4.65,
+    "active_b": null,
+    "moe": false,
+    "tg": 101.29,
+    "pp": 8826.2,
+    "n": 8,
+    "tg_min": 95.6,
+    "tg_max": 105.86,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 3.06,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gemma-4-E2B-it",
+    "site_id": null,
+    "qclass": "Q5",
+    "params_b": 4.65,
+    "active_b": null,
+    "moe": false,
+    "tg": 90.47,
+    "pp": 7951.5,
+    "n": 4,
+    "tg_min": 88.71,
+    "tg_max": 92.13,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 3.32,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gemma-4-E2B-it",
+    "site_id": null,
+    "qclass": "Q6",
+    "params_b": 4.65,
+    "active_b": null,
+    "moe": false,
+    "tg": 82.53,
+    "pp": 7195.6,
+    "n": 2,
+    "tg_min": 81.41,
+    "tg_max": 83.64,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 4.49,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gemma-4-E2B-it",
+    "site_id": null,
+    "qclass": "Q8",
+    "params_b": 4.65,
+    "active_b": null,
+    "moe": false,
+    "tg": 68.57,
+    "pp": 7948.1,
+    "n": 2,
+    "tg_min": 67.81,
+    "tg_max": 69.33,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 5.04,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 E4B",
+    "site_id": "google/gemma-4-E4B-it",
+    "qclass": "F16",
+    "params_b": 8.0,
+    "active_b": null,
+    "moe": false,
+    "tg": 21.31,
+    "pp": 3122.0,
+    "n": 2,
+    "tg_min": 21.21,
+    "tg_max": 21.41,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 15.03,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 E4B",
+    "site_id": "google/gemma-4-E4B-it",
+    "qclass": "Q3",
+    "params_b": 8.0,
+    "active_b": null,
+    "moe": false,
+    "tg": 67.78,
+    "pp": 3209.5,
+    "n": 4,
+    "tg_min": 64.65,
+    "tg_max": 71.12,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 3.94,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 E4B",
+    "site_id": "google/gemma-4-E4B-it",
+    "qclass": "Q4",
+    "params_b": 8.0,
+    "active_b": null,
+    "moe": false,
+    "tg": 58.62,
+    "pp": 3131.7,
+    "n": 8,
+    "tg_min": 55.44,
+    "tg_max": 61.45,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 4.9,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 E4B",
+    "site_id": "google/gemma-4-E4B-it",
+    "qclass": "Q5",
+    "params_b": 8.0,
+    "active_b": null,
+    "moe": false,
+    "tg": 51.61,
+    "pp": 2928.6,
+    "n": 4,
+    "tg_min": 50.54,
+    "tg_max": 52.66,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 5.43,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 E4B",
+    "site_id": "google/gemma-4-E4B-it",
+    "qclass": "Q6",
+    "params_b": 8.0,
+    "active_b": null,
+    "moe": false,
+    "tg": 46.27,
+    "pp": 2409.2,
+    "n": 2,
+    "tg_min": 45.75,
+    "tg_max": 46.79,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 7.05,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "Gemma 4 E4B",
+    "site_id": "google/gemma-4-E4B-it",
+    "qclass": "Q8",
+    "params_b": 8.0,
+    "active_b": null,
+    "moe": false,
+    "tg": 37.55,
+    "pp": 3264.0,
+    "n": 2,
+    "tg_min": 37.18,
+    "tg_max": 37.91,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 8.18,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 120B",
+    "site_id": "openai/gpt-oss-120b",
+    "qclass": "F16",
+    "params_b": 116.83,
+    "active_b": 5.1,
+    "moe": true,
+    "tg": 34.86,
+    "pp": 956.4,
+    "n": 2,
+    "tg_min": 34.37,
+    "tg_max": 35.34,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 65.36,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 120B",
+    "site_id": "openai/gpt-oss-120b",
+    "qclass": "Q3",
+    "params_b": 116.83,
+    "active_b": 5.1,
+    "moe": true,
+    "tg": 54.81,
+    "pp": 923.3,
+    "n": 4,
+    "tg_min": 52.08,
+    "tg_max": 57.5,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 62.58,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 120B",
+    "site_id": "openai/gpt-oss-120b",
+    "qclass": "Q5",
+    "params_b": 116.83,
+    "active_b": 5.1,
+    "moe": true,
+    "tg": 53.03,
+    "pp": 924.3,
+    "n": 4,
+    "tg_min": 51.19,
+    "tg_max": 54.95,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 62.87,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 120B",
+    "site_id": "openai/gpt-oss-120b",
+    "qclass": "Q6",
+    "params_b": 116.83,
+    "active_b": 5.1,
+    "moe": true,
+    "tg": 50.41,
+    "pp": 902.4,
+    "n": 2,
+    "tg_min": 49.33,
+    "tg_max": 51.48,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 63.28,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 120B",
+    "site_id": "openai/gpt-oss-120b",
+    "qclass": "Q8",
+    "params_b": 116.83,
+    "active_b": 5.1,
+    "moe": true,
+    "tg": 49.78,
+    "pp": 963.6,
+    "n": 2,
+    "tg_min": 48.78,
+    "tg_max": 50.78,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 63.37,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 20B",
+    "site_id": "openai/gpt-oss-20b",
+    "qclass": "F16",
+    "params_b": 20.91,
+    "active_b": 3.6,
+    "moe": true,
+    "tg": 49.83,
+    "pp": 1719.3,
+    "n": 2,
+    "tg_min": 49.23,
+    "tg_max": 50.43,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 13.78,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 20B",
+    "site_id": "openai/gpt-oss-20b",
+    "qclass": "Q3",
+    "params_b": 20.91,
+    "active_b": 3.6,
+    "moe": true,
+    "tg": 80.04,
+    "pp": 1733.2,
+    "n": 4,
+    "tg_min": 77.59,
+    "tg_max": 82.47,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 11.47,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 20B",
+    "site_id": "openai/gpt-oss-20b",
+    "qclass": "Q4",
+    "params_b": 20.91,
+    "active_b": 3.6,
+    "moe": true,
+    "tg": 79.13,
+    "pp": 1759.0,
+    "n": 8,
+    "tg_min": 76.57,
+    "tg_max": 81.53,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 11.59,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 20B",
+    "site_id": "openai/gpt-oss-20b",
+    "qclass": "Q5",
+    "params_b": 20.91,
+    "active_b": 3.6,
+    "moe": true,
+    "tg": 76.94,
+    "pp": 1728.4,
+    "n": 4,
+    "tg_min": 75.38,
+    "tg_max": 78.38,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 11.7,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 20B",
+    "site_id": "openai/gpt-oss-20b",
+    "qclass": "Q6",
+    "params_b": 20.91,
+    "active_b": 3.6,
+    "moe": true,
+    "tg": 73.11,
+    "pp": 1688.0,
+    "n": 2,
+    "tg_min": 71.74,
+    "tg_max": 74.49,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 12.03,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
+   },
+   {
+    "model": "gpt-oss 20B",
+    "site_id": "openai/gpt-oss-20b",
+    "qclass": "Q8",
+    "params_b": 20.91,
+    "active_b": 3.6,
+    "moe": true,
+    "tg": 71.77,
+    "pp": 1752.6,
+    "n": 2,
+    "tg_min": 70.5,
+    "tg_max": 73.04,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 12.1,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-11-28"
    }
   ],
   "m4": [
@@ -6545,7 +7984,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -6568,7 +8007,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -6591,7 +8030,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "m4-max-32": [
@@ -6677,27 +8116,21 @@
     "params_b": 8.03,
     "active_b": null,
     "moe": false,
-    "tg": 47.17,
-    "pp": 563.1,
-    "n": 2,
+    "tg": 45.83,
+    "pp": 544.7,
+    "n": 1,
     "tg_min": 45.83,
-    "tg_max": 48.51,
+    "tg_max": 45.83,
     "sources": [
-     {
-      "id": "localscore-latest-runs",
-      "url": "https://www.localscore.ai/latest"
-     },
      {
       "id": "localscore-model-pages",
       "url": "https://www.localscore.ai/model/1"
      }
     ],
     "size_gb": null,
-    "backends": [
-     "llamafile"
-    ],
+    "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -6706,27 +8139,21 @@
     "params_b": 14.77,
     "active_b": null,
     "moe": false,
-    "tg": 26.24,
-    "pp": 297.8,
-    "n": 2,
+    "tg": 25.66,
+    "pp": 286.5,
+    "n": 1,
     "tg_min": 25.66,
-    "tg_max": 26.83,
+    "tg_max": 25.66,
     "sources": [
-     {
-      "id": "localscore-latest-runs",
-      "url": "https://www.localscore.ai/latest"
-     },
      {
       "id": "localscore-model-pages",
       "url": "https://www.localscore.ai/model/2"
      }
     ],
     "size_gb": null,
-    "backends": [
-     "llamafile"
-    ],
+    "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -6735,27 +8162,21 @@
     "params_b": 1.5,
     "active_b": null,
     "moe": false,
-    "tg": 165.86,
-    "pp": 3293.2,
-    "n": 2,
-    "tg_min": 165.39,
+    "tg": 166.33,
+    "pp": 3261.5,
+    "n": 1,
+    "tg_min": 166.33,
     "tg_max": 166.33,
     "sources": [
-     {
-      "id": "localscore-latest-runs",
-      "url": "https://www.localscore.ai/latest"
-     },
      {
       "id": "localscore-model-pages",
       "url": "https://www.localscore.ai/model/3"
      }
     ],
     "size_gb": null,
-    "backends": [
-     "llamafile"
-    ],
+    "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "gpt-oss 20B",
@@ -6866,27 +8287,21 @@
     "params_b": 8.03,
     "active_b": null,
     "moe": false,
-    "tg": 74.18,
-    "pp": 759.7,
-    "n": 2,
+    "tg": 72.71,
+    "pp": 739.0,
+    "n": 1,
     "tg_min": 72.71,
-    "tg_max": 75.65,
+    "tg_max": 72.71,
     "sources": [
-     {
-      "id": "localscore-latest-runs",
-      "url": "https://www.localscore.ai/latest"
-     },
      {
       "id": "localscore-model-pages",
       "url": "https://www.localscore.ai/model/1"
      }
     ],
     "size_gb": null,
-    "backends": [
-     "llamafile"
-    ],
+    "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -6895,27 +8310,21 @@
     "params_b": 14.77,
     "active_b": null,
     "moe": false,
-    "tg": 42.19,
-    "pp": 424.3,
-    "n": 3,
+    "tg": 39.53,
+    "pp": 391.9,
+    "n": 2,
     "tg_min": 36.87,
-    "tg_max": 42.37,
+    "tg_max": 42.19,
     "sources": [
-     {
-      "id": "localscore-latest-runs",
-      "url": "https://www.localscore.ai/latest"
-     },
      {
       "id": "localscore-model-pages",
       "url": "https://www.localscore.ai/model/2"
      }
     ],
     "size_gb": null,
-    "backends": [
-     "llamafile"
-    ],
+    "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -6924,27 +8333,21 @@
     "params_b": 1.5,
     "active_b": null,
     "moe": false,
-    "tg": 262.75,
-    "pp": 4339.9,
-    "n": 3,
+    "tg": 262.71,
+    "pp": 4335.6,
+    "n": 2,
     "tg_min": 262.67,
-    "tg_max": 264.97,
+    "tg_max": 262.75,
     "sources": [
-     {
-      "id": "localscore-latest-runs",
-      "url": "https://www.localscore.ai/latest"
-     },
      {
       "id": "localscore-model-pages",
       "url": "https://www.localscore.ai/model/3"
      }
     ],
     "size_gb": null,
-    "backends": [
-     "llamafile"
-    ],
+    "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -7084,7 +8487,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "gemma3 27B",
@@ -7209,7 +8612,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -7232,7 +8635,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -7255,7 +8658,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "m3-ultra": [
@@ -7287,7 +8690,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "Meta Llama 3.1 8B Instruct",
@@ -7310,7 +8713,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -7333,7 +8736,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -7356,7 +8759,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "gpt-oss 20B",
@@ -7408,7 +8811,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-22"
+    "latest": "2026-11-28"
    },
    {
     "model": "Gemma 4 12B",
@@ -7606,7 +9009,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -7629,7 +9032,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -7652,7 +9055,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "rtx-4060": [
@@ -7763,11 +9166,11 @@
     "params_b": 8.03,
     "active_b": null,
     "moe": false,
-    "tg": 38.3,
-    "pp": 1544.2,
+    "tg": 38.44,
+    "pp": 1559.7,
     "n": 1,
-    "tg_min": 38.3,
-    "tg_max": 38.3,
+    "tg_min": 38.44,
+    "tg_max": 38.44,
     "sources": [
      {
       "id": "localscore-model-pages",
@@ -7777,7 +9180,30 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
+   },
+   {
+    "model": "Qwen2.5 14B Instruct",
+    "site_id": null,
+    "qclass": "Q4",
+    "params_b": 14.77,
+    "active_b": null,
+    "moe": false,
+    "tg": 1.38,
+    "pp": 129.1,
+    "n": 1,
+    "tg_min": 1.38,
+    "tg_max": 1.38,
+    "sources": [
+     {
+      "id": "localscore-model-pages",
+      "url": "https://www.localscore.ai/model/2"
+     }
+    ],
+    "size_gb": null,
+    "backends": [],
+    "engine": "llama.cpp",
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -7786,11 +9212,11 @@
     "params_b": 1.5,
     "active_b": null,
     "moe": false,
-    "tg": 133.72,
-    "pp": 5352.5,
+    "tg": 134.37,
+    "pp": 5771.2,
     "n": 1,
-    "tg_min": 133.72,
-    "tg_max": 133.72,
+    "tg_min": 134.37,
+    "tg_max": 134.37,
     "sources": [
      {
       "id": "localscore-model-pages",
@@ -7800,7 +9226,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "rtx-4060ti-16": [
@@ -8100,7 +9526,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8123,7 +9549,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8146,7 +9572,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "m5-ultra": [
@@ -8171,7 +9597,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Humanizer 12B",
@@ -8396,7 +9822,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8419,7 +9845,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8442,7 +9868,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "m4-max-40": [
@@ -8467,7 +9893,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8490,7 +9916,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8513,7 +9939,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "minicpm-v47 35B-A3B",
@@ -8549,9 +9975,9 @@
     "params_b": 8.03,
     "active_b": null,
     "moe": false,
-    "tg": 44.14,
-    "pp": 375.5,
-    "n": 4,
+    "tg": 43.85,
+    "pp": 405.1,
+    "n": 5,
     "tg_min": 43.16,
     "tg_max": 44.9,
     "sources": [
@@ -8563,7 +9989,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8586,7 +10012,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8609,7 +10035,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "m4-pro": [
@@ -8634,7 +10060,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8657,7 +10083,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8680,7 +10106,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "m6": [
@@ -8705,7 +10131,30 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
+   },
+   {
+    "model": "Llama 3.2 1B Instruct",
+    "site_id": null,
+    "qclass": "Q4",
+    "params_b": 1.5,
+    "active_b": null,
+    "moe": false,
+    "tg": 95.14,
+    "pp": 1400.7,
+    "n": 1,
+    "tg_min": 95.14,
+    "tg_max": 95.14,
+    "sources": [
+     {
+      "id": "localscore-model-pages",
+      "url": "https://www.localscore.ai/model/3"
+     }
+    ],
+    "size_gb": null,
+    "backends": [],
+    "engine": "llama.cpp",
+    "latest": "2026-11-30"
    }
   ],
   "m5": [
@@ -8730,7 +10179,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8753,7 +10202,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8776,7 +10225,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ],
   "rtx-spark-n1x": [
@@ -8801,7 +10250,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8824,7 +10273,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-16"
+    "latest": "2026-11-30"
    }
   ]
  },
@@ -10087,8 +11536,8 @@
  ],
  "calibration": {
   "moe_factor": {
-   "value": 0.794,
-   "n": 72,
+   "value": 0.753,
+   "n": 160,
    "basis": "measured on unified-memory hardware only (Strix Halo, DGX Spark); EXTRAPOLATED to other hardware, where there is no calibration data, so MoE estimates there are likely optimistic"
   },
   "by_hw": {
@@ -10141,10 +11590,10 @@
     "p75": 0.922
    },
    "rtx-3060-12": {
-    "efficiency": 0.838,
-    "n": 16,
-    "p25": 0.625,
-    "p75": 0.898
+    "efficiency": 0.859,
+    "n": 12,
+    "p25": 0.818,
+    "p75": 0.909
    },
    "dgx-spark": {
     "efficiency": 0.808,
@@ -10153,10 +11602,10 @@
     "p75": 0.873
    },
    "strix-halo": {
-    "efficiency": 0.79,
-    "n": 77,
-    "p25": 0.736,
-    "p75": 0.828
+    "efficiency": 0.83,
+    "n": 173,
+    "p25": 0.78,
+    "p75": 0.898
    },
    "m4": {
     "efficiency": 0.674,
@@ -10165,16 +11614,16 @@
     "p75": 0.686
    },
    "m4-max-32": {
-    "efficiency": 0.705,
-    "n": 10,
-    "p25": 0.576,
-    "p75": 0.784
+    "efficiency": 0.743,
+    "n": 8,
+    "p25": 0.69,
+    "p75": 0.841
    },
    "m5-max-40": {
-    "efficiency": 0.686,
-    "n": 10,
-    "p25": 0.6,
-    "p75": 0.792
+    "efficiency": 0.766,
+    "n": 8,
+    "p25": 0.615,
+    "p75": 0.808
    },
    "rx-7900xtx": {
     "efficiency": 0.607,
@@ -10195,10 +11644,10 @@
     "p75": 0.946
    },
    "rtx-4060": {
-    "efficiency": 0.958,
-    "n": 4,
-    "p25": 0.934,
-    "p75": 1.002
+    "efficiency": 0.934,
+    "n": 5,
+    "p25": 0.688,
+    "p75": 0.981
    },
    "rtx-4060ti-16": {
     "efficiency": 0.949,
@@ -10219,8 +11668,8 @@
     "p75": 0.486
    },
    "m5-pro": {
-    "efficiency": 0.692,
-    "n": 9,
+    "efficiency": 0.693,
+    "n": 10,
     "p25": 0.684,
     "p75": 0.7
    },
@@ -10240,15 +11689,15 @@
   "by_kind": {
    "gpu": {
     "efficiency": 0.689,
-    "n": 533
+    "n": 530
    },
    "unified": {
-    "efficiency": 0.796,
-    "n": 108
+    "efficiency": 0.827,
+    "n": 204
    },
    "apple": {
-    "efficiency": 0.642,
-    "n": 84
+    "efficiency": 0.658,
+    "n": 81
    }
   },
   "method": "efficiency = measured_tg / (memory_bandwidth_GBps / read_GB); dense models only; read_GB = params*bits_per_weight/8 >= 3.0 GB; single-device; median; per-hardware factor needs >= 3 rows, else per-kind median, else the global assumption.",
@@ -10304,14 +11753,18 @@
    "url": "https://huggingface.co/datasets/steven0226/speculative-decoding-bench-rtx4090"
   },
   {
+   "name": "llama.cpp x AMD benchmark dashboard (ggml-org/install.sh-benches-data on Hugging Face, llama.cpp maintainers with AMD)",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+  },
+  {
    "name": "Hugging Face / GitHub open-licensed benchmark repos (see data/benchmarks/README.md)",
    "url": ""
   }
  ],
  "counts": {
-  "rows_used": 990,
+  "rows_used": 1207,
   "hardware": 27,
-  "points": 347,
+  "points": 405,
   "community": 1
  }
 }
