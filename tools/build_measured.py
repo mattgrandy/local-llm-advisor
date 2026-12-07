@@ -54,6 +54,7 @@ ALIASES += [
     (r'^(thinkingmachines[_/ -])?inkling[ -]?2[ -]?mini', 'thinkingmachines/Inkling-2-Mini'),
     (r'^(jetbrains[_/ -])?mellum[ -]?2\.1[ -]?12b[ -]?a2\.5b[ -]?instruct', 'JetBrains/Mellum2.1-12B-A2.5B-Instruct'),
     (r'^(inclusionai[_/ -])?ling[ -]?3\.2[ -]?air', 'inclusionAI/Ling-3.2-air'),
+    (r'^(qwen[_/ -])?qwen4[ -]?35b[ -]?a3b', 'Qwen/Qwen4-35B-A3B'), (r'^(openbmb[_/ -])?minicpm[ -]?5[ -]?15b[ -]?a2\.5b', 'openbmb/MiniCPM5-15B-A2.5B'),
 ]
 SITE = {m['id']: m for m in MODELS}
 # fine-tunes / spec-decode / pruned / re-quantised variants must NOT inherit the base model's identity

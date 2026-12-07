@@ -465,6 +465,42 @@
       ],
       "vision": true,
       "active_source": "model card text: \"Total 124B, Activated 5.5B\"; layers \"35 KDA + 7 Gated MLA (5:1)\""
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "name": "Qwen4 35B-A3B",
+      "gguf": "unsloth/Qwen4-35B-A3B-GGUF",
+      "active_b": 3,
+      "moe": true,
+      "tags": [
+        "chat",
+        "coding"
+      ],
+      "vision": true,
+      "active_source": "model card text: \"35B with 3B activated, plus 20B n-gram embedding and 2B MTP\" (56.8B stored in total)",
+      "params_breakdown": {
+        "total_b": 56.82,
+        "language_model_b": 35,
+        "ngram_embedding_b": 20,
+        "mtp_b": 2,
+        "active_b": 3,
+        "note": "56.8B stored = 35B language model (3B active per token) + 20B n-gram embedding (engram) + 2B MTP layer. The GGUF counted here holds the language model plus the n-gram table (Unsloth UD-Q4_K_M: 23.7 GB + 11.5 GB table file; the MTP head is a separate optional file), so memory uses both. This is conservative: llama.cpp can keep the n-gram table in system RAM (-ot per_layer_token_embd=CPU) or lazy-load it from disk, so the GPU needs less; per-token reads use the 3B active.",
+        "source": "Model card \"Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP\"; HF safetensors total 56,823,261,843; Unsloth engram README (table file sizes, -ot per_layer_token_embd=CPU)",
+        "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      }
+    },
+    {
+      "id": "openbmb/MiniCPM5-15B-A2.5B",
+      "name": "MiniCPM5 15B-A2.5B",
+      "gguf": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
+      "active_b": 2.5,
+      "moe": true,
+      "tags": [
+        "chat",
+        "coding"
+      ],
+      "vision": false,
+      "active_source": "model card text: \"Number of Parameters: 15B in total and 2.5B activated\""
     }
   ]
 }

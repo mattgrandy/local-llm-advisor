@@ -174,9 +174,10 @@
   "non_llama2_rows": 9
  },
  "m5-pro": {
-  "rows": 18,
+  "rows": 19,
   "sources": [
    "llamacpp-discussion-4167-summary",
+   "localscore-latest-runs",
    "localscore-model-pages"
   ],
   "models": [
@@ -184,7 +185,7 @@
    "Meta Llama 3.1 8B Instruct",
    "Qwen2.5 14B Instruct"
   ],
-  "non_llama2_rows": 12
+  "non_llama2_rows": 13
  },
  "m5-ultra": {
   "rows": 21,
@@ -605,7 +606,7 @@
   "non_llama2_rows": 0
  },
  "strix-halo": {
-  "rows": 451,
+  "rows": 457,
   "sources": [
    "github-strix-halo-guide-BENCHMARKS",
    "hf-axjns-strix-halo-inference-bench",
@@ -652,6 +653,6 @@
    "Qwen3.8-27B-UD-Q4_K_XL",
    "Qwen3.8-Flash-Next"
   ],
-  "non_llama2_rows": 384
+  "non_llama2_rows": 390
  }
 }

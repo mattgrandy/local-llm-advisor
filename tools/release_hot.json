@@ -185,6 +185,26 @@
       "hw": "mac-m4-16gb",
       "model": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
       "added": "2026-11-30"
+    },
+    {
+      "hw": "strix-halo-128gb",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "added": "2026-12-07"
+    },
+    {
+      "hw": "dgx-spark-128gb",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "added": "2026-12-07"
+    },
+    {
+      "hw": "macbook-pro-m5-max-128gb",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "added": "2026-12-07"
+    },
+    {
+      "hw": "rtx-3060-12gb",
+      "model": "openbmb/MiniCPM5-15B-A2.5B",
+      "added": "2026-12-07"
     }
   ]
 }

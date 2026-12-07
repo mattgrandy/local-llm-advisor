@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "entries": {
   "rtx-5090": [
    {
@@ -34,7 +34,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "Gemma 4 12B",
@@ -610,7 +610,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -633,7 +633,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -656,7 +656,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Nemotron 3 Nano 30B-A3B",
@@ -1387,7 +1387,7 @@
      "CUDA"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-06"
    },
    {
     "model": "GLM-4.5-Air",
@@ -2043,7 +2043,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -2066,7 +2066,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -2089,7 +2089,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "rtx-4090": [
@@ -2129,7 +2129,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "Gemma 4 12B",
@@ -2606,7 +2606,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -2629,7 +2629,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -2652,7 +2652,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.1 8B",
@@ -2793,7 +2793,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "Gemma 4 12B",
@@ -3100,7 +3100,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -3123,7 +3123,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -3146,7 +3146,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "qwen2.5-14b",
@@ -3336,7 +3336,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "Gemma 4 12B",
@@ -3638,7 +3638,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -3661,7 +3661,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -3684,7 +3684,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "rtx-3090": [
@@ -3725,7 +3725,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "Gemma 4 12B",
@@ -4202,7 +4202,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -4225,7 +4225,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -4248,7 +4248,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "rtx-5070": [
@@ -4275,7 +4275,7 @@
      "CUDA"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-06"
    },
    {
     "model": "Gemma 4 12B",
@@ -4473,7 +4473,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -4496,7 +4496,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -4519,7 +4519,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "rtx-5060ti-16": [
@@ -4546,7 +4546,7 @@
      "CUDA"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-06"
    },
    {
     "model": "Gemma 4 12B",
@@ -4844,7 +4844,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -4867,7 +4867,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -4890,7 +4890,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "rtx-3060-12": [
@@ -4921,7 +4921,7 @@
      "CUDA"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-06"
    },
    {
     "model": "Gemma 4 12B",
@@ -5119,7 +5119,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -5142,7 +5142,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -5165,7 +5165,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "dgx-spark": [
@@ -5205,7 +5205,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "nemotron_h_moe 31B.A3.5B",
@@ -5621,7 +5621,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -5644,7 +5644,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -5667,7 +5667,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "strix-halo": [
@@ -5707,7 +5707,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "qwen35moe 122B.A10B",
@@ -5771,8 +5771,8 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 15.5,
-    "pp": 369.9,
+    "tg": 15.44,
+    "pp": 371.1,
     "n": 5,
     "tg_min": 14.37,
     "tg_max": 16.89,
@@ -5792,7 +5792,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 27B",
@@ -5802,10 +5802,10 @@
     "active_b": null,
     "moe": false,
     "tg": 13.36,
-    "pp": 384.3,
+    "pp": 393.2,
     "n": 9,
-    "tg_min": 12.54,
-    "tg_max": 13.7,
+    "tg_min": 12.53,
+    "tg_max": 13.73,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
@@ -5822,7 +5822,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 27B",
@@ -5831,11 +5831,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 11.24,
-    "pp": 359.6,
+    "tg": 11.22,
+    "pp": 359.1,
     "n": 5,
     "tg_min": 11.01,
-    "tg_max": 11.57,
+    "tg_max": 11.54,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
@@ -5852,7 +5852,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 27B",
@@ -5861,11 +5861,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 9.77,
-    "pp": 339.1,
+    "tg": 9.79,
+    "pp": 346.1,
     "n": 3,
     "tg_min": 9.48,
-    "tg_max": 9.82,
+    "tg_max": 9.83,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
@@ -5882,7 +5882,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -5891,10 +5891,10 @@
     "params_b": 35.95,
     "active_b": 3,
     "moe": true,
-    "tg": 50.23,
-    "pp": 1486.5,
+    "tg": 50.02,
+    "pp": 1518.7,
     "n": 3,
-    "tg_min": 49.74,
+    "tg_min": 49.52,
     "tg_max": 53.47,
     "sources": [
      {
@@ -5912,7 +5912,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -5921,10 +5921,10 @@
     "params_b": 35.95,
     "active_b": 3,
     "moe": true,
-    "tg": 59.75,
-    "pp": 1653.7,
+    "tg": 59.66,
+    "pp": 1579.3,
     "n": 12,
-    "tg_min": 54.74,
+    "tg_min": 54.6,
     "tg_max": 81.3,
     "sources": [
      {
@@ -5946,7 +5946,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.8 27B",
@@ -5955,11 +5955,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 13.14,
-    "pp": 399.2,
+    "tg": 13.1,
+    "pp": 388.3,
     "n": 9,
     "tg_min": 11.88,
-    "tg_max": 13.95,
+    "tg_max": 13.88,
     "sources": [
      {
       "id": "hf-axjns-strix-halo-inference-bench",
@@ -5976,7 +5976,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-Q6_K",
@@ -6010,11 +6010,11 @@
     "params_b": 116.83,
     "active_b": 5.1,
     "moe": true,
-    "tg": 55.07,
-    "pp": 900.9,
+    "tg": 55.11,
+    "pp": 925.9,
     "n": 10,
-    "tg_min": 52.42,
-    "tg_max": 57.37,
+    "tg_min": 52.14,
+    "tg_max": 57.23,
     "sources": [
      {
       "id": "github-strix-halo-guide-BENCHMARKS",
@@ -6035,7 +6035,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "ornith-1.0-35b-Q4_K_M",
@@ -6169,10 +6169,10 @@
     "params_b": 25.81,
     "active_b": 3.8,
     "moe": true,
-    "tg": 49.1,
-    "pp": 1587.0,
+    "tg": 49.12,
+    "pp": 1564.1,
     "n": 8,
-    "tg_min": 46.48,
+    "tg_min": 46.54,
     "tg_max": 74.8,
     "sources": [
      {
@@ -6190,7 +6190,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Nemotron 3 Super 120B-A12B",
@@ -6363,7 +6363,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -6386,7 +6386,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -6409,7 +6409,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Inkling 2 Mini",
@@ -6418,11 +6418,11 @@
     "params_b": 26.39,
     "active_b": 5.4,
     "moe": true,
-    "tg": 15.25,
-    "pp": 521.5,
+    "tg": 14.86,
+    "pp": 510.2,
     "n": 2,
-    "tg_min": 14.98,
-    "tg_max": 15.51,
+    "tg_min": 14.57,
+    "tg_max": 15.14,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6434,7 +6434,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Inkling 2 Mini",
@@ -6443,11 +6443,11 @@
     "params_b": 26.39,
     "active_b": 5.4,
     "moe": true,
-    "tg": 30.63,
-    "pp": 701.5,
+    "tg": 34.58,
+    "pp": 693.0,
     "n": 2,
-    "tg_min": 29.63,
-    "tg_max": 31.63,
+    "tg_min": 33.23,
+    "tg_max": 35.93,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6459,7 +6459,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Inkling 2 Mini",
@@ -6468,11 +6468,11 @@
     "params_b": 26.39,
     "active_b": 5.4,
     "moe": true,
-    "tg": 25.67,
-    "pp": 606.7,
+    "tg": 28.58,
+    "pp": 598.7,
     "n": 2,
-    "tg_min": 24.97,
-    "tg_max": 26.37,
+    "tg_min": 27.61,
+    "tg_max": 29.55,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6484,7 +6484,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "LFM3-Omni-2B",
@@ -6493,11 +6493,11 @@
     "params_b": 1.73,
     "active_b": null,
     "moe": false,
-    "tg": 47.14,
-    "pp": 4410.3,
+    "tg": 47.49,
+    "pp": 4400.9,
     "n": 2,
-    "tg_min": 46.95,
-    "tg_max": 47.33,
+    "tg_min": 47.28,
+    "tg_max": 47.7,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6509,7 +6509,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "LFM3-Omni-2B",
@@ -6518,11 +6518,11 @@
     "params_b": 1.73,
     "active_b": null,
     "moe": false,
-    "tg": 154.18,
-    "pp": 6285.9,
+    "tg": 154.15,
+    "pp": 6320.0,
     "n": 4,
-    "tg_min": 149.25,
-    "tg_max": 159.3,
+    "tg_min": 149.31,
+    "tg_max": 159.47,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6534,7 +6534,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "LFM3-Omni-2B",
@@ -6543,11 +6543,11 @@
     "params_b": 1.73,
     "active_b": null,
     "moe": false,
-    "tg": 102.46,
-    "pp": 5908.9,
+    "tg": 102.45,
+    "pp": 5944.2,
     "n": 2,
-    "tg_min": 101.65,
-    "tg_max": 103.27,
+    "tg_min": 101.73,
+    "tg_max": 103.17,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6559,7 +6559,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.5-0.8B",
@@ -6568,11 +6568,11 @@
     "params_b": 0.75,
     "active_b": null,
     "moe": false,
-    "tg": 104.38,
-    "pp": 9540.4,
+    "tg": 103.29,
+    "pp": 9558.4,
     "n": 2,
-    "tg_min": 103.95,
-    "tg_max": 104.8,
+    "tg_min": 102.96,
+    "tg_max": 103.62,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6584,7 +6584,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.5-0.8B",
@@ -6593,11 +6593,11 @@
     "params_b": 0.75,
     "active_b": null,
     "moe": false,
-    "tg": 240.53,
-    "pp": 10836.6,
+    "tg": 239.33,
+    "pp": 11228.7,
     "n": 4,
-    "tg_min": 234.13,
-    "tg_max": 247.18,
+    "tg_min": 232.9,
+    "tg_max": 245.66,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6609,7 +6609,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.5-0.8B",
@@ -6618,11 +6618,11 @@
     "params_b": 0.75,
     "active_b": null,
     "moe": false,
-    "tg": 224.8,
-    "pp": 11093.5,
+    "tg": 224.32,
+    "pp": 11441.5,
     "n": 8,
-    "tg_min": 219.74,
-    "tg_max": 229.73,
+    "tg_min": 218.14,
+    "tg_max": 228.42,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6634,7 +6634,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.5-0.8B",
@@ -6643,11 +6643,11 @@
     "params_b": 0.75,
     "active_b": null,
     "moe": false,
-    "tg": 212.37,
-    "pp": 10431.5,
+    "tg": 211.81,
+    "pp": 10731.7,
     "n": 4,
-    "tg_min": 209.08,
-    "tg_max": 216.07,
+    "tg_min": 208.29,
+    "tg_max": 215.04,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6659,7 +6659,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.5-0.8B",
@@ -6668,11 +6668,11 @@
     "params_b": 0.75,
     "active_b": null,
     "moe": false,
-    "tg": 201.66,
-    "pp": 10078.9,
+    "tg": 201.16,
+    "pp": 10342.1,
     "n": 2,
-    "tg_min": 200.29,
-    "tg_max": 203.03,
+    "tg_min": 199.75,
+    "tg_max": 202.57,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6684,7 +6684,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.5-0.8B",
@@ -6693,11 +6693,11 @@
     "params_b": 0.75,
     "active_b": null,
     "moe": false,
-    "tg": 175.3,
-    "pp": 11006.6,
+    "tg": 174.59,
+    "pp": 10983.3,
     "n": 2,
-    "tg_min": 174.09,
-    "tg_max": 176.51,
+    "tg_min": 173.49,
+    "tg_max": 175.69,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6709,7 +6709,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 27B",
@@ -6718,11 +6718,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 4.12,
-    "pp": 408.4,
+    "tg": 4.22,
+    "pp": 415.3,
     "n": 2,
-    "tg_min": 4.11,
-    "tg_max": 4.12,
+    "tg_min": 4.22,
+    "tg_max": 4.23,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6734,7 +6734,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 27B",
@@ -6743,11 +6743,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 7.9,
-    "pp": 387.6,
+    "tg": 7.89,
+    "pp": 382.5,
     "n": 2,
     "tg_min": 7.88,
-    "tg_max": 7.92,
+    "tg_max": 7.91,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6759,7 +6759,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -6768,11 +6768,11 @@
     "params_b": 35.95,
     "active_b": 3,
     "moe": true,
-    "tg": 22.52,
-    "pp": 632.0,
+    "tg": 21.0,
+    "pp": 614.9,
     "n": 2,
-    "tg_min": 22.47,
-    "tg_max": 22.58,
+    "tg_min": 20.95,
+    "tg_max": 21.05,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6784,7 +6784,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -6793,11 +6793,11 @@
     "params_b": 35.95,
     "active_b": 3,
     "moe": true,
-    "tg": 57.83,
-    "pp": 1704.8,
+    "tg": 57.69,
+    "pp": 1712.1,
     "n": 4,
-    "tg_min": 57.37,
-    "tg_max": 58.42,
+    "tg_min": 57.17,
+    "tg_max": 58.21,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6809,7 +6809,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -6818,11 +6818,11 @@
     "params_b": 35.95,
     "active_b": 3,
     "moe": true,
-    "tg": 53.41,
-    "pp": 1639.4,
+    "tg": 52.73,
+    "pp": 1591.4,
     "n": 4,
-    "tg_min": 52.77,
-    "tg_max": 54.1,
+    "tg_min": 51.63,
+    "tg_max": 53.87,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6834,7 +6834,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -6843,11 +6843,11 @@
     "params_b": 35.95,
     "active_b": 3,
     "moe": true,
-    "tg": 51.95,
-    "pp": 1517.5,
+    "tg": 51.8,
+    "pp": 1503.8,
     "n": 2,
-    "tg_min": 51.68,
-    "tg_max": 52.21,
+    "tg_min": 51.52,
+    "tg_max": 52.07,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6859,7 +6859,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.8 27B",
@@ -6868,11 +6868,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 4.01,
-    "pp": 398.1,
+    "tg": 3.96,
+    "pp": 401.2,
     "n": 2,
-    "tg_min": 4.01,
-    "tg_max": 4.02,
+    "tg_min": 3.96,
+    "tg_max": 3.97,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6884,7 +6884,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.8 27B",
@@ -6893,11 +6893,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 11.34,
-    "pp": 365.5,
+    "tg": 11.32,
+    "pp": 366.9,
     "n": 4,
-    "tg_min": 11.0,
-    "tg_max": 11.69,
+    "tg_min": 10.98,
+    "tg_max": 11.66,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6909,7 +6909,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.8 27B",
@@ -6918,11 +6918,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 10.14,
-    "pp": 347.0,
+    "tg": 10.12,
+    "pp": 344.9,
     "n": 2,
-    "tg_min": 10.12,
-    "tg_max": 10.17,
+    "tg_min": 10.1,
+    "tg_max": 10.15,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6934,7 +6934,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Qwen3.8 27B",
@@ -6943,11 +6943,11 @@
     "params_b": 27.78,
     "active_b": null,
     "moe": false,
-    "tg": 7.9,
-    "pp": 387.1,
+    "tg": 7.85,
+    "pp": 382.6,
     "n": 2,
-    "tg_min": 7.89,
-    "tg_max": 7.92,
+    "tg_min": 7.83,
+    "tg_max": 7.86,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6959,7 +6959,82 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
+   },
+   {
+    "model": "Qwen4 35B-A3B",
+    "site_id": "Qwen/Qwen4-35B-A3B",
+    "qclass": "Q4",
+    "params_b": 56.82,
+    "active_b": 3,
+    "moe": true,
+    "tg": 45.18,
+    "pp": 1223.6,
+    "n": 2,
+    "tg_min": 44.98,
+    "tg_max": 45.38,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 35.99,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-12-04"
+   },
+   {
+    "model": "Qwen4 35B-A3B",
+    "site_id": "Qwen/Qwen4-35B-A3B",
+    "qclass": "Q6",
+    "params_b": 56.82,
+    "active_b": 3,
+    "moe": true,
+    "tg": 38.57,
+    "pp": 1034.9,
+    "n": 2,
+    "tg_min": 38.43,
+    "tg_max": 38.71,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 51.0,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-12-04"
+   },
+   {
+    "model": "Qwen4 35B-A3B",
+    "site_id": "Qwen/Qwen4-35B-A3B",
+    "qclass": "Q8",
+    "params_b": 56.82,
+    "active_b": 3,
+    "moe": true,
+    "tg": 34.41,
+    "pp": 1160.5,
+    "n": 2,
+    "tg_min": 34.3,
+    "tg_max": 34.51,
+    "sources": [
+     {
+      "id": "hf-ggml-org-install-sh-benches",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+     }
+    ],
+    "size_gb": 59.39,
+    "backends": [
+     "ROCm"
+    ],
+    "engine": "llama.cpp",
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 12B",
@@ -6968,11 +7043,11 @@
     "params_b": 11.96,
     "active_b": null,
     "moe": false,
-    "tg": 8.63,
-    "pp": 986.3,
+    "tg": 8.61,
+    "pp": 963.6,
     "n": 2,
-    "tg_min": 8.56,
-    "tg_max": 8.7,
+    "tg_min": 8.54,
+    "tg_max": 8.68,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -6984,7 +7059,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 12B",
@@ -6994,9 +7069,9 @@
     "active_b": null,
     "moe": false,
     "tg": 34.03,
-    "pp": 823.9,
+    "pp": 825.4,
     "n": 4,
-    "tg_min": 31.71,
+    "tg_min": 31.7,
     "tg_max": 36.84,
     "sources": [
      {
@@ -7009,7 +7084,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 12B",
@@ -7018,11 +7093,11 @@
     "params_b": 11.96,
     "active_b": null,
     "moe": false,
-    "tg": 27.82,
-    "pp": 916.8,
+    "tg": 27.84,
+    "pp": 905.1,
     "n": 8,
-    "tg_min": 25.81,
-    "tg_max": 29.69,
+    "tg_min": 25.83,
+    "tg_max": 29.57,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7034,7 +7109,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 12B",
@@ -7043,11 +7118,11 @@
     "params_b": 11.96,
     "active_b": null,
     "moe": false,
-    "tg": 23.8,
-    "pp": 844.3,
+    "tg": 23.81,
+    "pp": 848.3,
     "n": 4,
-    "tg_min": 23.0,
-    "tg_max": 24.64,
+    "tg_min": 22.96,
+    "tg_max": 24.66,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7059,7 +7134,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 12B",
@@ -7068,11 +7143,11 @@
     "params_b": 11.96,
     "active_b": null,
     "moe": false,
-    "tg": 20.78,
-    "pp": 756.6,
+    "tg": 20.84,
+    "pp": 767.4,
     "n": 2,
-    "tg_min": 20.36,
-    "tg_max": 21.2,
+    "tg_min": 20.46,
+    "tg_max": 21.23,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7084,7 +7159,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 12B",
@@ -7093,11 +7168,11 @@
     "params_b": 11.96,
     "active_b": null,
     "moe": false,
-    "tg": 15.91,
-    "pp": 883.9,
+    "tg": 15.93,
+    "pp": 882.7,
     "n": 2,
-    "tg_min": 15.67,
-    "tg_max": 16.16,
+    "tg_min": 15.68,
+    "tg_max": 16.17,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7109,7 +7184,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 26B-A4B",
@@ -7118,11 +7193,11 @@
     "params_b": 25.81,
     "active_b": 3.8,
     "moe": true,
-    "tg": 23.38,
-    "pp": 919.8,
+    "tg": 21.07,
+    "pp": 889.1,
     "n": 2,
-    "tg_min": 22.81,
-    "tg_max": 23.96,
+    "tg_min": 20.78,
+    "tg_max": 21.36,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7134,7 +7209,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 26B-A4B",
@@ -7143,11 +7218,11 @@
     "params_b": 25.81,
     "active_b": 3.8,
     "moe": true,
-    "tg": 52.27,
-    "pp": 1348.0,
+    "tg": 52.3,
+    "pp": 1355.2,
     "n": 2,
-    "tg_min": 50.44,
-    "tg_max": 54.1,
+    "tg_min": 50.4,
+    "tg_max": 54.19,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7159,7 +7234,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 26B-A4B",
@@ -7168,11 +7243,11 @@
     "params_b": 25.81,
     "active_b": 3.8,
     "moe": true,
-    "tg": 46.53,
-    "pp": 1608.6,
+    "tg": 46.45,
+    "pp": 1618.9,
     "n": 4,
-    "tg_min": 44.61,
-    "tg_max": 48.59,
+    "tg_min": 44.57,
+    "tg_max": 48.64,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7184,7 +7259,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 26B-A4B",
@@ -7193,11 +7268,11 @@
     "params_b": 25.81,
     "active_b": 3.8,
     "moe": true,
-    "tg": 44.8,
-    "pp": 1444.2,
+    "tg": 44.84,
+    "pp": 1434.4,
     "n": 2,
     "tg_min": 43.51,
-    "tg_max": 46.08,
+    "tg_max": 46.18,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7209,7 +7284,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 26B-A4B",
@@ -7218,11 +7293,11 @@
     "params_b": 25.81,
     "active_b": 3.8,
     "moe": true,
-    "tg": 43.08,
-    "pp": 1295.6,
+    "tg": 43.1,
+    "pp": 1295.5,
     "n": 2,
     "tg_min": 41.88,
-    "tg_max": 44.27,
+    "tg_max": 44.32,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7234,7 +7309,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gemma-4-E2B-it",
@@ -7243,11 +7318,11 @@
     "params_b": 4.65,
     "active_b": null,
     "moe": false,
-    "tg": 40.13,
-    "pp": 6838.1,
+    "tg": 40.09,
+    "pp": 6847.6,
     "n": 2,
-    "tg_min": 39.9,
-    "tg_max": 40.37,
+    "tg_min": 39.85,
+    "tg_max": 40.33,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7259,7 +7334,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gemma-4-E2B-it",
@@ -7268,11 +7343,11 @@
     "params_b": 4.65,
     "active_b": null,
     "moe": false,
-    "tg": 115.09,
-    "pp": 8662.2,
+    "tg": 114.99,
+    "pp": 8709.7,
     "n": 4,
-    "tg_min": 109.06,
-    "tg_max": 121.37,
+    "tg_min": 108.99,
+    "tg_max": 121.42,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7284,7 +7359,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gemma-4-E2B-it",
@@ -7293,11 +7368,11 @@
     "params_b": 4.65,
     "active_b": null,
     "moe": false,
-    "tg": 101.29,
-    "pp": 8826.2,
+    "tg": 101.24,
+    "pp": 8849.6,
     "n": 8,
-    "tg_min": 95.6,
-    "tg_max": 105.86,
+    "tg_min": 95.64,
+    "tg_max": 105.87,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7309,7 +7384,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gemma-4-E2B-it",
@@ -7318,11 +7393,11 @@
     "params_b": 4.65,
     "active_b": null,
     "moe": false,
-    "tg": 90.47,
-    "pp": 7951.5,
+    "tg": 90.44,
+    "pp": 7904.1,
     "n": 4,
-    "tg_min": 88.71,
-    "tg_max": 92.13,
+    "tg_min": 88.6,
+    "tg_max": 92.15,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7334,7 +7409,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gemma-4-E2B-it",
@@ -7343,11 +7418,11 @@
     "params_b": 4.65,
     "active_b": null,
     "moe": false,
-    "tg": 82.53,
-    "pp": 7195.6,
+    "tg": 82.58,
+    "pp": 7162.8,
     "n": 2,
-    "tg_min": 81.41,
-    "tg_max": 83.64,
+    "tg_min": 81.42,
+    "tg_max": 83.73,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7359,7 +7434,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gemma-4-E2B-it",
@@ -7368,11 +7443,11 @@
     "params_b": 4.65,
     "active_b": null,
     "moe": false,
-    "tg": 68.57,
-    "pp": 7948.1,
+    "tg": 68.47,
+    "pp": 7902.7,
     "n": 2,
-    "tg_min": 67.81,
-    "tg_max": 69.33,
+    "tg_min": 67.65,
+    "tg_max": 69.3,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7384,7 +7459,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 E4B",
@@ -7393,11 +7468,11 @@
     "params_b": 8.0,
     "active_b": null,
     "moe": false,
-    "tg": 21.31,
-    "pp": 3122.0,
+    "tg": 21.3,
+    "pp": 3105.3,
     "n": 2,
-    "tg_min": 21.21,
-    "tg_max": 21.41,
+    "tg_min": 21.2,
+    "tg_max": 21.39,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7409,7 +7484,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 E4B",
@@ -7418,8 +7493,8 @@
     "params_b": 8.0,
     "active_b": null,
     "moe": false,
-    "tg": 67.78,
-    "pp": 3209.5,
+    "tg": 67.84,
+    "pp": 3241.2,
     "n": 4,
     "tg_min": 64.65,
     "tg_max": 71.12,
@@ -7434,7 +7509,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 E4B",
@@ -7443,11 +7518,11 @@
     "params_b": 8.0,
     "active_b": null,
     "moe": false,
-    "tg": 58.62,
-    "pp": 3131.7,
+    "tg": 58.55,
+    "pp": 3339.5,
     "n": 8,
-    "tg_min": 55.44,
-    "tg_max": 61.45,
+    "tg_min": 55.52,
+    "tg_max": 61.37,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7459,7 +7534,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 E4B",
@@ -7468,11 +7543,11 @@
     "params_b": 8.0,
     "active_b": null,
     "moe": false,
-    "tg": 51.61,
-    "pp": 2928.6,
+    "tg": 51.69,
+    "pp": 2957.2,
     "n": 4,
-    "tg_min": 50.54,
-    "tg_max": 52.66,
+    "tg_min": 50.64,
+    "tg_max": 52.78,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7484,7 +7559,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 E4B",
@@ -7494,10 +7569,10 @@
     "active_b": null,
     "moe": false,
     "tg": 46.27,
-    "pp": 2409.2,
+    "pp": 2427.9,
     "n": 2,
-    "tg_min": 45.75,
-    "tg_max": 46.79,
+    "tg_min": 45.73,
+    "tg_max": 46.8,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7509,7 +7584,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "Gemma 4 E4B",
@@ -7518,11 +7593,11 @@
     "params_b": 8.0,
     "active_b": null,
     "moe": false,
-    "tg": 37.55,
-    "pp": 3264.0,
+    "tg": 37.49,
+    "pp": 3288.4,
     "n": 2,
-    "tg_min": 37.18,
-    "tg_max": 37.91,
+    "tg_min": 37.11,
+    "tg_max": 37.87,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7534,7 +7609,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 120B",
@@ -7543,11 +7618,11 @@
     "params_b": 116.83,
     "active_b": 5.1,
     "moe": true,
-    "tg": 34.86,
-    "pp": 956.4,
+    "tg": 32.67,
+    "pp": 941.5,
     "n": 2,
-    "tg_min": 34.37,
-    "tg_max": 35.34,
+    "tg_min": 32.24,
+    "tg_max": 33.11,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7559,7 +7634,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 120B",
@@ -7568,11 +7643,11 @@
     "params_b": 116.83,
     "active_b": 5.1,
     "moe": true,
-    "tg": 54.81,
-    "pp": 923.3,
+    "tg": 55.6,
+    "pp": 929.6,
     "n": 4,
-    "tg_min": 52.08,
-    "tg_max": 57.5,
+    "tg_min": 53.55,
+    "tg_max": 57.8,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7584,7 +7659,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 120B",
@@ -7593,11 +7668,11 @@
     "params_b": 116.83,
     "active_b": 5.1,
     "moe": true,
-    "tg": 53.03,
-    "pp": 924.3,
+    "tg": 52.88,
+    "pp": 931.2,
     "n": 4,
-    "tg_min": 51.19,
-    "tg_max": 54.95,
+    "tg_min": 51.1,
+    "tg_max": 54.9,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7609,7 +7684,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 120B",
@@ -7618,11 +7693,11 @@
     "params_b": 116.83,
     "active_b": 5.1,
     "moe": true,
-    "tg": 50.41,
-    "pp": 902.4,
+    "tg": 50.67,
+    "pp": 942.2,
     "n": 2,
-    "tg_min": 49.33,
-    "tg_max": 51.48,
+    "tg_min": 49.63,
+    "tg_max": 51.7,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7634,7 +7709,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 120B",
@@ -7643,11 +7718,11 @@
     "params_b": 116.83,
     "active_b": 5.1,
     "moe": true,
-    "tg": 49.78,
-    "pp": 963.6,
+    "tg": 50.45,
+    "pp": 940.8,
     "n": 2,
-    "tg_min": 48.78,
-    "tg_max": 50.78,
+    "tg_min": 49.47,
+    "tg_max": 51.43,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7659,7 +7734,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 20B",
@@ -7668,11 +7743,11 @@
     "params_b": 20.91,
     "active_b": 3.6,
     "moe": true,
-    "tg": 49.83,
-    "pp": 1719.3,
+    "tg": 49.8,
+    "pp": 1719.8,
     "n": 2,
-    "tg_min": 49.23,
-    "tg_max": 50.43,
+    "tg_min": 49.21,
+    "tg_max": 50.38,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7684,7 +7759,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 20B",
@@ -7693,11 +7768,11 @@
     "params_b": 20.91,
     "active_b": 3.6,
     "moe": true,
-    "tg": 80.04,
-    "pp": 1733.2,
+    "tg": 79.96,
+    "pp": 1771.2,
     "n": 4,
-    "tg_min": 77.59,
-    "tg_max": 82.47,
+    "tg_min": 77.63,
+    "tg_max": 82.54,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7709,7 +7784,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 20B",
@@ -7718,11 +7793,11 @@
     "params_b": 20.91,
     "active_b": 3.6,
     "moe": true,
-    "tg": 79.13,
-    "pp": 1759.0,
+    "tg": 78.92,
+    "pp": 1781.1,
     "n": 8,
-    "tg_min": 76.57,
-    "tg_max": 81.53,
+    "tg_min": 76.46,
+    "tg_max": 81.56,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7734,7 +7809,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 20B",
@@ -7743,11 +7818,11 @@
     "params_b": 20.91,
     "active_b": 3.6,
     "moe": true,
-    "tg": 76.94,
-    "pp": 1728.4,
+    "tg": 76.91,
+    "pp": 1746.7,
     "n": 4,
-    "tg_min": 75.38,
-    "tg_max": 78.38,
+    "tg_min": 75.43,
+    "tg_max": 78.36,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7759,7 +7834,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 20B",
@@ -7768,11 +7843,11 @@
     "params_b": 20.91,
     "active_b": 3.6,
     "moe": true,
-    "tg": 73.11,
-    "pp": 1688.0,
+    "tg": 73.14,
+    "pp": 1753.4,
     "n": 2,
-    "tg_min": 71.74,
-    "tg_max": 74.49,
+    "tg_min": 71.9,
+    "tg_max": 74.37,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7784,7 +7859,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    },
    {
     "model": "gpt-oss 20B",
@@ -7793,11 +7868,11 @@
     "params_b": 20.91,
     "active_b": 3.6,
     "moe": true,
-    "tg": 71.77,
-    "pp": 1752.6,
+    "tg": 71.75,
+    "pp": 1776.3,
     "n": 2,
     "tg_min": 70.5,
-    "tg_max": 73.04,
+    "tg_max": 73.01,
     "sources": [
      {
       "id": "hf-ggml-org-install-sh-benches",
@@ -7809,7 +7884,7 @@
      "ROCm"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-04"
    }
   ],
   "m4": [
@@ -7984,7 +8059,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8007,7 +8082,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8030,7 +8105,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "m4-max-32": [
@@ -8130,7 +8205,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8153,7 +8228,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8176,7 +8251,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "gpt-oss 20B",
@@ -8301,7 +8376,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8324,7 +8399,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8347,7 +8422,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen3.6 35B-A3B",
@@ -8487,7 +8562,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "gemma3 27B",
@@ -8612,7 +8687,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8635,7 +8710,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8658,7 +8733,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "m3-ultra": [
@@ -8690,7 +8765,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "Meta Llama 3.1 8B Instruct",
@@ -8713,7 +8788,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -8736,7 +8811,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -8759,7 +8834,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "gpt-oss 20B",
@@ -8811,7 +8886,7 @@
      "Vulkan"
     ],
     "engine": "llama.cpp",
-    "latest": "2026-11-28"
+    "latest": "2026-12-07"
    },
    {
     "model": "Gemma 4 12B",
@@ -9009,7 +9084,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -9032,7 +9107,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -9055,7 +9130,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "rtx-4060": [
@@ -9180,7 +9255,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -9203,7 +9278,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -9226,7 +9301,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "rtx-4060ti-16": [
@@ -9526,7 +9601,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -9549,7 +9624,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -9572,7 +9647,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "m5-ultra": [
@@ -9597,7 +9672,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Humanizer 12B",
@@ -9822,7 +9897,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -9845,7 +9920,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -9868,7 +9943,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "m4-max-40": [
@@ -9893,7 +9968,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -9916,7 +9991,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -9939,7 +10014,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "minicpm-v47 35B-A3B",
@@ -9989,7 +10064,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -9998,21 +10073,27 @@
     "params_b": 14.77,
     "active_b": null,
     "moe": false,
-    "tg": 23.48,
-    "pp": 212.9,
-    "n": 5,
+    "tg": 22.99,
+    "pp": 214.7,
+    "n": 6,
     "tg_min": 21.64,
     "tg_max": 24.0,
     "sources": [
+     {
+      "id": "localscore-latest-runs",
+      "url": "https://www.localscore.ai/latest"
+     },
      {
       "id": "localscore-model-pages",
       "url": "https://www.localscore.ai/model/2"
      }
     ],
     "size_gb": null,
-    "backends": [],
+    "backends": [
+     "llamafile"
+    ],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -10035,7 +10116,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "m4-pro": [
@@ -10060,7 +10141,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -10083,7 +10164,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -10092,8 +10173,8 @@
     "params_b": 1.5,
     "active_b": null,
     "moe": false,
-    "tg": 111.99,
-    "pp": 1948.1,
+    "tg": 112.1,
+    "pp": 1950.8,
     "n": 6,
     "tg_min": 105.47,
     "tg_max": 119.64,
@@ -10106,7 +10187,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "m6": [
@@ -10131,7 +10212,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -10154,7 +10235,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "m5": [
@@ -10179,7 +10260,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Qwen2.5 14B Instruct",
@@ -10202,7 +10283,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -10225,7 +10306,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ],
   "rtx-spark-n1x": [
@@ -10250,7 +10331,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    },
    {
     "model": "Llama 3.2 1B Instruct",
@@ -10273,7 +10354,7 @@
     "size_gb": null,
     "backends": [],
     "engine": "llama.cpp",
-    "latest": "2026-11-30"
+    "latest": "2026-12-07"
    }
   ]
  },
@@ -11536,8 +11617,8 @@
  ],
  "calibration": {
   "moe_factor": {
-   "value": 0.753,
-   "n": 160,
+   "value": 0.743,
+   "n": 166,
    "basis": "measured on unified-memory hardware only (Strix Halo, DGX Spark); EXTRAPOLATED to other hardware, where there is no calibration data, so MoE estimates there are likely optimistic"
   },
   "by_hw": {
@@ -11604,8 +11685,8 @@
    "strix-halo": {
     "efficiency": 0.83,
     "n": 173,
-    "p25": 0.78,
-    "p75": 0.898
+    "p25": 0.781,
+    "p75": 0.899
    },
    "m4": {
     "efficiency": 0.674,
@@ -11668,9 +11749,9 @@
     "p75": 0.486
    },
    "m5-pro": {
-    "efficiency": 0.693,
-    "n": 10,
-    "p25": 0.684,
+    "efficiency": 0.685,
+    "n": 11,
+    "p25": 0.657,
     "p75": 0.7
    },
    "m4-pro": {
@@ -11692,12 +11773,12 @@
     "n": 530
    },
    "unified": {
-    "efficiency": 0.827,
+    "efficiency": 0.829,
     "n": 204
    },
    "apple": {
     "efficiency": 0.658,
-    "n": 81
+    "n": 82
    }
   },
   "method": "efficiency = measured_tg / (memory_bandwidth_GBps / read_GB); dense models only; read_GB = params*bits_per_weight/8 >= 3.0 GB; single-device; median; per-hardware factor needs >= 3 rows, else per-kind median, else the global assumption.",
@@ -11762,9 +11843,9 @@
   }
  ],
  "counts": {
-  "rows_used": 1207,
+  "rows_used": 1214,
   "hardware": 27,
-  "points": 405,
+  "points": 408,
   "community": 1
  }
 }
