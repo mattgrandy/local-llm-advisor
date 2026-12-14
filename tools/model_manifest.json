@@ -501,6 +501,17 @@
       ],
       "vision": false,
       "active_source": "model card text: \"Number of Parameters: 15B in total and 2.5B activated\""
+    },
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "name": "Nanbeige4.3 3B",
+      "gguf": "Nanbeige/Nanbeige4.3-3B-GGUF",
+      "moe": false,
+      "tags": [
+        "chat",
+        "coding"
+      ],
+      "vision": false
     }
   ]
 }

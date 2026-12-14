@@ -156,11 +156,12 @@
   "non_llama2_rows": 3
  },
  "m5-max-40": {
-  "rows": 15,
+  "rows": 16,
   "sources": [
    "hf-studioburnside-mlx-local-inference-benchmarks",
    "llamacpp-discussion-4167-comments",
    "llamacpp-discussion-4167-summary",
+   "localscore-latest-runs",
    "localscore-model-pages"
   ],
   "models": [
@@ -171,13 +172,12 @@
    "Tess-4-27B (Qwen3.6-27B fine-tune)",
    "llama 7B"
   ],
-  "non_llama2_rows": 9
+  "non_llama2_rows": 10
  },
  "m5-pro": {
-  "rows": 19,
+  "rows": 18,
   "sources": [
    "llamacpp-discussion-4167-summary",
-   "localscore-latest-runs",
    "localscore-model-pages"
   ],
   "models": [
@@ -185,7 +185,7 @@
    "Meta Llama 3.1 8B Instruct",
    "Qwen2.5 14B Instruct"
   ],
-  "non_llama2_rows": 13
+  "non_llama2_rows": 12
  },
  "m5-ultra": {
   "rows": 21,
@@ -606,7 +606,7 @@
   "non_llama2_rows": 0
  },
  "strix-halo": {
-  "rows": 457,
+  "rows": 459,
   "sources": [
    "github-strix-halo-guide-BENCHMARKS",
    "hf-axjns-strix-halo-inference-bench",
@@ -653,6 +653,6 @@
    "Qwen3.8-27B-UD-Q4_K_XL",
    "Qwen3.8-Flash-Next"
   ],
-  "non_llama2_rows": 390
+  "non_llama2_rows": 392
  }
 }

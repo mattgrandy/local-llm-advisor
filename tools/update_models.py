@@ -69,6 +69,10 @@ def kv_from_config(c):
         loop_note = (f"Looped layers {lc['core_start']}-{lc['core_end'] - 1} run {lc['num_passes']} times per token and each pass keeps its own KV cache, "
                      f"so the cache counts {sum(passes)} layer evaluations ({full} global, {swa} sliding-window) for {L} physical layers; computed from config.json loop_config and local_layer_ids. "
                      "The small fixed-size short-convolution state is not counted.")
+    elif (t.get("num_loops") or 1) > 1:  # whole-stack looped transformer (Nanbeige 4.3 `nanbeige`): all layers run num_loops times; llama.cpp gives each loop slot its own KV cache (src/models/nanbeige.cpp)
+        n = t["num_loops"]; full, swa = L * n, 0
+        loop_note = (f"All {L} layers run {n} times per token and each pass keeps its own KV cache (weights shared), so the cache counts {L * n} layer evaluations; "
+                     "computed from config.json num_loops and num_hidden_layers (llama.cpp src/models/nanbeige.cpp expands the KV to n_layer x n_loops).")
     else:
         full, swa = L, 0
     out = {"layers": L, "full_layers": full,
@@ -81,6 +85,8 @@ def kv_from_config(c):
         out["kv_shared_layers"] = shared
     if swa:
         out.update({"swa_layers": swa, "swa_kv_heads": kvh, "swa_head_dim": hd, "window": t.get("sliding_window")})
+    if not t.get("loop_config") and (t.get("num_loops") or 1) > 1:
+        out["loop_note"] = loop_note
     if t.get("loop_config") and t.get("local_layer_ids") is not None:
         out["loop_note"] = loop_note
         if not t.get("sliding_window") and t.get("sliding_window_size"): out["window"] = t["sliding_window_size"]
@@ -89,6 +95,19 @@ def kv_from_config(c):
     if lin_layers:
         out.update({"linear_layers": lin_layers, "linear_state_gb": round(lin_bytes / 1e9, 4), "linear_note": lin_note})
     return out
+
+def read_factor(c, total):
+    """Whole-stack looped dense models: each extra pass re-reads every transformer layer's weights (the embedding table and
+    output head are read once), so bytes read per token = file x (1 + (loops-1) x layer_params / total_params).
+    Layer params are computed from config.json dims (attention q/k/v/o + gated MLP). Returns (factor, note) or (None, None)."""
+    t = text_cfg(c); n = t.get("num_loops") or 1
+    if n <= 1 or t.get("loop_config") or not total or t.get("num_experts"): return None, None
+    h, nh, kvh, L, ff = t["hidden_size"], t["num_attention_heads"], t["num_key_value_heads"], t["num_hidden_layers"], t["intermediate_size"]
+    hd = t.get("head_dim") or h // nh
+    per = h * nh * hd + 2 * h * kvh * hd + nh * hd * h + 3 * h * ff
+    lp = L * per; f = 1 + (n - 1) * lp / total
+    return round(f, 3), (f"Looped model: the {L} layers ({lp / 1e9:.2f}B params, from config.json dims) run {n} times per token, so each token reads the layer weights "
+                         f"{n} times and the embedding/output weights once: about {f:.2f}x the file size per token (used for the speed estimate).")
 
 def gguf_sizes(repo):
     tree = get(f"https://huggingface.co/api/models/{repo}/tree/main?recursive=1")
@@ -139,6 +158,9 @@ def main():
         if m.get("active_b"):
             rec["active_params_b"] = m["active_b"]
             rec["active_source"] = "model card text on source_url"
+        rf, rn = read_factor(cfg, total)
+        if rf:
+            rec["read_factor"] = rf; rec["read_note"] = rn
         if m.get("params_breakdown"):  # editorial: card counts vs stored total (e.g. n-gram embedding / MTP params)
             rec["params_breakdown"] = m["params_breakdown"]
             rec["active_source"] = "model card text on source_url (" + m["params_breakdown"]["note"].split(". ")[0] + ")"
@@ -146,7 +168,7 @@ def main():
         if old and old.get("mlx"): rec["mlx"] = old["mlx"]  # refreshed below by mlx_repos.py
         if old is None: log.append(f"added {m['name']}")
         else:
-            for k in ("params_b", "license", "quants", "kv", "context_max", "context_extended"):
+            for k in ("params_b", "license", "quants", "kv", "context_max", "context_extended", "read_factor"):
                 if old.get(k) != rec.get(k): log.append(f"{m['name']}: {k} changed")
         models.append(rec)
     existing = json.load(open(OUT)) if OUT.exists() else {"changelog": []}

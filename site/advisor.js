@@ -88,7 +88,7 @@
     const w = q.gb, L = model.kv.layers;
     const kv = kvGB(model, opts.ctx, opts.kvq);
     const activeFrac = model.moe && model.active_params_b && model.params_b ? model.active_params_b / model.params_b : 1;
-    const readGB = w * activeFrac; // bytes touched per generated token (approx.)
+    const readGB = w * activeFrac * (model.read_factor || 1); // bytes touched per generated token (approx.; read_factor > 1 for looped models whose layers run more than once per token)
     const base = { model, quant: qid, quantLabel: q.label, weightsGB: w, kvGB: kv, readGB };
     if (!hwr.cpuOnly && w + kv <= hwr.pool) {
       const ms = hwr.lookup ? hwr.lookup(model, qid, readGB) : null; // measured / scaled-from-measured speed, else null

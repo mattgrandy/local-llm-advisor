@@ -64,6 +64,10 @@ def verify(rid, m, bits, s, publisher):
             "tool": tool, "sha": api.get("sha"), "last_modified": api.get("lastModified"),
             "url": f"https://huggingface.co/{rid}", "publisher": publisher}
 
+def cfg_bits(repo):
+    try: return (get(f"https://huggingface.co/{repo}/raw/main/config.json").get("quantization") or {}).get("bits")
+    except Exception: return None
+
 def check_model(m):
     org, base = m["id"].split("/", 1)
     names = search(ORG, base)
@@ -79,6 +83,9 @@ def check_model(m):
             for s in OFFICIAL_SUFFIXES[bits]:
                 rid = official.get((base + s).lower())
                 if rid and (hit := verify(rid, m, bits, s, "official")): break
+            if not hit and (rid := official.get((base + "-MLX").lower())) and cfg_bits(rid) == bits:
+                # bare "<model>-MLX" repo (e.g. openbmb/MiniCPM5-15B-A2.5B-MLX): bit class read from its config.json quantization block
+                hit = verify(rid, m, bits, f"-MLX-{bits}bit", "official")
         if hit: repos.append(hit)
     return repos
 

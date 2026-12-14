@@ -1,435 +1,435 @@
 {
  "blog/index.html": {
-  "h": "92f1eb9c5a6c7925",
-  "d": "2026-12-07"
+  "h": "741121f812850b2e",
+  "d": "2026-12-14"
  },
  "blog/state-of-local-llm-hardware-oct-2026.html": {
-  "h": "9ddddf63207289c3",
-  "d": "2026-12-07"
+  "h": "18e1a6cf205bca8b",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-12b-on-rtx-3060-12gb.html": {
-  "h": "720b1ee24fc856df",
-  "d": "2026-12-07"
+  "h": "4174b97f6d13cdd4",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-12b-on-rtx-3090-24gb.html": {
-  "h": "2c8c0614ee936aa5",
-  "d": "2026-12-07"
+  "h": "f28710ca5ec4dffd",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-12b-on-rtx-4060ti-16gb.html": {
-  "h": "f904f6eb3bc833ef",
-  "d": "2026-12-07"
+  "h": "47b0b8319d775870",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-12b-on-rtx-4070-12gb.html": {
-  "h": "280ed32fd77bb145",
-  "d": "2026-12-07"
+  "h": "38f59779c8a34702",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-12b-on-rtx-4090-24gb.html": {
-  "h": "70b3a43a109792cb",
-  "d": "2026-12-07"
+  "h": "eab52e91451b1df8",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-12b-on-rtx-5070-12gb.html": {
-  "h": "db40586703db4e43",
-  "d": "2026-12-07"
+  "h": "a98f1a15f86bc866",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-12b-on-rtx-5090-32gb.html": {
-  "h": "1cc42db2e37c1cc2",
-  "d": "2026-12-07"
+  "h": "3d8e7e51a75804dc",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-26b-a4b-on-rtx-3090-24gb.html": {
-  "h": "61e68793c2d0b677",
-  "d": "2026-12-07"
+  "h": "d5ad02cc6c0f6ad1",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-26b-a4b-on-rtx-4090-24gb.html": {
-  "h": "bc8555550778612b",
-  "d": "2026-12-07"
+  "h": "32d5ed6c9ad2d186",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-26b-a4b-on-rtx-5090-32gb.html": {
-  "h": "944820899e5321c4",
-  "d": "2026-12-07"
+  "h": "4c7cf3d08dc18a71",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-31b-on-rtx-3090-24gb.html": {
-  "h": "93262a9b90dd07d1",
-  "d": "2026-12-07"
+  "h": "d7636aa6928b1d8b",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-31b-on-rtx-4090-24gb.html": {
-  "h": "15397e55c856fbd4",
-  "d": "2026-12-07"
+  "h": "ee954a4be23cd8fb",
+  "d": "2026-12-14"
  },
  "can-run/gemma-4-31b-on-rtx-5090-32gb.html": {
-  "h": "6879b4a924af4fef",
-  "d": "2026-12-07"
+  "h": "60a3fb13aa08f463",
+  "d": "2026-12-14"
  },
  "can-run/glm-4-5-air-on-dgx-spark-128gb.html": {
-  "h": "23931833cc3fed80",
-  "d": "2026-12-07"
+  "h": "aeb99d144369721e",
+  "d": "2026-12-14"
  },
  "can-run/glm-4-5-air-on-rtx-pro-6000-96gb.html": {
-  "h": "39037f250b9c9d3a",
-  "d": "2026-12-07"
+  "h": "36f82ac800808448",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-120b-on-dgx-spark-128gb.html": {
-  "h": "baa34d624c0fa3a0",
-  "d": "2026-12-07"
+  "h": "3f22b74bd8148909",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-120b-on-mac-studio-m3-ultra-96gb.html": {
-  "h": "9403ccea1bd3ef6f",
-  "d": "2026-12-07"
+  "h": "301fa7393ef71df3",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-120b-on-macbook-pro-m4-max-128gb.html": {
-  "h": "62e62255d3358bba",
-  "d": "2026-12-07"
+  "h": "e2b6a827a77a53b6",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-120b-on-macbook-pro-m5-max-128gb.html": {
-  "h": "c19aba252e79392e",
-  "d": "2026-12-07"
+  "h": "1a730b3119b8ddd5",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-120b-on-rtx-pro-6000-96gb.html": {
-  "h": "edfd907c60002030",
-  "d": "2026-12-07"
+  "h": "6221e0fe0fec7f3d",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-120b-on-strix-halo-128gb.html": {
-  "h": "e4a2cb836cf0295e",
-  "d": "2026-12-07"
+  "h": "2f97284ed88165b0",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-20b-on-macbook-air-m5-32gb.html": {
-  "h": "fc5bbde130ddfa8e",
-  "d": "2026-12-07"
+  "h": "6b249b6fbbaa711e",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-20b-on-rtx-3090-24gb.html": {
-  "h": "fb00e8d16917c6bf",
-  "d": "2026-12-07"
+  "h": "9f150ba7b5da4f81",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-20b-on-rtx-4060ti-16gb.html": {
-  "h": "cbe647a536e3ff46",
-  "d": "2026-12-07"
+  "h": "8f9523d38ed7ce90",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-20b-on-rtx-4090-24gb.html": {
-  "h": "f30bb309282cde02",
-  "d": "2026-12-07"
+  "h": "2b893ec8e2426369",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-20b-on-rtx-5070ti-16gb.html": {
-  "h": "8035a62649ec34c0",
-  "d": "2026-12-07"
+  "h": "060055661c57d043",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-20b-on-rtx-5080-16gb.html": {
-  "h": "b5bdcb7f207ff461",
-  "d": "2026-12-07"
+  "h": "5bb86845cd1718cd",
+  "d": "2026-12-14"
  },
  "can-run/gpt-oss-20b-on-rtx-5090-32gb.html": {
-  "h": "e9cd3c32ddba6549",
-  "d": "2026-12-07"
+  "h": "5cb59ba0b89b1104",
+  "d": "2026-12-14"
  },
  "can-run/index.html": {
-  "h": "f0725de864bbd411",
-  "d": "2026-12-07"
- },
- "can-run/ling-3-2-air-124b-a5-5b-on-dgx-spark-128gb.html": {
-  "h": "7933c6e1f470395b",
-  "d": "2026-12-07"
- },
- "can-run/ling-3-2-air-124b-a5-5b-on-macbook-pro-m5-max-128gb.html": {
-  "h": "254d2973e1712617",
-  "d": "2026-12-07"
+  "h": "60962884006ef736",
+  "d": "2026-12-14"
  },
  "can-run/ling-3-2-air-124b-a5-5b-on-strix-halo-128gb.html": {
-  "h": "ecef120d2fffc3ed",
-  "d": "2026-12-07"
- },
- "can-run/mellum2-1-12b-a2-5b-instruct-on-rtx-4060ti-16gb.html": {
-  "h": "891d3895f9ef5345",
-  "d": "2026-12-07"
+  "h": "095b76662943de3a",
+  "d": "2026-12-14"
  },
  "can-run/minicpm5-15b-a2-5b-on-rtx-3060-12gb.html": {
-  "h": "7d00d0a993d824c1",
-  "d": "2026-12-07"
+  "h": "bec719c37ed26b7c",
+  "d": "2026-12-14"
  },
  "can-run/mistral-small-3-2-24b-on-rtx-3090-24gb.html": {
-  "h": "a92b7234ea935502",
-  "d": "2026-12-07"
+  "h": "410b22e6d08b73af",
+  "d": "2026-12-14"
  },
  "can-run/mistral-small-3-2-24b-on-rtx-4060ti-16gb.html": {
-  "h": "f5716ddfe926b211",
-  "d": "2026-12-07"
+  "h": "8e3654540bece0ef",
+  "d": "2026-12-14"
  },
  "can-run/mistral-small-3-2-24b-on-rtx-4090-24gb.html": {
-  "h": "ab24359b8419e831",
-  "d": "2026-12-07"
+  "h": "cc39e3e5c4a9f0d1",
+  "d": "2026-12-14"
  },
  "can-run/mistral-small-3-2-24b-on-rtx-5090-32gb.html": {
-  "h": "985eacac7fbced34",
-  "d": "2026-12-07"
+  "h": "e09a8a1d547e8a8d",
+  "d": "2026-12-14"
+ },
+ "can-run/nanbeige4-3-3b-on-mac-m4-16gb.html": {
+  "h": "bc126ac075100b99",
+  "d": "2026-12-14"
+ },
+ "can-run/nanbeige4-3-3b-on-rtx-3060-12gb.html": {
+  "h": "ea780f2873580512",
+  "d": "2026-12-14"
+ },
+ "can-run/nanbeige4-3-3b-on-rtx-4060-8gb.html": {
+  "h": "3f5fbaa7c00715c1",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-4b-on-rtx-3060-12gb.html": {
-  "h": "77018b12234ecd36",
-  "d": "2026-12-07"
+  "h": "9557a37a2bdf29d2",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-4b-on-rtx-3090-24gb.html": {
-  "h": "00f4133a867d8b99",
-  "d": "2026-12-07"
+  "h": "891485221776d988",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-4b-on-rtx-4060-8gb.html": {
-  "h": "413accb037958a1e",
-  "d": "2026-12-07"
+  "h": "7c0963700e9cf33f",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-4b-on-rtx-4060ti-16gb.html": {
-  "h": "60ecbffadf0a8c0b",
-  "d": "2026-12-07"
+  "h": "346cc4a2ba6baf6b",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-4b-on-rtx-4070-12gb.html": {
-  "h": "866d8caefa94c72d",
-  "d": "2026-12-07"
+  "h": "c1b682c2278f3954",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-4b-on-rtx-4090-24gb.html": {
-  "h": "237dcc2a2145cea5",
-  "d": "2026-12-07"
+  "h": "d2583ca88b27ff5f",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-4b-on-rtx-5070-12gb.html": {
-  "h": "7e79f155d7b9cd0b",
-  "d": "2026-12-07"
+  "h": "0d2678256d6dd807",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-4b-on-rtx-5090-32gb.html": {
-  "h": "e5c88b524f8ce902",
-  "d": "2026-12-07"
+  "h": "864abdc5106505d6",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-mac-m4-16gb.html": {
-  "h": "d18b4a098e2ea0a0",
-  "d": "2026-12-07"
+  "h": "4a0ce397cfbcde63",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-rtx-3060-12gb.html": {
-  "h": "022505f8ad542910",
-  "d": "2026-12-07"
+  "h": "d89c9141be06d9a3",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-rtx-3090-24gb.html": {
-  "h": "1f71256ef43d8071",
-  "d": "2026-12-07"
+  "h": "c98a7773b42ed50e",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-rtx-4060-8gb.html": {
-  "h": "71bc95ec8386a62b",
-  "d": "2026-12-07"
+  "h": "f1fbcb9dc08e3053",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-rtx-4060ti-16gb.html": {
-  "h": "7403e91cef911ff6",
-  "d": "2026-12-07"
+  "h": "542d63eedb0d4ad6",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-rtx-4070-12gb.html": {
-  "h": "b3242c53068ba950",
-  "d": "2026-12-07"
+  "h": "825703c55c78b9c5",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-rtx-4090-24gb.html": {
-  "h": "53e26fa720fdb2fb",
-  "d": "2026-12-07"
+  "h": "9494303de49a2830",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-rtx-5070-12gb.html": {
-  "h": "a11248af814dafec",
-  "d": "2026-12-07"
+  "h": "930a3ad868d92b04",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-5-9b-on-rtx-5090-32gb.html": {
-  "h": "f45f8fba5af00d5f",
-  "d": "2026-12-07"
+  "h": "380d2be3e2425593",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-27b-on-macbook-pro-m5-pro-48gb.html": {
-  "h": "2924eceac6deb5cb",
-  "d": "2026-12-07"
+  "h": "4dc03f78f38ddd2f",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-27b-on-rtx-3090-24gb.html": {
-  "h": "ce6b09d4e2f699cd",
-  "d": "2026-12-07"
+  "h": "d085d7463294c3d5",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-27b-on-rtx-4090-24gb.html": {
-  "h": "9e311fef87322dd2",
-  "d": "2026-12-07"
+  "h": "5c54186bdcaca4d4",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-27b-on-rtx-5090-32gb.html": {
-  "h": "7849d173a7d00618",
-  "d": "2026-12-07"
+  "h": "639ae8aa8e26c34d",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-35b-a3b-on-mac-m4-pro-64gb.html": {
-  "h": "bfdd6a639248c036",
-  "d": "2026-12-07"
+  "h": "488d6a4495208d69",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-35b-a3b-on-rtx-3090-24gb.html": {
-  "h": "7ef3d4d10fb032a6",
-  "d": "2026-12-07"
+  "h": "4e6d78f9053474d5",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-35b-a3b-on-rtx-4090-24gb.html": {
-  "h": "628bfb0542000ba2",
-  "d": "2026-12-07"
+  "h": "5c0e315a5745c3b6",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-35b-a3b-on-rtx-5090-32gb.html": {
-  "h": "064eae6a92398be9",
-  "d": "2026-12-07"
+  "h": "ae0bfb51ed6063eb",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-6-35b-a3b-on-strix-halo-128gb.html": {
-  "h": "bd8526801fd50b20",
-  "d": "2026-12-07"
+  "h": "ed3ca97c82d58edd",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-8-27b-on-rtx-3090-24gb.html": {
-  "h": "026d369a77dff6f6",
-  "d": "2026-12-07"
+  "h": "bf01a6c18dc05c25",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-8-27b-on-rtx-4090-24gb.html": {
-  "h": "9cde705c97884fd3",
-  "d": "2026-12-07"
+  "h": "b12739770bd7fa53",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-8-27b-on-rtx-5090-32gb.html": {
-  "h": "70cdea5fe9ee4da1",
-  "d": "2026-12-07"
+  "h": "b6f7265b490b4ef4",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-coder-30b-a3b-on-rtx-3090-24gb.html": {
-  "h": "401c248fff92db0a",
-  "d": "2026-12-07"
+  "h": "1621dc8854b35c15",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-coder-30b-a3b-on-rtx-4090-24gb.html": {
-  "h": "e9b723ae3067713f",
-  "d": "2026-12-07"
+  "h": "fa0438520ba24c25",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-coder-30b-a3b-on-rtx-5090-32gb.html": {
-  "h": "63b774bfa741ba25",
-  "d": "2026-12-07"
+  "h": "7e6ef801eab221ed",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-vl-8b-on-rtx-3060-12gb.html": {
-  "h": "35964e4804dc1513",
-  "d": "2026-12-07"
+  "h": "6faca741e3626499",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-vl-8b-on-rtx-3090-24gb.html": {
-  "h": "87db59646572df6b",
-  "d": "2026-12-07"
+  "h": "4d56c0c26d05c8cf",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-vl-8b-on-rtx-4060-8gb.html": {
   "h": "c66adb640272f09e",
   "d": "2026-11-11"
  },
  "can-run/qwen3-vl-8b-on-rtx-4060ti-16gb.html": {
-  "h": "b1827f8763cebe91",
-  "d": "2026-12-07"
+  "h": "9d8cbd557c628ae0",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-vl-8b-on-rtx-4070-12gb.html": {
-  "h": "36a51a61cb90a8bb",
-  "d": "2026-12-07"
+  "h": "6a6845c89806ccbd",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-vl-8b-on-rtx-4090-24gb.html": {
-  "h": "a9f74147c52a013c",
-  "d": "2026-12-07"
+  "h": "6cad3368d251b01e",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-vl-8b-on-rtx-5070-12gb.html": {
-  "h": "1477c254ae7683a2",
-  "d": "2026-12-07"
+  "h": "2e05d2ca9bc9a645",
+  "d": "2026-12-14"
  },
  "can-run/qwen3-vl-8b-on-rtx-5090-32gb.html": {
-  "h": "17e77f863186e381",
-  "d": "2026-12-07"
+  "h": "fd2c8eca0b1038a3",
+  "d": "2026-12-14"
  },
  "can-run/qwen4-35b-a3b-on-dgx-spark-128gb.html": {
-  "h": "e601eb87a8c3842c",
-  "d": "2026-12-07"
+  "h": "c3d97f317badc18e",
+  "d": "2026-12-14"
  },
  "can-run/qwen4-35b-a3b-on-macbook-pro-m5-max-128gb.html": {
-  "h": "d159b5f5fe6a254d",
-  "d": "2026-12-07"
+  "h": "05afeed301fab95a",
+  "d": "2026-12-14"
  },
  "can-run/qwen4-35b-a3b-on-strix-halo-128gb.html": {
-  "h": "dd87dfb115ce0843",
-  "d": "2026-12-07"
+  "h": "3a2c99a482bc6424",
+  "d": "2026-12-14"
  },
  "compare/dual-rtx-3090-48gb-vs-rtx-5090-32gb.html": {
-  "h": "7b35b97ed39853f4",
-  "d": "2026-12-07"
+  "h": "94b1acafd33cb446",
+  "d": "2026-12-14"
  },
  "compare/dual-rtx-3090-48gb-vs-rtx-pro-6000-96gb.html": {
-  "h": "260294ff60075b2e",
-  "d": "2026-12-07"
+  "h": "4cfb957cf3586f31",
+  "d": "2026-12-14"
  },
  "compare/index.html": {
-  "h": "2c7d603bc7b9bfd3",
-  "d": "2026-12-07"
+  "h": "9a6a3dbb1142e12d",
+  "d": "2026-12-14"
  },
  "compare/mac-studio-m3-ultra-96gb-vs-dual-rtx-3090-48gb.html": {
-  "h": "c5d6af32854b808d",
-  "d": "2026-12-07"
+  "h": "c2e71e0cc2ad3087",
+  "d": "2026-12-14"
  },
  "compare/macbook-pro-m4-max-128gb-vs-rtx-4090-24gb.html": {
-  "h": "e762be0b47c85691",
-  "d": "2026-12-07"
+  "h": "085ce751ad559e41",
+  "d": "2026-12-14"
  },
  "compare/macbook-pro-m5-max-128gb-vs-macbook-pro-m4-max-128gb.html": {
-  "h": "e63a4017111bc29f",
-  "d": "2026-12-07"
+  "h": "8e6fd248fcbf6a4e",
+  "d": "2026-12-14"
  },
  "compare/rtx-3060-12gb-vs-rtx-4060-8gb.html": {
-  "h": "e7772930f8f1e81d",
-  "d": "2026-12-07"
+  "h": "a2fcf014521ef335",
+  "d": "2026-12-14"
  },
  "compare/rtx-3090-24gb-vs-rtx-4090-24gb.html": {
-  "h": "0bfae136853fbfb6",
-  "d": "2026-12-07"
+  "h": "c18285cf68880320",
+  "d": "2026-12-14"
  },
  "compare/rtx-3090-24gb-vs-rtx-5090-32gb.html": {
-  "h": "2cd55e57e6d4f851",
-  "d": "2026-12-07"
+  "h": "0308b76450e2543c",
+  "d": "2026-12-14"
  },
  "compare/rtx-3090-24gb-vs-rx-7900-xtx-24gb.html": {
-  "h": "fe0a3fd814a485a9",
-  "d": "2026-12-07"
+  "h": "0f65c988456d1a55",
+  "d": "2026-12-14"
  },
  "compare/rtx-4070-12gb-vs-rtx-5070-12gb.html": {
-  "h": "c62f0010a2d0c26b",
-  "d": "2026-12-07"
+  "h": "66d478aaf988f45a",
+  "d": "2026-12-14"
  },
  "compare/rtx-4090-24gb-vs-rtx-5090-32gb.html": {
-  "h": "226d9c57dad146e7",
-  "d": "2026-12-07"
+  "h": "2e25606d1813cb1c",
+  "d": "2026-12-14"
  },
  "compare/rtx-4090-24gb-vs-rx-7900-xtx-24gb.html": {
-  "h": "caf30e7a830e3023",
-  "d": "2026-12-07"
+  "h": "97c984450c47ce7b",
+  "d": "2026-12-14"
  },
  "compare/rtx-5060ti-16gb-vs-rtx-3060-12gb.html": {
-  "h": "8e33fcf13f393e02",
-  "d": "2026-12-07"
+  "h": "070b274a36412fb8",
+  "d": "2026-12-14"
  },
  "compare/rtx-5060ti-16gb-vs-rtx-4060ti-16gb.html": {
-  "h": "345972ac5783552f",
-  "d": "2026-12-07"
+  "h": "47f9ad2784e74888",
+  "d": "2026-12-14"
  },
  "compare/rtx-5060ti-16gb-vs-rtx-5070ti-16gb.html": {
-  "h": "7340eb65091ca939",
-  "d": "2026-12-07"
+  "h": "9efe204bf07b22a7",
+  "d": "2026-12-14"
  },
  "compare/rtx-5070ti-16gb-vs-rtx-4060ti-16gb.html": {
-  "h": "0cb054aec4f3f48f",
-  "d": "2026-12-07"
+  "h": "63e14d54fe70eb93",
+  "d": "2026-12-14"
  },
  "compare/rtx-5080-16gb-vs-rtx-4090-24gb.html": {
-  "h": "010ea804fde5c907",
-  "d": "2026-12-07"
+  "h": "5b5a08f531d104de",
+  "d": "2026-12-14"
  },
  "compare/strix-halo-128gb-vs-dgx-spark-128gb.html": {
-  "h": "06ec5d67fc06ffb1",
-  "d": "2026-12-07"
+  "h": "ed4027aa86503778",
+  "d": "2026-12-14"
  },
  "compare/strix-halo-128gb-vs-macbook-pro-m4-max-128gb.html": {
-  "h": "d044e9aee7e3d54c",
-  "d": "2026-12-07"
+  "h": "94798958acd8004b",
+  "d": "2026-12-14"
  },
  "data-sources.html": {
-  "h": "8580f3522cc39658",
-  "d": "2026-12-07"
+  "h": "2aebba897d9246f5",
+  "d": "2026-12-14"
  },
  "embed/index.html": {
   "h": "8c38e5bc7e5acfc2",
   "d": "2026-11-11"
  },
  "guides/best-local-llm-mac-16gb.html": {
-  "h": "f16fd1228c137b82",
-  "d": "2026-12-07"
+  "h": "00f9ab02714a3d41",
+  "d": "2026-12-14"
  },
  "guides/best-local-llm-mac-24gb.html": {
-  "h": "44756020f320a4d3",
-  "d": "2026-12-07"
+  "h": "25cf4fc20dcdd784",
+  "d": "2026-12-14"
  },
  "guides/best-local-llm-mac-32gb.html": {
-  "h": "d034ea735a56fb3a",
-  "d": "2026-12-07"
+  "h": "1b9cecb047608769",
+  "d": "2026-12-14"
  },
  "guides/index.html": {
   "h": "971f3f52eba9b340",
@@ -440,351 +440,355 @@
   "d": "2026-11-11"
  },
  "hardware/dgx-spark-128gb.html": {
-  "h": "edbfb01068198fff",
-  "d": "2026-12-07"
+  "h": "7ca725f3e2549d2b",
+  "d": "2026-12-14"
  },
  "hardware/dgx-spark-64gb.html": {
-  "h": "4a985cbae9dc0bfe",
-  "d": "2026-12-07"
+  "h": "43ae7626db1b32a3",
+  "d": "2026-12-14"
  },
  "hardware/dual-rtx-3090-48gb.html": {
-  "h": "0bce6cfea20449f3",
-  "d": "2026-12-07"
+  "h": "4bc825cbfd31ed9e",
+  "d": "2026-12-14"
  },
  "hardware/index.html": {
   "h": "834c42418f956fec",
   "d": "2026-11-11"
  },
  "hardware/mac-m4-16gb.html": {
-  "h": "00b6d9b365f20a8b",
-  "d": "2026-12-07"
+  "h": "3c12f4fbc213e343",
+  "d": "2026-12-14"
  },
  "hardware/mac-m4-pro-64gb.html": {
-  "h": "fd50f300238c3f87",
-  "d": "2026-12-07"
+  "h": "5835b3390257c767",
+  "d": "2026-12-14"
  },
  "hardware/mac-mini-m6-32gb.html": {
-  "h": "264e024fff0d892e",
-  "d": "2026-12-07"
+  "h": "cf1f07df781a5959",
+  "d": "2026-12-14"
  },
  "hardware/mac-studio-m3-ultra-96gb.html": {
-  "h": "4c231fd726bc96fd",
-  "d": "2026-12-07"
+  "h": "b5f76c9f2f28e4b1",
+  "d": "2026-12-14"
  },
  "hardware/mac-studio-m5-max-128gb.html": {
-  "h": "d7677eecc7a39f83",
-  "d": "2026-12-07"
+  "h": "e166ded0e64c0d10",
+  "d": "2026-12-14"
  },
  "hardware/mac-studio-m5-ultra-256gb.html": {
-  "h": "f1a5b8b696ff07b5",
-  "d": "2026-12-07"
+  "h": "ff841034fb2ee1dc",
+  "d": "2026-12-14"
  },
  "hardware/mac-studio-m5-ultra-512gb.html": {
-  "h": "697d852ce113cf2d",
-  "d": "2026-12-07"
+  "h": "d411f424de0e5b09",
+  "d": "2026-12-14"
  },
  "hardware/macbook-air-m5-32gb.html": {
-  "h": "2e99287eefb573cd",
-  "d": "2026-12-07"
+  "h": "e9e384725b7cdfcb",
+  "d": "2026-12-14"
  },
  "hardware/macbook-pro-m4-max-128gb.html": {
-  "h": "ee24c30f78f754fb",
-  "d": "2026-12-07"
+  "h": "850df26ff4cfc4f2",
+  "d": "2026-12-14"
  },
  "hardware/macbook-pro-m5-max-128gb.html": {
-  "h": "4e9cce58cbceeb0b",
-  "d": "2026-12-07"
+  "h": "24c8c1994942e73b",
+  "d": "2026-12-14"
  },
  "hardware/macbook-pro-m5-pro-48gb.html": {
-  "h": "c9c3e6551b9022ae",
-  "d": "2026-12-07"
+  "h": "17897c1dde19be03",
+  "d": "2026-12-14"
  },
  "hardware/macbook-pro-m6-32gb.html": {
-  "h": "44e4468b236d23f8",
-  "d": "2026-12-07"
+  "h": "d1c03b9dc6281673",
+  "d": "2026-12-14"
  },
  "hardware/rtx-3060-12gb.html": {
-  "h": "90b15f4ceefab7f7",
-  "d": "2026-12-07"
+  "h": "b4a89d19dd6813f8",
+  "d": "2026-12-14"
  },
  "hardware/rtx-3090-24gb.html": {
-  "h": "9cfebc6144dba4d5",
-  "d": "2026-12-07"
+  "h": "32ce58049ca8f6a2",
+  "d": "2026-12-14"
  },
  "hardware/rtx-4060-8gb.html": {
-  "h": "aa81d97e9b9f6c92",
-  "d": "2026-12-07"
+  "h": "f52caf39640ec71c",
+  "d": "2026-12-14"
  },
  "hardware/rtx-4060ti-16gb.html": {
-  "h": "fb17c5efd344a46a",
-  "d": "2026-12-07"
+  "h": "9fa68769b05c8131",
+  "d": "2026-12-14"
  },
  "hardware/rtx-4070-12gb.html": {
-  "h": "3ab7aa280fd4dfed",
-  "d": "2026-12-07"
+  "h": "c0876231cbd72f9f",
+  "d": "2026-12-14"
  },
  "hardware/rtx-4090-24gb.html": {
-  "h": "8fecca5db8cf7a4d",
-  "d": "2026-12-07"
+  "h": "bcc825727f698b6b",
+  "d": "2026-12-14"
  },
  "hardware/rtx-5060ti-16gb.html": {
-  "h": "cca87f24861a7385",
-  "d": "2026-12-07"
+  "h": "30c6e292e55575b2",
+  "d": "2026-12-14"
  },
  "hardware/rtx-5070-12gb.html": {
-  "h": "809824e864a5fabc",
-  "d": "2026-12-07"
+  "h": "b7c73565ca4db94b",
+  "d": "2026-12-14"
  },
  "hardware/rtx-5070ti-16gb.html": {
-  "h": "92ab8194f530672d",
-  "d": "2026-12-07"
+  "h": "065ac748acff40b7",
+  "d": "2026-12-14"
  },
  "hardware/rtx-5080-16gb.html": {
-  "h": "bac2912fbdc4bfe7",
-  "d": "2026-12-07"
+  "h": "a22d22cabc49f8e8",
+  "d": "2026-12-14"
  },
  "hardware/rtx-5090-32gb.html": {
-  "h": "f153c0d52488c98a",
-  "d": "2026-12-07"
+  "h": "94483b790cbdd1d9",
+  "d": "2026-12-14"
  },
  "hardware/rtx-pro-6000-96gb.html": {
-  "h": "496609c7e3e4e407",
-  "d": "2026-12-07"
+  "h": "cea679468b4f8122",
+  "d": "2026-12-14"
  },
  "hardware/rtx-spark-n1x-128gb.html": {
-  "h": "914dfba702b03b67",
-  "d": "2026-12-07"
+  "h": "1b2c48a996184c69",
+  "d": "2026-12-14"
  },
  "hardware/rx-7900-xtx-24gb.html": {
-  "h": "49e527d986c7c59d",
-  "d": "2026-12-07"
+  "h": "98dfbc7d305ac71a",
+  "d": "2026-12-14"
  },
  "hardware/ryzen-ai-halo-495-192gb.html": {
-  "h": "88f568e2ecb442b3",
-  "d": "2026-12-07"
+  "h": "ff45e6b5789eaaf7",
+  "d": "2026-12-14"
  },
  "hardware/strix-halo-128gb.html": {
-  "h": "5340ffe09868ecca",
-  "d": "2026-12-07"
+  "h": "1d9b9a61369010a0",
+  "d": "2026-12-14"
  },
  "index.html": {
   "h": "59a373a10b875489",
   "d": "2026-11-11"
  },
  "leaderboard.html": {
-  "h": "2113510f622ea417",
-  "d": "2026-12-07"
+  "h": "0c46da8593813b96",
+  "d": "2026-12-14"
  },
  "models/deepseek-r1-distill-qwen-32b.html": {
-  "h": "c55ef8cc4f7ae981",
-  "d": "2026-12-07"
+  "h": "2b8ef918942e442b",
+  "d": "2026-12-14"
  },
  "models/deepseek-r1-distill-qwen-7b.html": {
-  "h": "638d32afe64c0d76",
-  "d": "2026-12-07"
+  "h": "21efbcced9bd6db8",
+  "d": "2026-12-14"
  },
  "models/flint-40b-a2-5b.html": {
-  "h": "7582478e34b956b3",
-  "d": "2026-12-07"
+  "h": "18233cbcbf474857",
+  "d": "2026-12-14"
  },
  "models/gemma-4-12b.html": {
-  "h": "e13967ac1308a163",
-  "d": "2026-12-07"
+  "h": "fd9efb3ef5705e08",
+  "d": "2026-12-14"
  },
  "models/gemma-4-26b-a4b.html": {
-  "h": "1b820ee1e3531394",
-  "d": "2026-12-07"
+  "h": "559e485de8933d02",
+  "d": "2026-12-14"
  },
  "models/gemma-4-31b.html": {
-  "h": "07bb31e274358911",
-  "d": "2026-12-07"
+  "h": "e580f184b1c067de",
+  "d": "2026-12-14"
  },
  "models/gemma-4-e4b.html": {
-  "h": "93a34ba45eccb964",
-  "d": "2026-12-07"
+  "h": "e97f4f9452c945f9",
+  "d": "2026-12-14"
  },
  "models/glm-4-5-air.html": {
-  "h": "a65ae6f6c03890d3",
-  "d": "2026-12-07"
+  "h": "16dcc329f623e02f",
+  "d": "2026-12-14"
  },
  "models/glm-4-7-flash.html": {
-  "h": "cf997fcc586982a1",
-  "d": "2026-12-07"
+  "h": "27eb2933aa3a208a",
+  "d": "2026-12-14"
  },
  "models/gpt-oss-120b.html": {
-  "h": "043c1958971b4c8a",
-  "d": "2026-12-07"
+  "h": "9474e64345bc25c5",
+  "d": "2026-12-14"
  },
  "models/gpt-oss-20b.html": {
-  "h": "1df3ae6c09b03351",
-  "d": "2026-12-07"
+  "h": "014148e4c9f153cb",
+  "d": "2026-12-14"
  },
  "models/index.html": {
-  "h": "b9b9a477a1898e1e",
-  "d": "2026-12-07"
+  "h": "184230fcb1ae7ff5",
+  "d": "2026-12-14"
  },
  "models/inkling-2-mini.html": {
-  "h": "49ca46479a64d461",
-  "d": "2026-12-07"
+  "h": "5e53e0a43e544557",
+  "d": "2026-12-14"
  },
  "models/laguna-xs-2-1.html": {
-  "h": "066ea6e470b1213d",
-  "d": "2026-12-07"
+  "h": "410367d8bfa54305",
+  "d": "2026-12-14"
  },
  "models/lfm2-5-24b-a2b.html": {
-  "h": "0f26d16f680d61a1",
-  "d": "2026-12-07"
+  "h": "e2393fe5721ee424",
+  "d": "2026-12-14"
  },
  "models/lfm3-1-7b.html": {
-  "h": "84ef64e5c365c51a",
-  "d": "2026-12-07"
+  "h": "68831aa33d611420",
+  "d": "2026-12-14"
  },
  "models/ling-3-2-air-124b-a5-5b.html": {
-  "h": "6180e872d959480d",
-  "d": "2026-12-07"
+  "h": "2226b1f2f5aed513",
+  "d": "2026-12-14"
  },
  "models/llama-3-3-70b.html": {
-  "h": "2ddcfce8c31fb247",
-  "d": "2026-12-07"
+  "h": "d272c82142b1a8aa",
+  "d": "2026-12-14"
  },
  "models/mellum2-1-12b-a2-5b-instruct.html": {
-  "h": "a6985b951247a148",
-  "d": "2026-12-07"
+  "h": "7a47f887389308a0",
+  "d": "2026-12-14"
  },
  "models/minicpm5-15b-a2-5b.html": {
-  "h": "f74b385eff17d3e0",
-  "d": "2026-12-07"
+  "h": "6df1983a71d96e10",
+  "d": "2026-12-14"
  },
  "models/mistral-small-3-2-24b.html": {
-  "h": "d24028581c652bc2",
-  "d": "2026-12-07"
+  "h": "6496acfa14d89ec5",
+  "d": "2026-12-14"
  },
  "models/nanbeige4-3-33b.html": {
-  "h": "379d8f85f7576662",
-  "d": "2026-12-07"
+  "h": "f0844d870f9e83ef",
+  "d": "2026-12-14"
+ },
+ "models/nanbeige4-3-3b.html": {
+  "h": "ec13037019f9c53a",
+  "d": "2026-12-14"
  },
  "models/nemotron-3-5-lightning-30b-a3b.html": {
-  "h": "ba15627353b1a6fc",
-  "d": "2026-12-07"
+  "h": "e6ddf9bfc29f629a",
+  "d": "2026-12-14"
  },
  "models/nemotron-3-5-super-vl-120b-a12b.html": {
-  "h": "ec687365e6d873a9",
-  "d": "2026-12-07"
+  "h": "1f87e4ca197483f3",
+  "d": "2026-12-14"
  },
  "models/nemotron-3-nano-30b-a3b.html": {
-  "h": "6bf249311f5c75c3",
-  "d": "2026-12-07"
+  "h": "787f4bd919140588",
+  "d": "2026-12-14"
  },
  "models/nemotron-3-nano-4b.html": {
-  "h": "a7df2c7eb893f7d2",
-  "d": "2026-12-07"
+  "h": "773c9fddf42e3d7d",
+  "d": "2026-12-14"
  },
  "models/ornith-1-5-35b-a3b.html": {
-  "h": "266d325a954d093b",
-  "d": "2026-12-07"
+  "h": "8505213990ff24fd",
+  "d": "2026-12-14"
  },
  "models/ornith-1-5-9b.html": {
-  "h": "43d5d8f344ab2392",
-  "d": "2026-12-07"
+  "h": "ad87f866d4cb379f",
+  "d": "2026-12-14"
  },
  "models/popular.html": {
-  "h": "e9e646e8e0a301c0",
-  "d": "2026-12-07"
+  "h": "84c55baefd24b07c",
+  "d": "2026-12-14"
  },
  "models/qwen3-5-4b.html": {
-  "h": "13254a0bbf7e0ad2",
-  "d": "2026-12-07"
+  "h": "6b0061fc514ceb00",
+  "d": "2026-12-14"
  },
  "models/qwen3-5-9b.html": {
-  "h": "47763f797ca74558",
-  "d": "2026-12-07"
+  "h": "f2b85fb0c7e4f8ae",
+  "d": "2026-12-14"
  },
  "models/qwen3-6-27b.html": {
-  "h": "be8738d3c619f098",
-  "d": "2026-12-07"
+  "h": "dfc09887e10f8649",
+  "d": "2026-12-14"
  },
  "models/qwen3-6-35b-a3b.html": {
-  "h": "f1a6fb715335b41e",
-  "d": "2026-12-07"
+  "h": "69f35ac4be1c43ce",
+  "d": "2026-12-14"
  },
  "models/qwen3-8-27b.html": {
-  "h": "5d6aba5af67aef12",
-  "d": "2026-12-07"
+  "h": "d12c2061b8a0419e",
+  "d": "2026-12-14"
  },
  "models/qwen3-8-flash-next.html": {
-  "h": "981cf0558c5d47b7",
-  "d": "2026-12-07"
+  "h": "0c30d43bd2210922",
+  "d": "2026-12-14"
  },
  "models/qwen3-coder-30b-a3b.html": {
-  "h": "d4d5c8b5014c3f7c",
-  "d": "2026-12-07"
+  "h": "0c83fc045da8a057",
+  "d": "2026-12-14"
  },
  "models/qwen3-vl-8b.html": {
-  "h": "19771c6229d28a83",
-  "d": "2026-12-07"
+  "h": "e274bae20ba9741c",
+  "d": "2026-12-14"
  },
  "models/qwen4-35b-a3b.html": {
-  "h": "99cd4f6cefbe83c6",
-  "d": "2026-12-07"
+  "h": "345954288069668b",
+  "d": "2026-12-14"
  },
  "models/ripple-65b-preview.html": {
-  "h": "4f526644853e6b51",
-  "d": "2026-12-07"
+  "h": "2fc8e1973b5d6f7f",
+  "d": "2026-12-14"
  },
  "submit.html": {
   "h": "81a3726ba575b704",
   "d": "2026-11-11"
  },
  "vram/128gb.html": {
-  "h": "1eccbee2c8390939",
-  "d": "2026-12-07"
+  "h": "1d472ca590f4dc6e",
+  "d": "2026-12-14"
  },
  "vram/12gb.html": {
-  "h": "d1eafd1ce0247a15",
-  "d": "2026-12-07"
+  "h": "d235b353a57827b6",
+  "d": "2026-12-14"
  },
  "vram/16gb.html": {
-  "h": "be30700d0b5a926d",
-  "d": "2026-12-07"
+  "h": "7387f14b0f9ab5c3",
+  "d": "2026-12-14"
  },
  "vram/192gb.html": {
-  "h": "72f10547db030fd6",
-  "d": "2026-12-07"
+  "h": "98eb068fb328c270",
+  "d": "2026-12-14"
  },
  "vram/24gb.html": {
-  "h": "8998d4fa1beb473c",
-  "d": "2026-12-07"
+  "h": "cc6e710c5026f9b6",
+  "d": "2026-12-14"
  },
  "vram/256gb.html": {
-  "h": "beb6d89a62a5edef",
-  "d": "2026-12-07"
+  "h": "4aab621418e6b905",
+  "d": "2026-12-14"
  },
  "vram/32gb.html": {
-  "h": "650db0d213f00d17",
-  "d": "2026-12-07"
+  "h": "4026343b2f58b283",
+  "d": "2026-12-14"
  },
  "vram/48gb.html": {
-  "h": "4d3b8f48e78fa856",
-  "d": "2026-12-07"
+  "h": "f54de6628977b2da",
+  "d": "2026-12-14"
  },
  "vram/512gb.html": {
-  "h": "e854e3ff02b87b0a",
-  "d": "2026-12-07"
+  "h": "7d41eba64376c1c4",
+  "d": "2026-12-14"
  },
  "vram/64gb.html": {
-  "h": "215b73d6b9cca988",
-  "d": "2026-12-07"
+  "h": "0205349824e3e73f",
+  "d": "2026-12-14"
  },
  "vram/8gb.html": {
-  "h": "c13032f2b70c3e52",
-  "d": "2026-12-07"
+  "h": "bc38c47316435c18",
+  "d": "2026-12-14"
  },
  "vram/96gb.html": {
-  "h": "af89a8c4874e01da",
-  "d": "2026-12-07"
+  "h": "19c77a721631a6f8",
+  "d": "2026-12-14"
  },
  "vram/index.html": {
-  "h": "858716ee6fa6f27b",
-  "d": "2026-12-07"
+  "h": "46a92aaf3ec961fb",
+  "d": "2026-12-14"
  }
 }

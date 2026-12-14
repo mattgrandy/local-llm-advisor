@@ -205,6 +205,21 @@
       "hw": "rtx-3060-12gb",
       "model": "openbmb/MiniCPM5-15B-A2.5B",
       "added": "2026-12-07"
+    },
+    {
+      "hw": "rtx-4060-8gb",
+      "model": "Nanbeige/Nanbeige4.3-3B",
+      "added": "2026-12-14"
+    },
+    {
+      "hw": "rtx-3060-12gb",
+      "model": "Nanbeige/Nanbeige4.3-3B",
+      "added": "2026-12-14"
+    },
+    {
+      "hw": "mac-m4-16gb",
+      "model": "Nanbeige/Nanbeige4.3-3B",
+      "added": "2026-12-14"
     }
   ]
 }
