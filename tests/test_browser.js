@@ -62,7 +62,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
       assert(lc.length === yarn.length + nat.length, `1M results = YaRN (${yarn.length}) + native-1M (${nat.length}) models, got ${lc.length}`);
       assert(lc.filter(c => yarn.some(n => c.n.includes(n))).every(c => /extended context/.test(c.t) && /estimated/.test(c.t) && /--rope-scale \d/.test(c.t)), "YaRN-documented models at 1M all flagged extended + estimated");
       assert(lc.filter(c => nat.some(n => c.n.includes(n))).every(c => !/--rope-scale/.test(c.t)), "native 1M models need no rope scaling"); }
-    assert(!lc.some(c => /gpt-oss|Mistral|GLM|Gemma/.test(c.n)), "models capped at their max are not offered at 1M");
+    assert(!lc.some(c => /gpt-oss|Mistral Small|GLM|Gemma/.test(c.n)), "models capped at their max are not offered at 1M"); // 2026-12-21: Mistral 5 Nano (NemoChonk) is native 1M, so match Mistral Small only
     const ex = await pg.$eval("#excluded", e => e.textContent); assert(/gpt-oss 120B \(max context 128k\)/.test(ex) && /Gemma 4 31B \(max context 256k\)/.test(ex), "excluded models list real max: " + ex);
     assert(/flash attention/.test(await pg.$eval("#ctxnote", e => e.textContent)), "long-context note");
     assert(/Beyond 128k the slowdown is extrapolated/.test(lc[0].t) && !/measured ~/.test(lc[0].t.split("At 1M depth")[1] || ""), "no measured claim at depth");

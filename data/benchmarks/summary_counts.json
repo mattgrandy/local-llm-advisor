@@ -1,17 +1,17 @@
 {
- "rows_total": 10473,
+ "rows_total": 10501,
  "dropped_dup_of_scoreboard": 425,
  "dropped_author_flagged_invalid": 2,
  "dropped_nonpositive": 0,
  "counts_by_source_raw": {
   "discussion-15013-scoreboard-tables": 112,
-  "discussion-15013-comments": 1412,
+  "discussion-15013-comments": 1414,
   "discussion-4167-scoreboard-tables": 108,
   "discussion-4167-comments": 259,
   "discussion-15021-scoreboard-tables": 46,
-  "discussion-15021-comments": 453,
+  "discussion-15021-comments": 457,
   "discussion-10879-scoreboard-tables": 236,
-  "discussion-10879-comments": 1500,
+  "discussion-10879-comments": 1508,
   "discussion-16578-body": 0,
   "discussion-16578-comments": 318,
   "discussion-23659-body": 28,
@@ -34,14 +34,14 @@
  },
  "counts_by_source_final": {
   "llamacpp-discussion-15013-scoreboard": 112,
-  "llamacpp-discussion-15013-comments": 1309,
+  "llamacpp-discussion-15013-comments": 1311,
   "llamacpp-discussion-4167-summary": 96,
   "llamacpp-discussion-4167-m2ultra-history": 12,
   "llamacpp-discussion-4167-comments": 172,
   "llamacpp-discussion-15021-scoreboard": 46,
-  "llamacpp-discussion-15021-comments": 414,
+  "llamacpp-discussion-15021-comments": 418,
   "llamacpp-discussion-10879-scoreboard": 236,
-  "llamacpp-discussion-10879-comments": 1302,
+  "llamacpp-discussion-10879-comments": 1310,
   "llamacpp-discussion-16578-comments": 318,
   "llamacpp-discussion-23659-body": 28,
   "llamacpp-benches-dgx-spark": 138,
@@ -61,10 +61,10 @@
  "notes": {
   "discussion-15013": {
    "title": "Performance of llama.cpp on Nvidia CUDA",
-   "comments_total": 242,
-   "replies_included_in_comment_list": 106,
-   "top_level": 136,
-   "comments_with_bench_tables": 143
+   "comments_total": 246,
+   "replies_included_in_comment_list": 107,
+   "top_level": 139,
+   "comments_with_bench_tables": 144
   },
   "discussion-4167": {
    "title": "Performance of llama.cpp on Apple Silicon M-series",
@@ -75,17 +75,17 @@
   },
   "discussion-15021": {
    "title": "Performance of llama.cpp on AMD ROCm (HIP)",
-   "comments_total": 221,
+   "comments_total": 222,
    "replies_included_in_comment_list": 140,
-   "top_level": 81,
-   "comments_with_bench_tables": 103
+   "top_level": 82,
+   "comments_with_bench_tables": 104
   },
   "discussion-10879": {
    "title": "Performance of llama.cpp with Vulkan",
-   "comments_total": 818,
-   "replies_included_in_comment_list": 489,
-   "top_level": 329,
-   "comments_with_bench_tables": 408
+   "comments_total": 822,
+   "replies_included_in_comment_list": 491,
+   "top_level": 331,
+   "comments_with_bench_tables": 411
   },
   "discussion-16578": {
    "title": "Performance of llama.cpp on NVIDIA DGX Spark",
@@ -142,19 +142,19 @@
    "license": "CC-BY-4.0"
   }
  },
- "rows_with_hw_id": 2554,
- "rows_device_unknown": 761,
- "generated": "2026-12-14 09:24 MST",
+ "rows_with_hw_id": 2559,
+ "rows_device_unknown": 763,
+ "generated": "2026-12-21 09:26 MST",
  "localscore": {
-  "rows": 1825,
-  "model_page_rows": 1815,
+  "rows": 1833,
+  "model_page_rows": 1823,
   "latest_rows": 10,
-  "hw_matched": 167,
-  "retrieved": "2026-12-14"
+  "hw_matched": 166,
+  "retrieved": "2026-12-21"
  },
  "pass2": {
-  "date": "2026-12-14",
-  "new_rows": 3104,
+  "date": "2026-12-21",
+  "new_rows": 3110,
   "by_source": {
    "llamacpp-discussion-15396": 942,
    "llamacpp-pr-16634": 26,
@@ -177,7 +177,7 @@
    "llamacpp-pr-28439": 5,
    "llamacpp-pr-25893": 40,
    "llamacpp-pr-19769": 2,
-   "hf-witcheer-rtx-5090-benchmarks": 192,
+   "hf-witcheer-rtx-5090-benchmarks": 198,
    "hf-iBlessi-rtx-5080-llm-throughput": 34,
    "hf-steven0226-speculative-decoding-bench-rtx4090": 5,
    "hf-studioburnside-mlx-local-inference-benchmarks": 4,
@@ -185,7 +185,7 @@
    "hf-tristanbes-m5-ultra-llm-bench": 17,
    "hf-ggml-org-install-sh-benches": 654
   },
-  "hw_matched": 724,
+  "hw_matched": 730,
   "refilled_hw_id": 0,
   "notes": {
    "threads": {
@@ -337,8 +337,8 @@
    "witcheer": {
     "license": "mit",
     "url": "https://huggingface.co/datasets/witcheer/rtx-5090-benchmarks",
-    "hf_last_modified": "2026-12-02",
-    "rows": 192
+    "hf_last_modified": "2026-12-21",
+    "rows": 198
    },
    "iblessi": {
     "license": "cc-by-4.0",

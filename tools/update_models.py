@@ -27,7 +27,7 @@ def kv_from_config(c):
     if lt and shared:  # Gemma 3n/4 E-models: the last N layers reuse earlier layers' KV and allocate no cache of their own
         lt = lt[:len(lt) - shared]
     kvh = t.get("num_key_value_heads"); hd = t.get("head_dim") or t["hidden_size"] // t["num_attention_heads"]
-    L = len(bt) if bt else t["num_hidden_layers"]
+    L = len(bt) if bt else (t.get("num_hidden_layers") or t.get("n_layers"))  # n_layers: Mistral-format params.json
     if t.get("layer_types") and t.get("num_kv_shared_layers"): L = L - t["num_kv_shared_layers"]
     lin_layers, lin_bytes, lin_note = 0, 0, None
     if bt:
@@ -73,6 +73,17 @@ def kv_from_config(c):
         n = t["num_loops"]; full, swa = L * n, 0
         loop_note = (f"All {L} layers run {n} times per token and each pass keeps its own KV cache (weights shared), so the cache counts {L * n} layer evaluations; "
                      "computed from config.json num_loops and num_hidden_layers (llama.cpp src/models/nanbeige.cpp expands the KV to n_layer x n_loops).")
+    elif t.get("hybrid_layer_pattern") and isinstance(t.get("gdp"), dict) and isinstance(t.get("dsa"), dict):  # Mistral 5 Nano / NemoChonk (Mistral-format params.json): M = GDP (Gated Delta Product) recurrent layer, * = sparse (DSA) attention layer, E = MoE FFN attached to the preceding mixer
+        pat = t["hybrid_layer_pattern"].replace("-", "")
+        nlin, full, swa = pat.count("M"), pat.count("*"), 0
+        g = t["gdp"]; h, d, v, r, kc = g["n_qk_heads"], g["qk_head_dim"], g["v_head_dim"], g["num_householder"], g["conv_kernel_size"]
+        per = d * d * h * 4 + (kc - 1) * h * (d + r * (d + v)) * 4  # f32 state (d x d per head) + short-conv state, as llama.cpp sizes them (llama-hparams n_embd_s / n_embd_r, householder branch)
+        lin_layers, lin_bytes = nlin, nlin * per
+        L = nlin + full
+        dsa = t["dsa"]; idx_dim = dsa["head_dim"] if (dsa.get("sharing") or "").find("full") >= 0 or dsa.get("n_heads") else 0
+        nemo = {"gdp_layers": nlin, "kv_heads": t["n_kv_heads"], "head_dim": t["head_dim"], "indexer_dim": idx_dim, "ctx": t.get("max_position_embeddings")}
+        lin_note = (f"GDP (Gated Delta Product) recurrent layers keep a fixed-size f32 state ({h} heads x {d} x {d}) plus a short-conv state (does not grow with context); "
+                    f"{nlin} GDP + {full} sparse-attention layers, counted from params.json hybrid_layer_pattern (llama.cpp merges the E blocks into 40 blocks). Computed from params.json gdp dims, matching llama.cpp src/models/nemochonk.cpp.")
     else:
         full, swa = L, 0
     out = {"layers": L, "full_layers": full,
@@ -92,6 +103,11 @@ def kv_from_config(c):
         if not t.get("sliding_window") and t.get("sliding_window_size"): out["window"] = t["sliding_window_size"]
         if t.get("swa_num_key_value_heads"): out["swa_kv_heads"] = t["swa_num_key_value_heads"]
         if t.get("swa_head_dim"): out["swa_head_dim"] = t["swa_head_dim"]
+    if "nemo" in locals() and t.get("hybrid_layer_pattern") and isinstance(t.get("gdp"), dict):
+        out.update({"layers": nemo["gdp_layers"] + full, "full_kv_heads": nemo["kv_heads"], "full_head_dim": nemo["head_dim"] + nemo["indexer_dim"] / 2})
+        if nemo["indexer_dim"]:
+            out["indexer_note"] = (f"Sparse-attention (DSA) layers cache K and V of {nemo['kv_heads']} head x {nemo['head_dim']} plus the lightning-indexer key ({nemo['indexer_dim']} values per token, llama.cpp llama-memory-hybrid-idx); "
+                                    f"stored as K+V of {nemo['head_dim'] + nemo['indexer_dim'] / 2:g} each in this site's math. Attention itself reads at most the indexer's top-2048 tokens, so long-context speed estimates that count the whole cache are conservative.")
     if lin_layers:
         out.update({"linear_layers": lin_layers, "linear_state_gb": round(lin_bytes / 1e9, 4), "linear_note": lin_note})
     return out
@@ -118,7 +134,7 @@ def gguf_sizes(repo):
             groups = {}  # one quant may be uploaded twice (root + folder); count one directory only
             for f in tree:
                 p = f.get("path", ""); base = p.rsplit("/", 1)[-1]
-                if not base.endswith(".gguf") or "mmproj" in base.lower() or "mtp" in p.lower(): continue  # skip vision projectors and MTP draft heads
+                if not base.endswith(".gguf") or "mmproj" in base.lower() or "mtp" in p.lower() or base.lower().startswith(("dflash", "dspark")): continue  # skip vision projectors and MTP / DFlash / DSpark draft heads
                 if re.search(r"(^|[-_.])" + re.escape(label) + r"(-\d{5}-of-\d{5})?\.gguf$", base) and (label.startswith("UD-") or "UD-" not in base):
                     d = p.rsplit("/", 1)[0] if "/" in p else ""
                     groups.setdefault(d, 0); groups[d] += f.get("size", 0)
@@ -136,11 +152,13 @@ def main():
     for m in man:
         try:
             api = get(f"https://huggingface.co/api/models/{m['id']}")
-            cfg = get(f"https://huggingface.co/{m.get('config_repo') or m['id']}/resolve/main/config.json")  # config_repo: ungated mirror for gated repos (noted in manifest)
+            cfg = get(f"https://huggingface.co/{m.get('config_repo') or m['id']}/resolve/main/{m.get('config_file') or 'config.json'}")  # config_repo: ungated mirror for gated repos; config_file: Mistral-format params.json (noted in manifest)
             q = gguf_sizes(m["gguf"])
         except Exception as e:
             print("FAILED", m["id"], e, file=sys.stderr); continue
         total = api.get("safetensors", {}).get("total")
+        if not total and m.get("params_gguf_repo"):  # packed-quant original weights: use the parameter count in the GGUF repo metadata (HF API gguf.total)
+            total = (get(f"https://huggingface.co/api/models/{m['params_gguf_repo']}").get("gguf") or {}).get("total")
         card = api.get("cardData") or {}
         lic = card.get("license")
         if lic == "other" and card.get("license_name"): lic = card["license_name"]  # e.g. openmdw-1.1, lfm1.0

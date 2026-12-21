@@ -512,6 +512,47 @@
         "coding"
       ],
       "vision": false
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "name": "Muse Glimmer 1.5 30B",
+      "gguf": "bartowski/Muse-Glimmer-1.5-30B-GGUF",
+      "moe": false,
+      "tags": [
+        "chat",
+        "coding"
+      ],
+      "vision": true
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "name": "Nemotron-Labs Cascade-3 30B-A3B",
+      "gguf": "bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+      "active_b": 3,
+      "active_source": "model card text: \"an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters\"",
+      "moe": true,
+      "tags": [
+        "coding",
+        "chat"
+      ],
+      "vision": false
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "name": "Mistral 5 Nano (NemoChonk) 95B-A7B",
+      "gguf": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "config_file": "params.json",
+      "config_note": "Mistral-format repo: no config.json; architecture read from params.json",
+      "params_gguf_repo": "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "params_note": "original repo stores MXFP4-packed weights, so the HF API reports no safetensors total; parameter count read from the ggml-org GGUF metadata (gguf.total)",
+      "active_b": 6.7,
+      "active_source": "model card text: \"95.2B total parameters and 6.7B active parameters\"",
+      "moe": true,
+      "tags": [
+        "chat",
+        "coding"
+      ],
+      "vision": true
     }
   ]
 }

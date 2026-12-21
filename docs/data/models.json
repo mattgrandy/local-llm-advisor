@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-21",
  "models": [
   {
    "id": "google/gemma-4-26B-A4B-it",
@@ -44,7 +44,7 @@
    },
    "source_url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
    "gguf_source_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 3.8,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -72,7 +72,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (google) for official conversions; each repo verified to exist, ship .safetensors weights and name google/gemma-4-26B-A4B-it as its base model"
    }
   },
@@ -119,7 +119,7 @@
    },
    "source_url": "https://huggingface.co/google/gemma-4-31B-it",
    "gguf_source_url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [
      {
@@ -145,7 +145,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (google) for official conversions; each repo verified to exist, ship .safetensors weights and name google/gemma-4-31B-it as its base model"
    }
   },
@@ -191,10 +191,10 @@
    },
    "source_url": "https://huggingface.co/google/gemma-4-12B-it",
    "gguf_source_url": "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (google) for official conversions; each repo verified to exist, ship .safetensors weights and name google/gemma-4-12B-it as its base model"
    }
   },
@@ -240,7 +240,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen3.6-27B",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen3.6-27B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "context_native": 262144,
    "context_extended": {
     "max": 1010000,
@@ -275,7 +275,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3.6-27B as its base model"
    }
   },
@@ -321,7 +321,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "context_native": 262144,
    "context_extended": {
     "max": 1010000,
@@ -358,7 +358,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3.6-35B-A3B as its base model"
    }
   },
@@ -404,7 +404,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "context_native": 262144,
    "context_extended": {
     "max": 1010000,
@@ -439,7 +439,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3.5-9B as its base model"
    }
   },
@@ -484,7 +484,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "context_native": 262144,
    "context_extended": {
     "max": 1010000,
@@ -519,7 +519,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3.5-4B as its base model"
    }
   },
@@ -566,7 +566,7 @@
    },
    "source_url": "https://huggingface.co/openai/gpt-oss-20b",
    "gguf_source_url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 3.6,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -594,7 +594,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (openai) for official conversions; each repo verified to exist, ship .safetensors weights and name openai/gpt-oss-20b as its base model"
    }
   },
@@ -641,7 +641,7 @@
    },
    "source_url": "https://huggingface.co/openai/gpt-oss-120b",
    "gguf_source_url": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 5.1,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -669,7 +669,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (openai) for official conversions; each repo verified to exist, ship .safetensors weights and name openai/gpt-oss-120b as its base model"
    }
   },
@@ -711,7 +711,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "context_native": 262144,
    "context_extended": {
     "max": 1000000,
@@ -748,7 +748,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3-Coder-30B-A3B-Instruct as its base model"
    }
   },
@@ -790,7 +790,7 @@
    },
    "source_url": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506",
    "gguf_source_url": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [
      {
@@ -816,7 +816,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (mistralai) for official conversions; each repo verified to exist, ship .safetensors weights and name mistralai/Mistral-Small-3.2-24B-Instruct-2506 as its base model"
    }
   },
@@ -856,7 +856,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "context_native": 262144,
    "context_extended": {
     "max": 1000000,
@@ -891,7 +891,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3-VL-8B-Instruct as its base model"
    }
   },
@@ -934,7 +934,7 @@
    },
    "source_url": "https://huggingface.co/zai-org/GLM-4.5-Air",
    "gguf_source_url": "https://huggingface.co/unsloth/GLM-4.5-Air-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 12,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -962,7 +962,7 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (zai-org) for official conversions; each repo verified to exist, ship .safetensors weights and name zai-org/GLM-4.5-Air as its base model"
    }
   },
@@ -1008,7 +1008,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "context_native": 262144,
    "context_extended": {
     "max": 1000000,
@@ -1043,8 +1043,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3.8-27B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3.8-27B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1088,7 +1089,7 @@
    },
    "source_url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
    "gguf_source_url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 2.45,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -1116,8 +1117,9 @@
       "publisher": "official"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (LiquidAI) for official conversions; each repo verified to exist, ship .safetensors weights and name LiquidAI/LFM2.5-24B-A2B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (LiquidAI) for official conversions; each repo verified to exist, ship .safetensors weights and name LiquidAI/LFM2.5-24B-A2B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1150,13 +1152,14 @@
    },
    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
    "gguf_source_url": "https://huggingface.co/lmstudio-community/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 12,
    "active_source": "model card text on source_url",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1202,7 +1205,7 @@
    },
    "source_url": "https://huggingface.co/google/gemma-4-E4B-it",
    "gguf_source_url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [
      {
@@ -1228,8 +1231,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (google) for official conversions; each repo verified to exist, ship .safetensors weights and name google/gemma-4-E4B-it as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (google) for official conversions; each repo verified to exist, ship .safetensors weights and name google/gemma-4-E4B-it as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1270,7 +1274,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 6,
    "active_source": "model card text on source_url (180B stored = 125B language model (6B active per token) + 51B n-gram embedding + 4B MTP layer)",
    "params_breakdown": {
@@ -1297,8 +1301,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3.8-Flash-Next as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen3.8-Flash-Next as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1343,13 +1348,14 @@
    },
    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
    "gguf_source_url": "https://huggingface.co/bartowski/nvidia_Nemotron-3-Nano-30B-A3B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 3.5,
    "active_source": "model card text on source_url",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16 as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16 as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1393,11 +1399,12 @@
    },
    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
    "gguf_source_url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16 as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16 as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1438,13 +1445,14 @@
    },
    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
    "gguf_source_url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 3,
    "active_source": "model card text on source_url",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1487,7 +1495,7 @@
    },
    "source_url": "https://huggingface.co/zai-org/GLM-4.7-Flash",
    "gguf_source_url": "https://huggingface.co/unsloth/GLM-4.7-Flash-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 3,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -1515,8 +1523,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (zai-org) for official conversions; each repo verified to exist, ship .safetensors weights and name zai-org/GLM-4.7-Flash as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (zai-org) for official conversions; each repo verified to exist, ship .safetensors weights and name zai-org/GLM-4.7-Flash as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1560,7 +1569,7 @@
    },
    "source_url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B",
    "gguf_source_url": "https://huggingface.co/bartowski/Ornith-1.5-9B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [
      {
@@ -1586,8 +1595,9 @@
       "publisher": "official"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (ornith-ai) for official conversions; each repo verified to exist, ship .safetensors weights and name ornith-ai/Ornith-1.5-9B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (ornith-ai) for official conversions; each repo verified to exist, ship .safetensors weights and name ornith-ai/Ornith-1.5-9B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1632,7 +1642,7 @@
    },
    "source_url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B",
    "gguf_source_url": "https://huggingface.co/bartowski/Ornith-1.5-35B-A3B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 3,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -1660,8 +1670,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (ornith-ai) for official conversions; each repo verified to exist, ship .safetensors weights and name ornith-ai/Ornith-1.5-35B-A3B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (ornith-ai) for official conversions; each repo verified to exist, ship .safetensors weights and name ornith-ai/Ornith-1.5-35B-A3B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1702,7 +1713,7 @@
    },
    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
    "gguf_source_url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [
      {
@@ -1728,8 +1739,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (deepseek-ai) for official conversions; each repo verified to exist, ship .safetensors weights and name deepseek-ai/DeepSeek-R1-Distill-Qwen-7B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (deepseek-ai) for official conversions; each repo verified to exist, ship .safetensors weights and name deepseek-ai/DeepSeek-R1-Distill-Qwen-7B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1771,7 +1783,7 @@
    },
    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
    "gguf_source_url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [
      {
@@ -1797,8 +1809,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (deepseek-ai) for official conversions; each repo verified to exist, ship .safetensors weights and name deepseek-ai/DeepSeek-R1-Distill-Qwen-32B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (deepseek-ai) for official conversions; each repo verified to exist, ship .safetensors weights and name deepseek-ai/DeepSeek-R1-Distill-Qwen-32B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1843,7 +1856,7 @@
    },
    "source_url": "https://huggingface.co/poolside/Laguna-XS-2.1",
    "gguf_source_url": "https://huggingface.co/bartowski/Laguna-XS-2.1-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 3,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -1871,8 +1884,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (poolside) for official conversions; each repo verified to exist, ship .safetensors weights and name poolside/Laguna-XS-2.1 as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (poolside) for official conversions; each repo verified to exist, ship .safetensors weights and name poolside/Laguna-XS-2.1 as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1913,7 +1927,7 @@
    },
    "source_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
    "gguf_source_url": "https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [
      {
@@ -1939,8 +1953,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (meta-llama) for official conversions; each repo verified to exist, ship .safetensors weights and name meta-llama/Llama-3.3-70B-Instruct as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (meta-llama) for official conversions; each repo verified to exist, ship .safetensors weights and name meta-llama/Llama-3.3-70B-Instruct as its base model",
+    "stale_check": true
    }
   },
   {
@@ -1982,13 +1997,14 @@
    },
    "source_url": "https://huggingface.co/RecursiveSI/flint",
    "gguf_source_url": "https://huggingface.co/unsloth/flint-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 2.5,
    "active_source": "model card text on source_url",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (RecursiveSI) for official conversions; each repo verified to exist, ship .safetensors weights and name RecursiveSI/flint as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (RecursiveSI) for official conversions; each repo verified to exist, ship .safetensors weights and name RecursiveSI/flint as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2030,11 +2046,12 @@
    },
    "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
    "gguf_source_url": "https://huggingface.co/bartowski/Nanbeige_Nanbeige4.3-33B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Nanbeige) for official conversions; each repo verified to exist, ship .safetensors weights and name Nanbeige/Nanbeige4.3-33B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Nanbeige) for official conversions; each repo verified to exist, ship .safetensors weights and name Nanbeige/Nanbeige4.3-33B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2082,7 +2099,7 @@
    },
    "source_url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
    "gguf_source_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [
      {
@@ -2108,8 +2125,9 @@
       "publisher": "official"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (LiquidAI) for official conversions; each repo verified to exist, ship .safetensors weights and name LiquidAI/LFM3-1.7B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (LiquidAI) for official conversions; each repo verified to exist, ship .safetensors weights and name LiquidAI/LFM3-1.7B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2151,11 +2169,12 @@
    },
    "source_url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview",
    "gguf_source_url": "https://huggingface.co/prithivMLmods/Ripple-65B-Preview-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (ricursiveAI) for official conversions; each repo verified to exist, ship .safetensors weights and name ricursiveAI/Ripple-65B-Preview as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (ricursiveAI) for official conversions; each repo verified to exist, ship .safetensors weights and name ricursiveAI/Ripple-65B-Preview as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2202,7 +2221,7 @@
    },
    "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
    "gguf_source_url": "https://huggingface.co/bartowski/thinkingmachines_Inkling-2-Mini-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 5.4,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -2219,8 +2238,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (thinkingmachines) for official conversions; each repo verified to exist, ship .safetensors weights and name thinkingmachines/Inkling-2-Mini as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (thinkingmachines) for official conversions; each repo verified to exist, ship .safetensors weights and name thinkingmachines/Inkling-2-Mini as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2265,13 +2285,14 @@
    },
    "source_url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct",
    "gguf_source_url": "https://huggingface.co/bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 2.5,
    "active_source": "model card text on source_url",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (JetBrains) for official conversions; each repo verified to exist, ship .safetensors weights and name JetBrains/Mellum2.1-12B-A2.5B-Instruct as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (JetBrains) for official conversions; each repo verified to exist, ship .safetensors weights and name JetBrains/Mellum2.1-12B-A2.5B-Instruct as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2317,13 +2338,14 @@
    },
    "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
    "gguf_source_url": "https://huggingface.co/bartowski/Ling-3.2-air-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 5.5,
    "active_source": "model card text on source_url",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (inclusionAI) for official conversions; each repo verified to exist, ship .safetensors weights and name inclusionAI/Ling-3.2-air as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (inclusionAI) for official conversions; each repo verified to exist, ship .safetensors weights and name inclusionAI/Ling-3.2-air as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2368,7 +2390,7 @@
    },
    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "gguf_source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 3,
    "active_source": "model card text on source_url (56.8B stored = 35B language model (3B active per token) + 20B n-gram embedding (engram) + 2B MTP layer)",
    "params_breakdown": {
@@ -2406,8 +2428,9 @@
       "publisher": "mlx-community"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen4-35B-A3B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Qwen) for official conversions; each repo verified to exist, ship .safetensors weights and name Qwen/Qwen4-35B-A3B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2441,7 +2464,7 @@
    },
    "source_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
    "gguf_source_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "active_params_b": 2.5,
    "active_source": "model card text on source_url",
    "mlx": {
@@ -2458,8 +2481,9 @@
       "publisher": "official"
      }
     ],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (openbmb) for official conversions; each repo verified to exist, ship .safetensors weights and name openbmb/MiniCPM5-15B-A2.5B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (openbmb) for official conversions; each repo verified to exist, ship .safetensors weights and name openbmb/MiniCPM5-15B-A2.5B as its base model",
+    "stale_check": true
    }
   },
   {
@@ -2498,17 +2522,198 @@
    },
    "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
    "gguf_source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
-   "last_verified": "2026-12-14",
+   "last_verified": "2026-12-21",
    "read_factor": 1.755,
    "read_note": "Looped model: the 22 layers (3.15B params, from config.json dims) run 2 times per token, so each token reads the layer weights 2 times and the embedding/output weights once: about 1.76x the file size per token (used for the speed estimate).",
    "mlx": {
     "repos": [],
-    "checked": "2026-12-14",
-    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Nanbeige) for official conversions; each repo verified to exist, ship .safetensors weights and name Nanbeige/Nanbeige4.3-3B as its base model"
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (Nanbeige) for official conversions; each repo verified to exist, ship .safetensors weights and name Nanbeige/Nanbeige4.3-3B as its base model",
+    "stale_check": true
+   }
+  },
+  {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "name": "Muse Glimmer 1.5 30B",
+   "params_b": 29.78,
+   "moe": false,
+   "tags": [
+    "chat",
+    "coding"
+   ],
+   "vision": true,
+   "license": "apache-2.0",
+   "context_max": 1048576,
+   "kv": {
+    "layers": 52,
+    "full_layers": 13,
+    "full_kv_heads": 2,
+    "full_head_dim": 128,
+    "swa_layers": 39,
+    "swa_kv_heads": 2,
+    "swa_head_dim": 128,
+    "window": 2048
+   },
+   "gguf_repo": "bartowski/Muse-Glimmer-1.5-30B-GGUF",
+   "quants": {
+    "Q4_K_M": {
+     "label": "Q4_K_M",
+     "gb": 17.31
+    },
+    "Q5_K_M": {
+     "label": "Q5_K_M",
+     "gb": 20.11
+    },
+    "Q6_K": {
+     "label": "Q6_K",
+     "gb": 23.41
+    },
+    "Q8_0": {
+     "label": "Q8_0",
+     "gb": 29.61
+    }
+   },
+   "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "gguf_source_url": "https://huggingface.co/bartowski/Muse-Glimmer-1.5-30B-GGUF",
+   "last_verified": "2026-12-21",
+   "mlx": {
+    "repos": [
+     {
+      "repo": "mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit",
+      "bits": 4,
+      "label": "MLX-4bit",
+      "gb": 19.5,
+      "tool": "mlx-vlm",
+      "sha": "1ede117ae1ba2dc0b9fa8bc840bf5bd809d6b607",
+      "last_modified": "2026-12-19T04:29:43.000Z",
+      "url": "https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit",
+      "publisher": "mlx-community"
+     }
+    ],
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (meta-models) for official conversions; each repo verified to exist, ship .safetensors weights and name meta-models/Muse-Glimmer-1.5-30B as its base model",
+    "stale_check": true
+   }
+  },
+  {
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "name": "Nemotron-Labs Cascade-3 30B-A3B",
+   "params_b": 31.58,
+   "moe": true,
+   "tags": [
+    "coding",
+    "chat"
+   ],
+   "vision": false,
+   "license": "openmdw-1.1",
+   "context_max": 1048576,
+   "kv": {
+    "layers": 52,
+    "full_layers": 6,
+    "full_kv_heads": 2,
+    "full_head_dim": 128,
+    "linear_layers": 23,
+    "linear_state_gb": 0.0499,
+    "linear_note": "Mamba-2 layers keep a fixed-size f32 SSM + conv state (does not grow with context); computed from config.json mamba_* dims."
+   },
+   "gguf_repo": "bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+   "quants": {
+    "Q4_K_M": {
+     "label": "Q4_K_M",
+     "gb": 24.73
+    },
+    "Q5_K_M": {
+     "label": "Q5_K_M",
+     "gb": 26.21
+    },
+    "Q6_K": {
+     "label": "Q6_K",
+     "gb": 33.55
+    },
+    "Q8_0": {
+     "label": "Q8_0",
+     "gb": 33.59
+    }
+   },
+   "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "gguf_source_url": "https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+   "last_verified": "2026-12-21",
+   "active_params_b": 3,
+   "active_source": "model card text on source_url",
+   "mlx": {
+    "repos": [
+     {
+      "repo": "mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit",
+      "bits": 4,
+      "label": "MLX-4bit",
+      "gb": 17.8,
+      "tool": "mlx-lm",
+      "sha": "4c140920741482913ea9cc9071387fba1395e226",
+      "last_modified": "2026-12-21T07:54:19.000Z",
+      "url": "https://huggingface.co/mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit",
+      "publisher": "mlx-community"
+     }
+    ],
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (nvidia) for official conversions; each repo verified to exist, ship .safetensors weights and name nvidia/Nemotron-Labs-Cascade-3-30B-A3B as its base model",
+    "stale_check": true
+   }
+  },
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "name": "Mistral 5 Nano (NemoChonk) 95B-A7B",
+   "params_b": 95.19,
+   "moe": true,
+   "tags": [
+    "chat",
+    "coding"
+   ],
+   "vision": true,
+   "license": "mistral-5-ecosystem-open-weight-license",
+   "context_max": 1048576,
+   "kv": {
+    "layers": 40,
+    "full_layers": 8,
+    "full_kv_heads": 1,
+    "full_head_dim": 320.0,
+    "indexer_note": "Sparse-attention (DSA) layers cache K and V of 1 head x 256 plus the lightning-indexer key (128 values per token, llama.cpp llama-memory-hybrid-idx); stored as K+V of 320 each in this site's math. Attention itself reads at most the indexer's top-2048 tokens, so long-context speed estimates that count the whole cache are conservative.",
+    "linear_layers": 32,
+    "linear_state_gb": 0.0568,
+    "linear_note": "GDP (Gated Delta Product) recurrent layers keep a fixed-size f32 state (24 heads x 128 x 128) plus a short-conv state (does not grow with context); 32 GDP + 8 sparse-attention layers, counted from params.json hybrid_layer_pattern (llama.cpp merges the E blocks into 40 blocks). Computed from params.json gdp dims, matching llama.cpp src/models/nemochonk.cpp."
+   },
+   "gguf_repo": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "quants": {
+    "Q4_K_M": {
+     "label": "UD-Q4_K_XL",
+     "gb": 53.38
+    }
+   },
+   "source_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "gguf_source_url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "last_verified": "2026-12-21",
+   "active_params_b": 6.7,
+   "active_source": "model card text on source_url",
+   "mlx": {
+    "repos": [],
+    "checked": "2026-12-21",
+    "source": "Hugging Face API search of the mlx-community organisation, then the model's own publisher (mistralai) for official conversions; each repo verified to exist, ship .safetensors weights and name mistralai/NemoChonk-Nano-95B-A7B-Preview as its base model",
+    "stale_check": true
    }
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "changes": [
+    "Added Muse Glimmer 1.5 30B (Meta Superintelligence Labs, released Dec 18; Apache-2.0; dense 29.8B including a 1.8B perception encoder; text + image + video input; 1M context). Built for local agentic and coding work. Attention is [local, local, local, global] repeating: 13 global layers and 39 sliding-window layers (2,048-token window), 2 KV heads x 128, so the KV cache is about 0.5 GB at 32k context (f16). bartowski GGUF: Q4_K_M 17.31 GB, so it fits a 24 GB GPU or a 32 GB Mac. Runs in mainline llama.cpp (1.5 vision/video support merged Dec 18). mlx-community 4-bit MLX conversion linked. Day-one pairs: RTX 4090, RTX 3090, RTX 5090.",
+    "Added Nemotron-Labs Cascade-3 30B-A3B (NVIDIA, released Dec 18; OpenMDW-1.1; Nemotron-H hybrid Mamba-2/attention MoE post-trained from the Nemotron 3 Nano 30B-A3B base; 3B activated per the model card; 1M context). Same layout as Nemotron 3 Nano 30B-A3B: 6 attention layers hold the KV cache and 23 Mamba-2 layers keep a small fixed state. bartowski GGUF: Q4_K_M 24.73 GB, so it fits a 32 GB GPU or a 32 GB+ Mac. mlx-community 4-bit MLX conversion linked. Day-one pairs: RTX 5090, Strix Halo, MacBook Pro M5 Max 128GB.",
+    "Added Mistral 5 Nano (NemoChonk) 95B-A7B Preview (Mistral AI with NVIDIA, released Dec 16-17; Mistral 5 Ecosystem Open-Weight License; 95.2B total / 6.7B active per the model card, 95.19B stored per the ggml-org GGUF metadata; text + image input; 1M context). Hybrid architecture: 32 GDP (Gated Delta Product) recurrent layers keep a fixed-size state and only 8 sparse-attention layers grow with context; those layers use one KV head of 256 plus a 128-value indexer key per token, all counted. The repo has no config.json, so the layout is read from params.json and checked against the GGUF and llama.cpp's nemochonk.cpp. Unsloth UD-Q4_K_XL is 53.38 GB, so it needs a 64 GB+ GPU or a 96 GB+ unified-memory machine. Supported in mainline llama.cpp since Dec 17 (PR #35028). No mlx-community conversion yet. Day-one pairs: RTX PRO 6000 96GB, Strix Halo 128GB.",
+    "Fix: GGUF size lookup no longer counts DFlash or DSpark draft-model files (dflash-*.gguf, dspark-*.gguf) as part of a quant. This had made Muse Glimmer 1.5 30B's Q8_0 show 32.57 GB instead of 29.61 GB.",
+    "Benchmarks refreshed: the llama.cpp CUDA, ROCm and Vulkan scoreboard threads changed since Dec 14 and were re-pulled (14 new comment rows, none changing a listed measured point); the Apple Silicon thread and the other tracked threads are unchanged. LocalScore re-pulled (1,833 rows). The llama.cpp x AMD dashboard published build b13219 (test runs Dec 16), now used for Strix Halo: Inkling 2 Mini about 36 tok/s at Q4 (was 34), gpt-oss 120B about 55 tok/s at Q4, Qwen4 35B-A3B about 43 tok/s at Q4 and 37 at Q8 (was 39). Measured points stay at 409. Calibration: Strix Halo 0.837 -> 0.835, MoE factor 0.739 -> 0.743; the M5 Max 40-core LocalScore average for Qwen2.5 14B moved from 42.2 to 39.5 tok/s (3 -> 2 runs).",
+    "Checked and not added: DeepSeek-V4.1-Flash-1214 (official weights, MIT, 763B; Unsloth GGUFs from UD-IQ1_S 233 GB, ggml-org Q2_K_S 298 GB; mlx-community quants 313 GB and up) only fits the 512 GB Mac Studio at very low bit-widths, so it stays out for now. MiniMax M4 weights are still not published (GitHub README still says 'We will release the weights soon'). Ripple 65B Preview still has no Unsloth or bartowski GGUF. Nanbeige4.3 3B still has no standard mlx-community or official MLX conversion (only community repos such as barozp and Xylolabs, and an mlx-community oQ8e quant). Flint stays on the original release: Flint 1.1 has the same architecture and nearly identical GGUF sizes (Unsloth UD-Q4_K_XL 25.11 vs 25.05 GB). Nemotron 3.5 Decision 8B weights are now out (ggml-org GGUF, Dec 19), but it is a decision/classification model used through a decision API, not a chat model, so it is skipped. Also skipped: NemoChonk Flash 422B-A24B (too large for home hardware), Relic-Y2K-20B (historical point-in-time research model), INTELLECT-4 (284B), Olmo research preview (gated base model), and document/medical specialist models.",
+    "Hardware: no new entries. No new GPUs, Macs or unified-memory chips launched since Dec 14. RTX 50 Super is still unannounced. Palit's RTX Spark mini PC (Dec 14) uses the RTX Spark N1X already listed; the Lenovo AI Host P7 mini PC (Dec 17) pairs an ARM SoC with a separate NPU and split memory, which the site does not model."
+   ]
+  },
   {
    "date": "2026-12-14",
    "changes": [

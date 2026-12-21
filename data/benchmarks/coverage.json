@@ -156,12 +156,11 @@
   "non_llama2_rows": 3
  },
  "m5-max-40": {
-  "rows": 16,
+  "rows": 15,
   "sources": [
    "hf-studioburnside-mlx-local-inference-benchmarks",
    "llamacpp-discussion-4167-comments",
    "llamacpp-discussion-4167-summary",
-   "localscore-latest-runs",
    "localscore-model-pages"
   ],
   "models": [
@@ -172,7 +171,7 @@
    "Tess-4-27B (Qwen3.6-27B fine-tune)",
    "llama 7B"
   ],
-  "non_llama2_rows": 10
+  "non_llama2_rows": 9
  },
  "m5-pro": {
   "rows": 18,
@@ -486,7 +485,7 @@
   "non_llama2_rows": 94
  },
  "rtx-5090": {
-  "rows": 361,
+  "rows": 367,
   "sources": [
    "hf-witcheer-rtx-5090-benchmarks",
    "llamacpp-discussion-10879-scoreboard",
@@ -517,6 +516,7 @@
    "Nemotron-3-Nano-30B-A3B",
    "Nemotron-Cascade-2",
    "North-Mini-Code-1.0",
+   "Ornith 1.5 122B-A10B",
    "Ornith 1.5 35B-A3B",
    "Ornith 1.5 9B",
    "Qwable-3.6-27B",
@@ -529,10 +529,9 @@
    "Qwen3.5 9B",
    "Qwen3.6 27B",
    "Qwen3.6 35B-A3B",
-   "Qwen3.6-27B",
-   "Qwen3.6-27B-MTP"
+   "Qwen3.6-27B"
   ],
-  "non_llama2_rows": 319
+  "non_llama2_rows": 325
  },
  "rtx-pro-6000": {
   "rows": 120,
