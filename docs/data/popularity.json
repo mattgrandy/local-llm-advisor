@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "method": "Score = Hugging Face downloads over the last 30 days for the original repo plus its plain GGUF conversions from unsloth, bartowski, ggml-org, lmstudio-community and the model maker's own GGUF repo. Likes and Ollama library downloads (all-time, per model family) are shown for context and are not part of the score.",
  "sources": [
   "https://huggingface.co/docs/hub/api",
@@ -11,11 +11,11 @@
    "id": "Qwen/Qwen4-35B-A3B",
    "name": "Qwen4 35B-A3B",
    "on_site": true,
-   "score_30d": 45506171,
+   "score_30d": 54417589,
    "base": {
     "repo": "Qwen/Qwen4-35B-A3B",
-    "downloads_30d": 455790,
-    "likes": 11027,
+    "downloads_30d": 582664,
+    "likes": 12074,
     "params": 56823261843,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
@@ -23,15 +23,15 @@
    "gguf": [
     {
      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
-     "downloads_30d": 40032138,
-     "likes": 4501,
+     "downloads_30d": 47589146,
+     "likes": 4988,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "repo": "bartowski/Qwen4-35B-A3B-GGUF",
-     "downloads_30d": 828407,
+     "downloads_30d": 1016142,
      "likes": 94,
      "params": null,
      "pipeline": "text-generation",
@@ -39,16 +39,16 @@
     },
     {
      "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
-     "downloads_30d": 2099022,
-     "likes": 170,
+     "downloads_30d": 2399228,
+     "likes": 189,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF"
     },
     {
      "repo": "lmstudio-community/Qwen4-35B-A3B-GGUF",
-     "downloads_30d": 2090814,
-     "likes": 30,
+     "downloads_30d": 2830409,
+     "likes": 35,
      "params": null,
      "pipeline": null,
      "url": "https://huggingface.co/lmstudio-community/Qwen4-35B-A3B-GGUF"
@@ -62,11 +62,11 @@
    "id": "Qwen/Qwen3.8-27B",
    "name": "Qwen3.8 27B",
    "on_site": true,
-   "score_30d": 14393730,
+   "score_30d": 13333310,
    "base": {
     "repo": "Qwen/Qwen3.8-27B",
-    "downloads_30d": 3380983,
-    "likes": 21611,
+    "downloads_30d": 3129863,
+    "likes": 21659,
     "params": 27781427952,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
@@ -74,31 +74,31 @@
    "gguf": [
     {
      "repo": "unsloth/Qwen3.8-27B-GGUF",
-     "downloads_30d": 8878534,
-     "likes": 6250,
+     "downloads_30d": 8092831,
+     "likes": 6257,
      "params": null,
      "pipeline": null,
      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
     },
     {
      "repo": "bartowski/Qwen3.8-27B-GGUF",
-     "downloads_30d": 283188,
-     "likes": 248,
+     "downloads_30d": 262936,
+     "likes": 250,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/bartowski/Qwen3.8-27B-GGUF"
     },
     {
      "repo": "ggml-org/Qwen3.8-27B-GGUF",
-     "downloads_30d": 1242999,
-     "likes": 164,
+     "downloads_30d": 1224211,
+     "likes": 165,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF"
     },
     {
      "repo": "lmstudio-community/Qwen3.8-27B-GGUF",
-     "downloads_30d": 608026,
+     "downloads_30d": 623469,
      "likes": 102,
      "params": null,
      "pipeline": null,
@@ -107,8 +107,8 @@
    ],
    "ollama": {
     "slug": "qwen3.8",
-    "downloads_all_time": 9300000,
-    "shown": "9.3M",
+    "downloads_all_time": 9800000,
+    "shown": "9.8M",
     "url": "https://ollama.com/library/qwen3.8"
    },
    "params_b": 27.8,
@@ -118,11 +118,11 @@
    "id": "thinkingmachines/Inkling-2-Mini",
    "name": "Inkling 2 Mini",
    "on_site": true,
-   "score_30d": 12885697,
+   "score_30d": 10701509,
    "base": {
     "repo": "thinkingmachines/Inkling-2-Mini",
-    "downloads_30d": 568938,
-    "likes": 4710,
+    "downloads_30d": 484567,
+    "likes": 4998,
     "params": 26388646440,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
@@ -130,15 +130,15 @@
    "gguf": [
     {
      "repo": "unsloth/Inkling-2-Mini-GGUF",
-     "downloads_30d": 10338617,
-     "likes": 2298,
+     "downloads_30d": 9048094,
+     "likes": 2326,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
     },
     {
      "repo": "bartowski/Inkling-2-Mini-GGUF",
-     "downloads_30d": 218229,
+     "downloads_30d": 188403,
      "likes": 28,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -146,15 +146,15 @@
     },
     {
      "repo": "ggml-org/Inkling-2-Mini-GGUF",
-     "downloads_30d": 1191667,
-     "likes": 102,
+     "downloads_30d": 627284,
+     "likes": 105,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF"
     },
     {
      "repo": "lmstudio-community/Inkling-2-Mini-GGUF",
-     "downloads_30d": 568246,
+     "downloads_30d": 353161,
      "likes": 15,
      "params": null,
      "pipeline": null,
@@ -169,11 +169,11 @@
    "id": "Qwen/Qwen3.8-Flash-Next",
    "name": "Qwen3.8 Flash Next",
    "on_site": true,
-   "score_30d": 9938345,
+   "score_30d": 10009631,
    "base": {
     "repo": "Qwen/Qwen3.8-Flash-Next",
-    "downloads_30d": 226879,
-    "likes": 7540,
+    "downloads_30d": 156926,
+    "likes": 7562,
     "params": 179999981459,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
@@ -181,15 +181,15 @@
    "gguf": [
     {
      "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
-     "downloads_30d": 9528167,
-     "likes": 1907,
+     "downloads_30d": 9663165,
+     "likes": 1920,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF"
     },
     {
      "repo": "bartowski/Qwen3.8-Flash-Next-GGUF",
-     "downloads_30d": 105439,
+     "downloads_30d": 114721,
      "likes": 51,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -197,15 +197,15 @@
     },
     {
      "repo": "ggml-org/Qwen3.8-Flash-Next-GGUF",
-     "downloads_30d": 67380,
-     "likes": 42,
+     "downloads_30d": 59877,
+     "likes": 43,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/Qwen3.8-Flash-Next-GGUF"
     },
     {
      "repo": "lmstudio-community/Qwen3.8-Flash-Next-GGUF",
-     "downloads_30d": 10480,
+     "downloads_30d": 14942,
      "likes": 7,
      "params": null,
      "pipeline": null,
@@ -214,22 +214,70 @@
    ],
    "ollama": {
     "slug": "qwen3.8",
-    "downloads_all_time": 9300000,
-    "shown": "9.3M",
+    "downloads_all_time": 9800000,
+    "shown": "9.8M",
     "url": "https://ollama.com/library/qwen3.8"
    },
    "params_b": 180.0,
    "rank": 4
   },
   {
+   "id": "Qwen/Qwen3.5-9B",
+   "name": "Qwen3.5 9B",
+   "on_site": true,
+   "score_30d": 8359835,
+   "base": {
+    "repo": "Qwen/Qwen3.5-9B",
+    "downloads_30d": 2919377,
+    "likes": 2606,
+    "params": 9653104368,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-9B"
+   },
+   "gguf": [
+    {
+     "repo": "unsloth/Qwen3.5-9B-GGUF",
+     "downloads_30d": 4386851,
+     "likes": 1264,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF"
+    },
+    {
+     "repo": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+     "downloads_30d": 258072,
+     "likes": 142,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/bartowski/Qwen_Qwen3.5-9B-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/Qwen3.5-9B-GGUF",
+     "downloads_30d": 795535,
+     "likes": 95,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF"
+    }
+   ],
+   "ollama": {
+    "slug": "qwen3.5",
+    "downloads_all_time": 32200000,
+    "shown": "32.2M",
+    "url": "https://ollama.com/library/qwen3.5"
+   },
+   "params_b": 9.7,
+   "rank": 5
+  },
+  {
    "id": "google/gemma-4-26B-A4B-it",
    "name": "Gemma 4 26B-A4B",
    "on_site": true,
-   "score_30d": 8844907,
+   "score_30d": 8081771,
    "base": {
     "repo": "google/gemma-4-26B-A4B-it",
-    "downloads_30d": 2848967,
-    "likes": 1948,
+    "downloads_30d": 2646136,
+    "likes": 1959,
     "params": 25805936206,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/google/gemma-4-26B-A4B-it"
@@ -237,15 +285,15 @@
    "gguf": [
     {
      "repo": "unsloth/gemma-4-26B-A4B-it-GGUF",
-     "downloads_30d": 5251122,
-     "likes": 1423,
+     "downloads_30d": 4527391,
+     "likes": 1445,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF"
     },
     {
      "repo": "bartowski/google_gemma-4-26B-A4B-it-GGUF",
-     "downloads_30d": 225577,
+     "downloads_30d": 256916,
      "likes": 175,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -253,15 +301,15 @@
     },
     {
      "repo": "ggml-org/gemma-4-26B-A4B-it-GGUF",
-     "downloads_30d": 426439,
-     "likes": 110,
+     "downloads_30d": 533293,
+     "likes": 112,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/gemma-4-26B-A4B-it-GGUF"
     },
     {
      "repo": "lmstudio-community/gemma-4-26B-A4B-it-GGUF",
-     "downloads_30d": 92802,
+     "downloads_30d": 118035,
      "likes": 33,
      "params": null,
      "pipeline": null,
@@ -270,126 +318,81 @@
    ],
    "ollama": {
     "slug": "gemma4",
-    "downloads_all_time": 31800000,
-    "shown": "31.8M",
+    "downloads_all_time": 32600000,
+    "shown": "32.6M",
     "url": "https://ollama.com/library/gemma4"
    },
    "params_b": 25.8,
-   "rank": 5
-  },
-  {
-   "id": "Qwen/Qwen3.5-9B",
-   "name": "Qwen3.5 9B",
-   "on_site": true,
-   "score_30d": 8250950,
-   "base": {
-    "repo": "Qwen/Qwen3.5-9B",
-    "downloads_30d": 3458125,
-    "likes": 2564,
-    "params": 9653104368,
-    "pipeline": "image-text-to-text",
-    "url": "https://huggingface.co/Qwen/Qwen3.5-9B"
-   },
-   "gguf": [
-    {
-     "repo": "unsloth/Qwen3.5-9B-GGUF",
-     "downloads_30d": 3891192,
-     "likes": 1220,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF"
-    },
-    {
-     "repo": "bartowski/Qwen_Qwen3.5-9B-GGUF",
-     "downloads_30d": 248967,
-     "likes": 142,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/bartowski/Qwen_Qwen3.5-9B-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/Qwen3.5-9B-GGUF",
-     "downloads_30d": 652666,
-     "likes": 92,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF"
-    }
-   ],
-   "ollama": {
-    "slug": "qwen3.5",
-    "downloads_all_time": 30700000,
-    "shown": "30.7M",
-    "url": "https://ollama.com/library/qwen3.5"
-   },
-   "params_b": 9.7,
    "rank": 6
   },
   {
-   "id": "openai/gpt-oss-20b",
-   "name": "gpt-oss 20B",
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "name": "Muse Glimmer 1.5 30B",
    "on_site": true,
-   "score_30d": 6598545,
+   "score_30d": 7618084,
    "base": {
-    "repo": "openai/gpt-oss-20b",
-    "downloads_30d": 5103392,
-    "likes": 5354,
-    "params": 20914757184,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/openai/gpt-oss-20b"
+    "repo": "meta-models/Muse-Glimmer-1.5-30B",
+    "downloads_30d": 90848,
+    "likes": 2250,
+    "params": 29776626688,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
    },
    "gguf": [
     {
-     "repo": "unsloth/gpt-oss-20b-GGUF",
-     "downloads_30d": 569340,
-     "likes": 954,
+     "repo": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "downloads_30d": 4040423,
+     "likes": 1101,
      "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF"
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
     },
     {
-     "repo": "bartowski/openai_gpt-oss-20b-GGUF",
-     "downloads_30d": 24552,
-     "likes": 42,
+     "repo": "bartowski/Muse-Glimmer-1.5-30B-GGUF",
+     "downloads_30d": 244243,
+     "likes": 15,
      "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF"
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/bartowski/Muse-Glimmer-1.5-30B-GGUF"
     },
     {
-     "repo": "ggml-org/gpt-oss-20b-GGUF",
-     "downloads_30d": 744762,
-     "likes": 217,
+     "repo": "ggml-org/Muse-Glimmer-1.5-30B-GGUF",
+     "downloads_30d": 508143,
+     "likes": 22,
      "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF"
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/ggml-org/Muse-Glimmer-1.5-30B-GGUF"
     },
     {
-     "repo": "lmstudio-community/gpt-oss-20b-GGUF",
-     "downloads_30d": 156499,
-     "likes": 94,
+     "repo": "lmstudio-community/Muse-Glimmer-1.5-30B-GGUF",
+     "downloads_30d": 557137,
+     "likes": 7,
      "params": null,
      "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF"
+     "url": "https://huggingface.co/lmstudio-community/Muse-Glimmer-1.5-30B-GGUF"
+    },
+    {
+     "repo": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+     "downloads_30d": 2177290,
+     "likes": 576,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
     }
    ],
-   "ollama": {
-    "slug": "gpt-oss",
-    "downloads_all_time": 16700000,
-    "shown": "16.7M",
-    "url": "https://ollama.com/library/gpt-oss"
-   },
-   "params_b": 20.9,
+   "ollama": null,
+   "params_b": 29.8,
    "rank": 7
   },
   {
    "id": "Qwen/Qwen3.5-4B",
    "name": "Qwen3.5 4B",
    "on_site": true,
-   "score_30d": 6515320,
+   "score_30d": 7226206,
    "base": {
     "repo": "Qwen/Qwen3.5-4B",
-    "downloads_30d": 3470117,
-    "likes": 1392,
+    "downloads_30d": 3404225,
+    "likes": 1443,
     "params": 4659865088,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
@@ -397,32 +400,32 @@
    "gguf": [
     {
      "repo": "unsloth/Qwen3.5-4B-GGUF",
-     "downloads_30d": 2164037,
-     "likes": 668,
+     "downloads_30d": 2758507,
+     "likes": 696,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF"
     },
     {
      "repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
-     "downloads_30d": 149104,
-     "likes": 97,
+     "downloads_30d": 181723,
+     "likes": 104,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF"
     },
     {
      "repo": "ggml-org/Qwen3.5-4B-GGUF",
-     "downloads_30d": 454379,
-     "likes": 16,
+     "downloads_30d": 482846,
+     "likes": 20,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF"
     },
     {
      "repo": "lmstudio-community/Qwen3.5-4B-GGUF",
-     "downloads_30d": 277683,
-     "likes": 45,
+     "downloads_30d": 398905,
+     "likes": 47,
      "params": null,
      "pipeline": null,
      "url": "https://huggingface.co/lmstudio-community/Qwen3.5-4B-GGUF"
@@ -430,22 +433,169 @@
    ],
    "ollama": {
     "slug": "qwen3.5",
-    "downloads_all_time": 30700000,
-    "shown": "30.7M",
+    "downloads_all_time": 32200000,
+    "shown": "32.2M",
     "url": "https://ollama.com/library/qwen3.5"
    },
    "params_b": 4.7,
    "rank": 8
   },
   {
+   "id": "openai/gpt-oss-20b",
+   "name": "gpt-oss 20B",
+   "on_site": true,
+   "score_30d": 6411755,
+   "base": {
+    "repo": "openai/gpt-oss-20b",
+    "downloads_30d": 4733745,
+    "likes": 5384,
+    "params": 20914757184,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/openai/gpt-oss-20b"
+   },
+   "gguf": [
+    {
+     "repo": "unsloth/gpt-oss-20b-GGUF",
+     "downloads_30d": 580195,
+     "likes": 958,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF"
+    },
+    {
+     "repo": "bartowski/openai_gpt-oss-20b-GGUF",
+     "downloads_30d": 30795,
+     "likes": 42,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF"
+    },
+    {
+     "repo": "ggml-org/gpt-oss-20b-GGUF",
+     "downloads_30d": 870493,
+     "likes": 224,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/gpt-oss-20b-GGUF",
+     "downloads_30d": 196527,
+     "likes": 93,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF"
+    }
+   ],
+   "ollama": {
+    "slug": "gpt-oss",
+    "downloads_all_time": 17100000,
+    "shown": "17.1M",
+    "url": "https://ollama.com/library/gpt-oss"
+   },
+   "params_b": 20.9,
+   "rank": 9
+  },
+  {
+   "id": "ornith-ai/Ornith-1.5-9B",
+   "name": "Ornith 1.5 9B",
+   "on_site": true,
+   "score_30d": 6248258,
+   "base": {
+    "repo": "ornith-ai/Ornith-1.5-9B",
+    "downloads_30d": 457073,
+    "likes": 628,
+    "params": 9653104368,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B"
+   },
+   "gguf": [
+    {
+     "repo": "bartowski/Ornith-1.5-9B-GGUF",
+     "downloads_30d": 36564,
+     "likes": 22,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/bartowski/Ornith-1.5-9B-GGUF"
+    },
+    {
+     "repo": "ornith-ai/Ornith-1.5-9B-GGUF",
+     "downloads_30d": 5754621,
+     "likes": 3522,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": 9.7,
+   "rank": 10
+  },
+  {
+   "id": "Qwen/Qwen3-VL-8B-Instruct",
+   "name": "Qwen3-VL 8B",
+   "on_site": true,
+   "score_30d": 6183465,
+   "base": {
+    "repo": "Qwen/Qwen3-VL-8B-Instruct",
+    "downloads_30d": 2265268,
+    "likes": 1270,
+    "params": 8767123696,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
+   },
+   "gguf": [
+    {
+     "repo": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
+     "downloads_30d": 549209,
+     "likes": 114,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF"
+    },
+    {
+     "repo": "bartowski/Qwen_Qwen3-VL-8B-Instruct-GGUF",
+     "downloads_30d": 64486,
+     "likes": 13,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/bartowski/Qwen_Qwen3-VL-8B-Instruct-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/Qwen3-VL-8B-Instruct-GGUF",
+     "downloads_30d": 98475,
+     "likes": 11,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/lmstudio-community/Qwen3-VL-8B-Instruct-GGUF"
+    },
+    {
+     "repo": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
+     "downloads_30d": 3206027,
+     "likes": 253,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF"
+    }
+   ],
+   "ollama": {
+    "slug": "qwen3-vl",
+    "downloads_all_time": 8600000,
+    "shown": "8.6M",
+    "url": "https://ollama.com/library/qwen3-vl"
+   },
+   "params_b": 8.8,
+   "rank": 11
+  },
+  {
    "id": "Qwen/Qwen3.6-35B-A3B",
    "name": "Qwen3.6 35B-A3B",
    "on_site": true,
-   "score_30d": 6426262,
+   "score_30d": 6121896,
    "base": {
     "repo": "Qwen/Qwen3.6-35B-A3B",
-    "downloads_30d": 3204425,
-    "likes": 3265,
+    "downloads_30d": 2945059,
+    "likes": 3271,
     "params": 35951822704,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
@@ -453,15 +603,15 @@
    "gguf": [
     {
      "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
-     "downloads_30d": 2354336,
-     "likes": 1887,
+     "downloads_30d": 2308063,
+     "likes": 1897,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF"
     },
     {
      "repo": "bartowski/Qwen_Qwen3.6-35B-A3B-GGUF",
-     "downloads_30d": 262447,
+     "downloads_30d": 238394,
      "likes": 184,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -469,15 +619,15 @@
     },
     {
      "repo": "ggml-org/Qwen3.6-35B-A3B-GGUF",
-     "downloads_30d": 394091,
-     "likes": 34,
+     "downloads_30d": 410334,
+     "likes": 36,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/Qwen3.6-35B-A3B-GGUF"
     },
     {
      "repo": "lmstudio-community/Qwen3.6-35B-A3B-GGUF",
-     "downloads_30d": 210963,
+     "downloads_30d": 220046,
      "likes": 35,
      "params": null,
      "pipeline": null,
@@ -486,78 +636,22 @@
    ],
    "ollama": {
     "slug": "qwen3.6",
-    "downloads_all_time": 8300000,
-    "shown": "8.3M",
+    "downloads_all_time": 8600000,
+    "shown": "8.6M",
     "url": "https://ollama.com/library/qwen3.6"
    },
    "params_b": 36.0,
-   "rank": 9
-  },
-  {
-   "id": "Qwen/Qwen3-VL-8B-Instruct",
-   "name": "Qwen3-VL 8B",
-   "on_site": true,
-   "score_30d": 6285447,
-   "base": {
-    "repo": "Qwen/Qwen3-VL-8B-Instruct",
-    "downloads_30d": 2748929,
-    "likes": 1257,
-    "params": 8767123696,
-    "pipeline": "image-text-to-text",
-    "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
-   },
-   "gguf": [
-    {
-     "repo": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
-     "downloads_30d": 313578,
-     "likes": 111,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF"
-    },
-    {
-     "repo": "bartowski/Qwen_Qwen3-VL-8B-Instruct-GGUF",
-     "downloads_30d": 58322,
-     "likes": 13,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/bartowski/Qwen_Qwen3-VL-8B-Instruct-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/Qwen3-VL-8B-Instruct-GGUF",
-     "downloads_30d": 78280,
-     "likes": 10,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/Qwen3-VL-8B-Instruct-GGUF"
-    },
-    {
-     "repo": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
-     "downloads_30d": 3086338,
-     "likes": 244,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF"
-    }
-   ],
-   "ollama": {
-    "slug": "qwen3-vl",
-    "downloads_all_time": 8300000,
-    "shown": "8.3M",
-    "url": "https://ollama.com/library/qwen3-vl"
-   },
-   "params_b": 8.8,
-   "rank": 10
+   "rank": 12
   },
   {
    "id": "google/gemma-4-31B-it",
    "name": "Gemma 4 31B",
    "on_site": true,
-   "score_30d": 6163812,
+   "score_30d": 5872984,
    "base": {
     "repo": "google/gemma-4-31B-it",
-    "downloads_30d": 4810378,
-    "likes": 4518,
+    "downloads_30d": 4185218,
+    "likes": 4534,
     "params": 31273088876,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/google/gemma-4-31B-it"
@@ -565,23 +659,23 @@
    "gguf": [
     {
      "repo": "unsloth/gemma-4-31B-it-GGUF",
-     "downloads_30d": 981096,
-     "likes": 713,
+     "downloads_30d": 1257496,
+     "likes": 721,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF"
     },
     {
      "repo": "bartowski/google_gemma-4-31B-it-GGUF",
-     "downloads_30d": 110093,
-     "likes": 100,
+     "downloads_30d": 130968,
+     "likes": 99,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/bartowski/google_gemma-4-31B-it-GGUF"
     },
     {
      "repo": "ggml-org/gemma-4-31B-it-GGUF",
-     "downloads_30d": 198243,
+     "downloads_30d": 211974,
      "likes": 49,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -589,7 +683,7 @@
     },
     {
      "repo": "lmstudio-community/gemma-4-31B-it-GGUF",
-     "downloads_30d": 64002,
+     "downloads_30d": 87328,
      "likes": 33,
      "params": null,
      "pipeline": null,
@@ -598,57 +692,22 @@
    ],
    "ollama": {
     "slug": "gemma4",
-    "downloads_all_time": 31800000,
-    "shown": "31.8M",
+    "downloads_all_time": 32600000,
+    "shown": "32.6M",
     "url": "https://ollama.com/library/gemma4"
    },
    "params_b": 31.3,
-   "rank": 11
-  },
-  {
-   "id": "ornith-ai/Ornith-1.5-9B",
-   "name": "Ornith 1.5 9B",
-   "on_site": true,
-   "score_30d": 5941183,
-   "base": {
-    "repo": "ornith-ai/Ornith-1.5-9B",
-    "downloads_30d": 510529,
-    "likes": 619,
-    "params": 9653104368,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B"
-   },
-   "gguf": [
-    {
-     "repo": "bartowski/Ornith-1.5-9B-GGUF",
-     "downloads_30d": 36073,
-     "likes": 22,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/bartowski/Ornith-1.5-9B-GGUF"
-    },
-    {
-     "repo": "ornith-ai/Ornith-1.5-9B-GGUF",
-     "downloads_30d": 5394581,
-     "likes": 3499,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 9.7,
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "google/gemma-4-E4B-it",
    "name": "Gemma 4 E4B",
    "on_site": true,
-   "score_30d": 5507507,
+   "score_30d": 5814149,
    "base": {
     "repo": "google/gemma-4-E4B-it",
-    "downloads_30d": 3247217,
-    "likes": 2141,
+    "downloads_30d": 3029156,
+    "likes": 2177,
     "params": 7996156490,
     "pipeline": "any-to-any",
     "url": "https://huggingface.co/google/gemma-4-E4B-it"
@@ -656,31 +715,31 @@
    "gguf": [
     {
      "repo": "unsloth/gemma-4-E4B-it-GGUF",
-     "downloads_30d": 1130392,
-     "likes": 729,
+     "downloads_30d": 1346027,
+     "likes": 741,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF"
     },
     {
      "repo": "bartowski/google_gemma-4-E4B-it-GGUF",
-     "downloads_30d": 79461,
-     "likes": 86,
+     "downloads_30d": 89252,
+     "likes": 87,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/bartowski/google_gemma-4-E4B-it-GGUF"
     },
     {
      "repo": "ggml-org/gemma-4-E4B-it-GGUF",
-     "downloads_30d": 409782,
-     "likes": 125,
+     "downloads_30d": 464204,
+     "likes": 128,
      "params": null,
      "pipeline": "any-to-any",
      "url": "https://huggingface.co/ggml-org/gemma-4-E4B-it-GGUF"
     },
     {
      "repo": "lmstudio-community/gemma-4-E4B-it-GGUF",
-     "downloads_30d": 640655,
+     "downloads_30d": 885510,
      "likes": 79,
      "params": null,
      "pipeline": null,
@@ -689,22 +748,65 @@
    ],
    "ollama": {
     "slug": "gemma4",
-    "downloads_all_time": 31800000,
-    "shown": "31.8M",
+    "downloads_all_time": 32600000,
+    "shown": "32.6M",
     "url": "https://ollama.com/library/gemma4"
    },
    "params_b": 8.0,
-   "rank": 13
+   "rank": 14
+  },
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "name": "Mistral 5 Nano (NemoChonk) 95B-A7B",
+   "on_site": true,
+   "score_30d": 5052268,
+   "base": {
+    "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "downloads_30d": 55069,
+    "likes": 3019,
+    "params": null,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   },
+   "gguf": [
+    {
+     "repo": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+     "downloads_30d": 3609903,
+     "likes": 683,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
+    },
+    {
+     "repo": "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+     "downloads_30d": 1173774,
+     "likes": 35,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+     "downloads_30d": 213522,
+     "likes": 8,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/lmstudio-community/NemoChonk-Nano-95B-A7B-Preview-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": null,
+   "rank": 15
   },
   {
    "id": "ornith-ai/Ornith-1.5-35B-A3B",
    "name": "Ornith 1.5 35B-A3B",
    "on_site": true,
-   "score_30d": 4664874,
+   "score_30d": 4866964,
    "base": {
     "repo": "ornith-ai/Ornith-1.5-35B-A3B",
-    "downloads_30d": 314622,
-    "likes": 986,
+    "downloads_30d": 269188,
+    "likes": 985,
     "params": 35951822704,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B"
@@ -712,7 +814,7 @@
    "gguf": [
     {
      "repo": "bartowski/Ornith-1.5-35B-A3B-GGUF",
-     "downloads_30d": 50508,
+     "downloads_30d": 52163,
      "likes": 59,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -720,8 +822,8 @@
     },
     {
      "repo": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
-     "downloads_30d": 4299744,
-     "likes": 2163,
+     "downloads_30d": 4545613,
+     "likes": 2172,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF"
@@ -729,17 +831,17 @@
    ],
    "ollama": null,
    "params_b": 36.0,
-   "rank": 14
+   "rank": 16
   },
   {
    "id": "google/gemma-4-12B-it",
    "name": "Gemma 4 12B",
    "on_site": true,
-   "score_30d": 4256764,
+   "score_30d": 4385256,
    "base": {
     "repo": "google/gemma-4-12B-it",
-    "downloads_30d": 1423534,
-    "likes": 1827,
+    "downloads_30d": 1323198,
+    "likes": 1855,
     "params": 11959730224,
     "pipeline": "any-to-any",
     "url": "https://huggingface.co/google/gemma-4-12B-it"
@@ -747,15 +849,15 @@
    "gguf": [
     {
      "repo": "unsloth/gemma-4-12b-it-GGUF",
-     "downloads_30d": 2367974,
-     "likes": 1014,
+     "downloads_30d": 2514422,
+     "likes": 1024,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF"
     },
     {
      "repo": "bartowski/gemma-4-12B-it-GGUF",
-     "downloads_30d": 93409,
+     "downloads_30d": 108148,
      "likes": 63,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -763,15 +865,15 @@
     },
     {
      "repo": "ggml-org/gemma-4-12B-it-GGUF",
-     "downloads_30d": 208017,
-     "likes": 113,
+     "downloads_30d": 237251,
+     "likes": 115,
      "params": null,
      "pipeline": "any-to-any",
      "url": "https://huggingface.co/ggml-org/gemma-4-12B-it-GGUF"
     },
     {
      "repo": "lmstudio-community/gemma-4-12B-it-GGUF",
-     "downloads_30d": 163830,
+     "downloads_30d": 202237,
      "likes": 37,
      "params": null,
      "pipeline": null,
@@ -780,22 +882,22 @@
    ],
    "ollama": {
     "slug": "gemma4",
-    "downloads_all_time": 31800000,
-    "shown": "31.8M",
+    "downloads_all_time": 32600000,
+    "shown": "32.6M",
     "url": "https://ollama.com/library/gemma4"
    },
    "params_b": 12.0,
-   "rank": 15
+   "rank": 17
   },
   {
    "id": "zai-org/GLM-5.3-Flash",
    "name": null,
    "on_site": false,
-   "score_30d": 4025481,
+   "score_30d": 3221926,
    "base": {
     "repo": "zai-org/GLM-5.3-Flash",
-    "downloads_30d": 3049492,
-    "likes": 3340,
+    "downloads_30d": 2215258,
+    "likes": 3353,
     "params": 321323031390,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
@@ -803,16 +905,16 @@
    "gguf": [
     {
      "repo": "unsloth/GLM-5.3-Flash-GGUF",
-     "downloads_30d": 945260,
-     "likes": 557,
+     "downloads_30d": 974367,
+     "likes": 559,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF"
     },
     {
      "repo": "ggml-org/GLM-5.3-Flash-GGUF",
-     "downloads_30d": 30729,
-     "likes": 14,
+     "downloads_30d": 32301,
+     "likes": 15,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/GLM-5.3-Flash-GGUF"
@@ -820,22 +922,22 @@
    ],
    "ollama": {
     "slug": "glm-5.3-flash",
-    "downloads_all_time": 289200,
-    "shown": "289.2K",
+    "downloads_all_time": 305300,
+    "shown": "305.3K",
     "url": "https://ollama.com/library/glm-5.3-flash"
    },
    "params_b": 321.3,
-   "rank": 16
+   "rank": 18
   },
   {
    "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
    "name": "Qwen3-Coder 30B-A3B",
    "on_site": true,
-   "score_30d": 3184043,
+   "score_30d": 3121030,
    "base": {
     "repo": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-    "downloads_30d": 1524754,
-    "likes": 1384,
+    "downloads_30d": 1353501,
+    "likes": 1393,
     "params": 30532122624,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
@@ -843,15 +945,15 @@
    "gguf": [
     {
      "repo": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
-     "downloads_30d": 1435797,
-     "likes": 1236,
+     "downloads_30d": 1531088,
+     "likes": 1245,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF"
     },
     {
      "repo": "ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF",
-     "downloads_30d": 145979,
+     "downloads_30d": 146136,
      "likes": 10,
      "params": null,
      "pipeline": "text-generation",
@@ -859,7 +961,7 @@
     },
     {
      "repo": "lmstudio-community/Qwen3-Coder-30B-A3B-Instruct-GGUF",
-     "downloads_30d": 77513,
+     "downloads_30d": 90305,
      "likes": 52,
      "params": null,
      "pipeline": "text-generation",
@@ -868,124 +970,22 @@
    ],
    "ollama": {
     "slug": "qwen3-coder",
-    "downloads_all_time": 12200000,
-    "shown": "12.2M",
+    "downloads_all_time": 12500000,
+    "shown": "12.5M",
     "url": "https://ollama.com/library/qwen3-coder"
    },
    "params_b": 30.5,
-   "rank": 17
-  },
-  {
-   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "name": "Mistral 5 Nano (NemoChonk) 95B-A7B",
-   "on_site": true,
-   "score_30d": 3073826,
-   "base": {
-    "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "downloads_30d": 24547,
-    "likes": 2126,
-    "params": null,
-    "pipeline": "image-text-to-text",
-    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-   },
-   "gguf": [
-    {
-     "repo": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-     "downloads_30d": 2414194,
-     "likes": 375,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
-    },
-    {
-     "repo": "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-     "downloads_30d": 560355,
-     "likes": 26,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-     "downloads_30d": 74730,
-     "likes": 7,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/NemoChonk-Nano-95B-A7B-Preview-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": null,
-   "rank": 18
-  },
-  {
-   "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "name": "Muse Glimmer 1.5 30B",
-   "on_site": true,
-   "score_30d": 2923887,
-   "base": {
-    "repo": "meta-models/Muse-Glimmer-1.5-30B",
-    "downloads_30d": 24309,
-    "likes": 1249,
-    "params": 29776626688,
-    "pipeline": "image-text-to-text",
-    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
-   },
-   "gguf": [
-    {
-     "repo": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-     "downloads_30d": 1540448,
-     "likes": 576,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
-    },
-    {
-     "repo": "bartowski/Muse-Glimmer-1.5-30B-GGUF",
-     "downloads_30d": 85029,
-     "likes": 11,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/bartowski/Muse-Glimmer-1.5-30B-GGUF"
-    },
-    {
-     "repo": "ggml-org/Muse-Glimmer-1.5-30B-GGUF",
-     "downloads_30d": 203115,
-     "likes": 14,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/ggml-org/Muse-Glimmer-1.5-30B-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/Muse-Glimmer-1.5-30B-GGUF",
-     "downloads_30d": 136844,
-     "likes": 4,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/Muse-Glimmer-1.5-30B-GGUF"
-    },
-    {
-     "repo": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
-     "downloads_30d": 934142,
-     "likes": 302,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 29.8,
    "rank": 19
   },
   {
    "id": "openai/gpt-oss-120b",
    "name": "gpt-oss 120B",
    "on_site": true,
-   "score_30d": 2543878,
+   "score_30d": 2626671,
    "base": {
     "repo": "openai/gpt-oss-120b",
-    "downloads_30d": 1606480,
-    "likes": 5536,
+    "downloads_30d": 1332389,
+    "likes": 5552,
     "params": 116829156672,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/openai/gpt-oss-120b"
@@ -993,15 +993,15 @@
    "gguf": [
     {
      "repo": "unsloth/gpt-oss-120b-GGUF",
-     "downloads_30d": 182089,
-     "likes": 310,
+     "downloads_30d": 236019,
+     "likes": 313,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF"
     },
     {
      "repo": "bartowski/openai_gpt-oss-120b-GGUF",
-     "downloads_30d": 37833,
+     "downloads_30d": 40606,
      "likes": 15,
      "params": null,
      "pipeline": "text-generation",
@@ -1009,15 +1009,15 @@
     },
     {
      "repo": "ggml-org/gpt-oss-120b-GGUF",
-     "downloads_30d": 673630,
-     "likes": 88,
+     "downloads_30d": 962820,
+     "likes": 89,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF"
     },
     {
      "repo": "lmstudio-community/gpt-oss-120b-GGUF",
-     "downloads_30d": 43846,
+     "downloads_30d": 54837,
      "likes": 21,
      "params": null,
      "pipeline": null,
@@ -1026,8 +1026,8 @@
    ],
    "ollama": {
     "slug": "gpt-oss",
-    "downloads_all_time": 16700000,
-    "shown": "16.7M",
+    "downloads_all_time": 17100000,
+    "shown": "17.1M",
     "url": "https://ollama.com/library/gpt-oss"
    },
    "params_b": 116.8,
@@ -1037,11 +1037,11 @@
    "id": "Qwen/Qwen3.6-27B",
    "name": "Qwen3.6 27B",
    "on_site": true,
-   "score_30d": 1851089,
+   "score_30d": 1630912,
    "base": {
     "repo": "Qwen/Qwen3.6-27B",
-    "downloads_30d": 1247724,
-    "likes": 2349,
+    "downloads_30d": 954640,
+    "likes": 2343,
     "params": 27781427952,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/Qwen/Qwen3.6-27B"
@@ -1049,15 +1049,15 @@
    "gguf": [
     {
      "repo": "unsloth/Qwen3.6-27B-GGUF",
-     "downloads_30d": 385063,
-     "likes": 978,
+     "downloads_30d": 452230,
+     "likes": 977,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/Qwen3.6-27B-GGUF"
     },
     {
      "repo": "bartowski/Qwen_Qwen3.6-27B-GGUF",
-     "downloads_30d": 29295,
+     "downloads_30d": 28211,
      "likes": 89,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -1065,15 +1065,15 @@
     },
     {
      "repo": "ggml-org/Qwen3.6-27B-GGUF",
-     "downloads_30d": 123932,
-     "likes": 28,
+     "downloads_30d": 115885,
+     "likes": 29,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/ggml-org/Qwen3.6-27B-GGUF"
     },
     {
      "repo": "lmstudio-community/Qwen3.6-27B-GGUF",
-     "downloads_30d": 65075,
+     "downloads_30d": 79946,
      "likes": 33,
      "params": null,
      "pipeline": null,
@@ -1082,8 +1082,8 @@
    ],
    "ollama": {
     "slug": "qwen3.6",
-    "downloads_all_time": 8300000,
-    "shown": "8.3M",
+    "downloads_all_time": 8600000,
+    "shown": "8.6M",
     "url": "https://ollama.com/library/qwen3.6"
    },
    "params_b": 27.8,
@@ -1093,11 +1093,11 @@
    "id": "Qwen/Qwen3.5-35B-A3B",
    "name": null,
    "on_site": false,
-   "score_30d": 1311905,
+   "score_30d": 1447883,
    "base": {
     "repo": "Qwen/Qwen3.5-35B-A3B",
-    "downloads_30d": 624611,
-    "likes": 1570,
+    "downloads_30d": 586963,
+    "likes": 1568,
     "params": 35951822704,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
@@ -1105,15 +1105,15 @@
    "gguf": [
     {
      "repo": "unsloth/Qwen3.5-35B-A3B-GGUF",
-     "downloads_30d": 529702,
-     "likes": 879,
+     "downloads_30d": 632554,
+     "likes": 878,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/Qwen3.5-35B-A3B-GGUF"
     },
     {
      "repo": "bartowski/Qwen_Qwen3.5-35B-A3B-GGUF",
-     "downloads_30d": 110472,
+     "downloads_30d": 169060,
      "likes": 70,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -1121,7 +1121,7 @@
     },
     {
      "repo": "ggml-org/Qwen3.5-35B-A3B-GGUF",
-     "downloads_30d": 2233,
+     "downloads_30d": 1962,
      "likes": 5,
      "params": null,
      "pipeline": null,
@@ -1129,7 +1129,7 @@
     },
     {
      "repo": "lmstudio-community/Qwen3.5-35B-A3B-GGUF",
-     "downloads_30d": 44887,
+     "downloads_30d": 57344,
      "likes": 28,
      "params": null,
      "pipeline": null,
@@ -1138,8 +1138,8 @@
    ],
    "ollama": {
     "slug": "qwen3.5",
-    "downloads_all_time": 30700000,
-    "shown": "30.7M",
+    "downloads_all_time": 32200000,
+    "shown": "32.2M",
     "url": "https://ollama.com/library/qwen3.5"
    },
    "params_b": 36.0,
@@ -1149,11 +1149,11 @@
    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
    "name": "Nemotron 3.5 Lightning 30B-A3B",
    "on_site": true,
-   "score_30d": 1099618,
+   "score_30d": 1174078,
    "base": {
     "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-    "downloads_30d": 140829,
-    "likes": 277,
+    "downloads_30d": 121707,
+    "likes": 286,
     "params": 31577937344,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
@@ -1161,15 +1161,15 @@
    "gguf": [
     {
      "repo": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
-     "downloads_30d": 126868,
-     "likes": 141,
+     "downloads_30d": 161926,
+     "likes": 147,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF"
     },
     {
      "repo": "bartowski/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
-     "downloads_30d": 322804,
+     "downloads_30d": 369537,
      "likes": 35,
      "params": null,
      "pipeline": "text-generation",
@@ -1177,15 +1177,15 @@
     },
     {
      "repo": "ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
-     "downloads_30d": 504003,
-     "likes": 42,
+     "downloads_30d": 514437,
+     "likes": 43,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF"
     },
     {
      "repo": "lmstudio-community/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
-     "downloads_30d": 5114,
+     "downloads_30d": 6471,
      "likes": 4,
      "params": null,
      "pipeline": null,
@@ -1200,11 +1200,11 @@
    "id": "LiquidAI/LFM2.5-24B-A2B",
    "name": "LFM2.5 24B-A2B",
    "on_site": true,
-   "score_30d": 1052780,
+   "score_30d": 1073528,
    "base": {
     "repo": "LiquidAI/LFM2.5-24B-A2B",
-    "downloads_30d": 17105,
-    "likes": 613,
+    "downloads_30d": 17005,
+    "likes": 615,
     "params": 23971585280,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B"
@@ -1212,15 +1212,15 @@
    "gguf": [
     {
      "repo": "unsloth/LFM2.5-24B-A2B-GGUF",
-     "downloads_30d": 888267,
-     "likes": 136,
+     "downloads_30d": 914350,
+     "likes": 135,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/unsloth/LFM2.5-24B-A2B-GGUF"
     },
     {
      "repo": "bartowski/LFM2.5-24B-A2B-GGUF",
-     "downloads_30d": 15722,
+     "downloads_30d": 17735,
      "likes": 5,
      "params": null,
      "pipeline": "text-generation",
@@ -1228,16 +1228,16 @@
     },
     {
      "repo": "ggml-org/LFM2.5-24B-A2B-GGUF",
-     "downloads_30d": 7926,
-     "likes": 5,
+     "downloads_30d": 8617,
+     "likes": 7,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/ggml-org/LFM2.5-24B-A2B-GGUF"
     },
     {
      "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
-     "downloads_30d": 123760,
-     "likes": 290,
+     "downloads_30d": 115821,
+     "likes": 295,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF"
@@ -1251,10 +1251,10 @@
    "id": "zai-org/GLM-4.7-Flash",
    "name": "GLM-4.7-Flash",
    "on_site": true,
-   "score_30d": 998149,
+   "score_30d": 974348,
    "base": {
     "repo": "zai-org/GLM-4.7-Flash",
-    "downloads_30d": 614297,
+    "downloads_30d": 546791,
     "likes": 1865,
     "params": 31221488576,
     "pipeline": "text-generation",
@@ -1263,15 +1263,15 @@
    "gguf": [
     {
      "repo": "unsloth/GLM-4.7-Flash-GGUF",
-     "downloads_30d": 300771,
-     "likes": 756,
+     "downloads_30d": 348622,
+     "likes": 759,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/unsloth/GLM-4.7-Flash-GGUF"
     },
     {
      "repo": "bartowski/zai-org_GLM-4.7-Flash-GGUF",
-     "downloads_30d": 29847,
+     "downloads_30d": 31232,
      "likes": 58,
      "params": null,
      "pipeline": "text-generation",
@@ -1279,7 +1279,7 @@
     },
     {
      "repo": "ggml-org/GLM-4.7-Flash-GGUF",
-     "downloads_30d": 20074,
+     "downloads_30d": 11206,
      "likes": 21,
      "params": null,
      "pipeline": null,
@@ -1287,8 +1287,8 @@
     },
     {
      "repo": "lmstudio-community/GLM-4.7-Flash-GGUF",
-     "downloads_30d": 33160,
-     "likes": 6,
+     "downloads_30d": 36497,
+     "likes": 7,
      "params": null,
      "pipeline": null,
      "url": "https://huggingface.co/lmstudio-community/GLM-4.7-Flash-GGUF"
@@ -1296,8 +1296,8 @@
    ],
    "ollama": {
     "slug": "glm-4.7-flash",
-    "downloads_all_time": 2300000,
-    "shown": "2.3M",
+    "downloads_all_time": 2400000,
+    "shown": "2.4M",
     "url": "https://ollama.com/library/glm-4.7-flash"
    },
    "params_b": 31.2,
@@ -1307,11 +1307,11 @@
    "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
    "name": "DeepSeek R1 Distill Qwen 32B",
    "on_site": true,
-   "score_30d": 940313,
+   "score_30d": 839353,
    "base": {
     "repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-    "downloads_30d": 787440,
-    "likes": 1659,
+    "downloads_30d": 680698,
+    "likes": 1660,
     "params": 32763876352,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
@@ -1319,7 +1319,7 @@
    "gguf": [
     {
      "repo": "unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
-     "downloads_30d": 48335,
+     "downloads_30d": 60415,
      "likes": 177,
      "params": null,
      "pipeline": null,
@@ -1327,15 +1327,15 @@
     },
     {
      "repo": "bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF",
-     "downloads_30d": 94830,
-     "likes": 350,
+     "downloads_30d": 87969,
+     "likes": 351,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF"
     },
     {
      "repo": "lmstudio-community/DeepSeek-R1-Distill-Qwen-32B-GGUF",
-     "downloads_30d": 9708,
+     "downloads_30d": 10271,
      "likes": 39,
      "params": null,
      "pipeline": "text-generation",
@@ -1344,22 +1344,126 @@
    ],
    "ollama": {
     "slug": "deepseek-r1",
-    "downloads_all_time": 96100000,
-    "shown": "96.1M",
+    "downloads_all_time": 96300000,
+    "shown": "96.3M",
     "url": "https://ollama.com/library/deepseek-r1"
    },
    "params_b": 32.8,
    "rank": 26
   },
   {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "name": null,
+   "on_site": false,
+   "score_30d": 813168,
+   "base": {
+    "repo": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "downloads_30d": 813168,
+    "likes": 5252,
+    "params": 763205315794,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+   },
+   "gguf": [],
+   "ollama": null,
+   "params_b": 763.2,
+   "rank": 27
+  },
+  {
+   "id": "openbmb/MiniCPM5-15B-A2.5B",
+   "name": "MiniCPM5 15B-A2.5B",
+   "on_site": true,
+   "score_30d": 806827,
+   "base": {
+    "repo": "openbmb/MiniCPM5-15B-A2.5B",
+    "downloads_30d": 194279,
+    "likes": 1428,
+    "params": 15002556640,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+   },
+   "gguf": [
+    {
+     "repo": "bartowski/MiniCPM5-15B-A2.5B-GGUF",
+     "downloads_30d": 108617,
+     "likes": 47,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF"
+    },
+    {
+     "repo": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
+     "downloads_30d": 503931,
+     "likes": 448,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": 15.0,
+   "rank": 28
+  },
+  {
+   "id": "LiquidAI/LFM3-1.7B",
+   "name": "LFM3 1.7B",
+   "on_site": true,
+   "score_30d": 771664,
+   "base": {
+    "repo": "LiquidAI/LFM3-1.7B",
+    "downloads_30d": 212607,
+    "likes": 1549,
+    "params": 1728801536,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/LiquidAI/LFM3-1.7B"
+   },
+   "gguf": [
+    {
+     "repo": "bartowski/LFM3-1.7B-GGUF",
+     "downloads_30d": 34680,
+     "likes": 7,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/bartowski/LFM3-1.7B-GGUF"
+    },
+    {
+     "repo": "ggml-org/LFM3-1.7B-GGUF",
+     "downloads_30d": 7603,
+     "likes": 5,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/ggml-org/LFM3-1.7B-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/LFM3-1.7B-GGUF",
+     "downloads_30d": 7392,
+     "likes": 5,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/lmstudio-community/LFM3-1.7B-GGUF"
+    },
+    {
+     "repo": "LiquidAI/LFM3-1.7B-GGUF",
+     "downloads_30d": 509382,
+     "likes": 402,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": 1.7,
+   "rank": 29
+  },
+  {
    "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
    "name": "DeepSeek R1 Distill Qwen 7B",
    "on_site": true,
-   "score_30d": 641721,
+   "score_30d": 640427,
    "base": {
     "repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
-    "downloads_30d": 262403,
-    "likes": 937,
+    "downloads_30d": 254656,
+    "likes": 942,
     "params": 7615616512,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
@@ -1367,23 +1471,23 @@
    "gguf": [
     {
      "repo": "unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF",
-     "downloads_30d": 207902,
-     "likes": 118,
+     "downloads_30d": 214346,
+     "likes": 119,
      "params": null,
      "pipeline": null,
      "url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF"
     },
     {
      "repo": "bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF",
-     "downloads_30d": 153084,
-     "likes": 154,
+     "downloads_30d": 153699,
+     "likes": 156,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF"
     },
     {
      "repo": "lmstudio-community/DeepSeek-R1-Distill-Qwen-7B-GGUF",
-     "downloads_30d": 18332,
+     "downloads_30d": 17726,
      "likes": 91,
      "params": null,
      "pipeline": "text-generation",
@@ -1392,73 +1496,22 @@
    ],
    "ollama": {
     "slug": "deepseek-r1",
-    "downloads_all_time": 96100000,
-    "shown": "96.1M",
+    "downloads_all_time": 96300000,
+    "shown": "96.3M",
     "url": "https://ollama.com/library/deepseek-r1"
    },
    "params_b": 7.6,
-   "rank": 27
-  },
-  {
-   "id": "LiquidAI/LFM3-1.7B",
-   "name": "LFM3 1.7B",
-   "on_site": true,
-   "score_30d": 613193,
-   "base": {
-    "repo": "LiquidAI/LFM3-1.7B",
-    "downloads_30d": 137591,
-    "likes": 1506,
-    "params": 1728801536,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/LiquidAI/LFM3-1.7B"
-   },
-   "gguf": [
-    {
-     "repo": "bartowski/LFM3-1.7B-GGUF",
-     "downloads_30d": 26706,
-     "likes": 7,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/bartowski/LFM3-1.7B-GGUF"
-    },
-    {
-     "repo": "ggml-org/LFM3-1.7B-GGUF",
-     "downloads_30d": 6835,
-     "likes": 4,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/ggml-org/LFM3-1.7B-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/LFM3-1.7B-GGUF",
-     "downloads_30d": 7953,
-     "likes": 5,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/LFM3-1.7B-GGUF"
-    },
-    {
-     "repo": "LiquidAI/LFM3-1.7B-GGUF",
-     "downloads_30d": 434108,
-     "likes": 388,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 1.7,
-   "rank": 28
+   "rank": 30
   },
   {
    "id": "meta-llama/Llama-3.3-70B-Instruct",
    "name": "Llama 3.3 70B",
    "on_site": true,
-   "score_30d": 574195,
+   "score_30d": 563937,
    "base": {
     "repo": "meta-llama/Llama-3.3-70B-Instruct",
-    "downloads_30d": 357910,
-    "likes": 3210,
+    "downloads_30d": 307593,
+    "likes": 3216,
     "params": 70553706496,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
@@ -1466,7 +1519,7 @@
    "gguf": [
     {
      "repo": "unsloth/Llama-3.3-70B-Instruct-GGUF",
-     "downloads_30d": 32422,
+     "downloads_30d": 55396,
      "likes": 133,
      "params": null,
      "pipeline": "text-generation",
@@ -1474,7 +1527,7 @@
     },
     {
      "repo": "bartowski/Llama-3.3-70B-Instruct-GGUF",
-     "downloads_30d": 176174,
+     "downloads_30d": 188828,
      "likes": 78,
      "params": null,
      "pipeline": "text-generation",
@@ -1482,8 +1535,8 @@
     },
     {
      "repo": "lmstudio-community/Llama-3.3-70B-Instruct-GGUF",
-     "downloads_30d": 7689,
-     "likes": 56,
+     "downloads_30d": 12120,
+     "likes": 55,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/lmstudio-community/Llama-3.3-70B-Instruct-GGUF"
@@ -1496,169 +1549,17 @@
     "url": "https://ollama.com/library/llama3.3"
    },
    "params_b": 70.6,
-   "rank": 29
-  },
-  {
-   "id": "openbmb/MiniCPM5-15B-A2.5B",
-   "name": "MiniCPM5 15B-A2.5B",
-   "on_site": true,
-   "score_30d": 564479,
-   "base": {
-    "repo": "openbmb/MiniCPM5-15B-A2.5B",
-    "downloads_30d": 112009,
-    "likes": 1410,
-    "params": 15002556640,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
-   },
-   "gguf": [
-    {
-     "repo": "bartowski/MiniCPM5-15B-A2.5B-GGUF",
-     "downloads_30d": 94221,
-     "likes": 47,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF"
-    },
-    {
-     "repo": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
-     "downloads_30d": 358249,
-     "likes": 433,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 15.0,
-   "rank": 30
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "name": null,
-   "on_site": false,
-   "score_30d": 524506,
-   "base": {
-    "repo": "deepseek-ai/DeepSeek-V4.1-Flash",
-    "downloads_30d": 524506,
-    "likes": 5192,
-    "params": 763205315794,
-    "pipeline": "image-text-to-text",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
-   },
-   "gguf": [],
-   "ollama": null,
-   "params_b": 763.2,
    "rank": 31
-  },
-  {
-   "id": "zai-org/GLM-4.5-Air",
-   "name": "GLM-4.5-Air",
-   "on_site": true,
-   "score_30d": 430316,
-   "base": {
-    "repo": "zai-org/GLM-4.5-Air",
-    "downloads_30d": 184723,
-    "likes": 647,
-    "params": 110468824832,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/zai-org/GLM-4.5-Air"
-   },
-   "gguf": [
-    {
-     "repo": "unsloth/GLM-4.5-Air-GGUF",
-     "downloads_30d": 233832,
-     "likes": 190,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/unsloth/GLM-4.5-Air-GGUF"
-    },
-    {
-     "repo": "bartowski/zai-org_GLM-4.5-Air-GGUF",
-     "downloads_30d": 6826,
-     "likes": 21,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/bartowski/zai-org_GLM-4.5-Air-GGUF"
-    },
-    {
-     "repo": "ggml-org/GLM-4.5-Air-GGUF",
-     "downloads_30d": 2951,
-     "likes": 5,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/ggml-org/GLM-4.5-Air-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/GLM-4.5-Air-GGUF",
-     "downloads_30d": 1984,
-     "likes": 3,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/lmstudio-community/GLM-4.5-Air-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 110.5,
-   "rank": 32
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
-   "name": null,
-   "on_site": false,
-   "score_30d": 400118,
-   "base": {
-    "repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
-    "downloads_30d": 49195,
-    "likes": 727,
-    "params": 14770033664,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B"
-   },
-   "gguf": [
-    {
-     "repo": "unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
-     "downloads_30d": 217852,
-     "likes": 155,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF"
-    },
-    {
-     "repo": "bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF",
-     "downloads_30d": 112481,
-     "likes": 269,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/DeepSeek-R1-Distill-Qwen-14B-GGUF",
-     "downloads_30d": 20590,
-     "likes": 51,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/lmstudio-community/DeepSeek-R1-Distill-Qwen-14B-GGUF"
-    }
-   ],
-   "ollama": {
-    "slug": "deepseek-r1",
-    "downloads_all_time": 96100000,
-    "shown": "96.1M",
-    "url": "https://ollama.com/library/deepseek-r1"
-   },
-   "params_b": 14.8,
-   "rank": 33
   },
   {
    "id": "mistralai/Devstral-Small-2-24B-Instruct-2512",
    "name": null,
    "on_site": false,
-   "score_30d": 394988,
+   "score_30d": 563673,
    "base": {
     "repo": "mistralai/Devstral-Small-2-24B-Instruct-2512",
-    "downloads_30d": 102813,
-    "likes": 705,
+    "downloads_30d": 257650,
+    "likes": 711,
     "params": 24011361280,
     "pipeline": null,
     "url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512"
@@ -1666,15 +1567,15 @@
    "gguf": [
     {
      "repo": "unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF",
-     "downloads_30d": 157140,
-     "likes": 209,
+     "downloads_30d": 194888,
+     "likes": 211,
      "params": null,
      "pipeline": null,
      "url": "https://huggingface.co/unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF"
     },
     {
      "repo": "bartowski/mistralai_Devstral-Small-2-24B-Instruct-2512-GGUF",
-     "downloads_30d": 69594,
+     "downloads_30d": 50585,
      "likes": 62,
      "params": null,
      "pipeline": "text-generation",
@@ -1682,7 +1583,7 @@
     },
     {
      "repo": "ggml-org/Devstral-Small-2-24B-Instruct-2512-GGUF",
-     "downloads_30d": 21330,
+     "downloads_30d": 19513,
      "likes": 7,
      "params": null,
      "pipeline": null,
@@ -1690,7 +1591,7 @@
     },
     {
      "repo": "lmstudio-community/Devstral-Small-2-24B-Instruct-2512-GGUF",
-     "downloads_30d": 44111,
+     "downloads_30d": 41037,
      "likes": 8,
      "params": null,
      "pipeline": null,
@@ -1699,62 +1600,22 @@
    ],
    "ollama": {
     "slug": "devstral-small-2",
-    "downloads_all_time": 3000000,
-    "shown": "3M",
+    "downloads_all_time": 3100000,
+    "shown": "3.1M",
     "url": "https://ollama.com/library/devstral-small-2"
    },
    "params_b": 24.0,
-   "rank": 34
-  },
-  {
-   "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-   "name": "Nemotron 3 Nano 30B-A3B",
-   "on_site": true,
-   "score_30d": 378590,
-   "base": {
-    "repo": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-    "downloads_30d": 336965,
-    "likes": 835,
-    "params": 31577937344,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
-   },
-   "gguf": [
-    {
-     "repo": "ggml-org/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF",
-     "downloads_30d": 34471,
-     "likes": 6,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF",
-     "downloads_30d": 7154,
-     "likes": 25,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF"
-    }
-   ],
-   "ollama": {
-    "slug": "nemotron-3-nano",
-    "downloads_all_time": 1100000,
-    "shown": "1.1M",
-    "url": "https://ollama.com/library/nemotron-3-nano"
-   },
-   "params_b": 31.6,
-   "rank": 35
+   "rank": 32
   },
   {
    "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
    "name": "Mistral Small 3.2 24B",
    "on_site": true,
-   "score_30d": 362307,
+   "score_30d": 395050,
    "base": {
     "repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
-    "downloads_30d": 84378,
-    "likes": 631,
+    "downloads_30d": 82318,
+    "likes": 634,
     "params": 24011361280,
     "pipeline": null,
     "url": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
@@ -1762,7 +1623,7 @@
    "gguf": [
     {
      "repo": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
-     "downloads_30d": 151411,
+     "downloads_30d": 172272,
      "likes": 201,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -1770,15 +1631,15 @@
     },
     {
      "repo": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF",
-     "downloads_30d": 109093,
-     "likes": 45,
+     "downloads_30d": 119275,
+     "likes": 46,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF"
     },
     {
      "repo": "lmstudio-community/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
-     "downloads_30d": 17425,
+     "downloads_30d": 21185,
      "likes": 9,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -1787,22 +1648,70 @@
    ],
    "ollama": {
     "slug": "mistral-small3.2",
-    "downloads_all_time": 2600000,
-    "shown": "2.6M",
+    "downloads_all_time": 2700000,
+    "shown": "2.7M",
     "url": "https://ollama.com/library/mistral-small3.2"
    },
    "params_b": 24.0,
-   "rank": 36
+   "rank": 33
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+   "name": null,
+   "on_site": false,
+   "score_30d": 392292,
+   "base": {
+    "repo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+    "downloads_30d": 44855,
+    "likes": 731,
+    "params": 14770033664,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B"
+   },
+   "gguf": [
+    {
+     "repo": "unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
+     "downloads_30d": 216470,
+     "likes": 158,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF"
+    },
+    {
+     "repo": "bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF",
+     "downloads_30d": 108940,
+     "likes": 269,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/DeepSeek-R1-Distill-Qwen-14B-GGUF",
+     "downloads_30d": 22027,
+     "likes": 51,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/lmstudio-community/DeepSeek-R1-Distill-Qwen-14B-GGUF"
+    }
+   ],
+   "ollama": {
+    "slug": "deepseek-r1",
+    "downloads_all_time": 96300000,
+    "shown": "96.3M",
+    "url": "https://ollama.com/library/deepseek-r1"
+   },
+   "params_b": 14.8,
+   "rank": 34
   },
   {
    "id": "microsoft/phi-4",
    "name": null,
    "on_site": false,
-   "score_30d": 345180,
+   "score_30d": 369400,
    "base": {
     "repo": "microsoft/phi-4",
-    "downloads_30d": 268299,
-    "likes": 2343,
+    "downloads_30d": 283729,
+    "likes": 2345,
     "params": 14659507200,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/microsoft/phi-4"
@@ -1810,7 +1719,7 @@
    "gguf": [
     {
      "repo": "unsloth/phi-4-GGUF",
-     "downloads_30d": 22901,
+     "downloads_30d": 25451,
      "likes": 194,
      "params": null,
      "pipeline": "text-generation",
@@ -1818,7 +1727,7 @@
     },
     {
      "repo": "bartowski/phi-4-GGUF",
-     "downloads_30d": 23187,
+     "downloads_30d": 29845,
      "likes": 65,
      "params": null,
      "pipeline": "text-generation",
@@ -1826,7 +1735,7 @@
     },
     {
      "repo": "lmstudio-community/phi-4-GGUF",
-     "downloads_30d": 10736,
+     "downloads_30d": 11022,
      "likes": 57,
      "params": null,
      "pipeline": "text-generation",
@@ -1834,7 +1743,7 @@
     },
     {
      "repo": "microsoft/phi-4-gguf",
-     "downloads_30d": 20057,
+     "downloads_30d": 19353,
      "likes": 202,
      "params": null,
      "pipeline": "text-generation",
@@ -1848,65 +1757,95 @@
     "url": "https://ollama.com/library/phi4"
    },
    "params_b": 14.7,
-   "rank": 37
+   "rank": 35
   },
   {
-   "id": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
-   "name": "Nemotron 3 Nano 4B",
+   "id": "Nanbeige/Nanbeige4.3-3B",
+   "name": "Nanbeige4.3 3B",
    "on_site": true,
-   "score_30d": 342687,
+   "score_30d": 360014,
    "base": {
-    "repo": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
-    "downloads_30d": 171523,
-    "likes": 142,
-    "params": 3973556832,
+    "repo": "Nanbeige/Nanbeige4.3-3B",
+    "downloads_30d": 31232,
+    "likes": 1843,
+    "params": 4169800704,
     "pipeline": "text-generation",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16"
+    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
    },
    "gguf": [
     {
-     "repo": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
-     "downloads_30d": 80833,
-     "likes": 88,
+     "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+     "downloads_30d": 328782,
+     "likes": 508,
      "params": null,
      "pipeline": "text-generation",
-     "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF",
-     "downloads_30d": 54672,
-     "likes": 9,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF"
-    },
-    {
-     "repo": "nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF",
-     "downloads_30d": 35659,
-     "likes": 235,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF"
     }
    ],
-   "ollama": {
-    "slug": "nemotron-3-nano",
-    "downloads_all_time": 1100000,
-    "shown": "1.1M",
-    "url": "https://ollama.com/library/nemotron-3-nano"
+   "ollama": null,
+   "params_b": 4.2,
+   "rank": 36
+  },
+  {
+   "id": "zai-org/GLM-4.5-Air",
+   "name": "GLM-4.5-Air",
+   "on_site": true,
+   "score_30d": 348655,
+   "base": {
+    "repo": "zai-org/GLM-4.5-Air",
+    "downloads_30d": 95437,
+    "likes": 647,
+    "params": 110468824832,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/zai-org/GLM-4.5-Air"
    },
-   "params_b": 4.0,
-   "rank": 38
+   "gguf": [
+    {
+     "repo": "unsloth/GLM-4.5-Air-GGUF",
+     "downloads_30d": 239059,
+     "likes": 190,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/unsloth/GLM-4.5-Air-GGUF"
+    },
+    {
+     "repo": "bartowski/zai-org_GLM-4.5-Air-GGUF",
+     "downloads_30d": 9363,
+     "likes": 21,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/bartowski/zai-org_GLM-4.5-Air-GGUF"
+    },
+    {
+     "repo": "ggml-org/GLM-4.5-Air-GGUF",
+     "downloads_30d": 2772,
+     "likes": 5,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/ggml-org/GLM-4.5-Air-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/GLM-4.5-Air-GGUF",
+     "downloads_30d": 2024,
+     "likes": 3,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/lmstudio-community/GLM-4.5-Air-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": 110.5,
+   "rank": 37
   },
   {
    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
    "name": "Nemotron 3.5 Super VL 120B-A12B",
    "on_site": true,
-   "score_30d": 290126,
+   "score_30d": 332869,
    "base": {
     "repo": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "downloads_30d": 76047,
-    "likes": 154,
+    "downloads_30d": 68971,
+    "likes": 158,
     "params": 124453395976,
     "pipeline": "image-text-to-text",
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
@@ -1914,15 +1853,15 @@
    "gguf": [
     {
      "repo": "unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF",
-     "downloads_30d": 37504,
-     "likes": 83,
+     "downloads_30d": 36524,
+     "likes": 82,
      "params": null,
      "pipeline": "image-text-to-text",
      "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF"
     },
     {
      "repo": "ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF",
-     "downloads_30d": 113182,
+     "downloads_30d": 143142,
      "likes": 19,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -1930,7 +1869,7 @@
     },
     {
      "repo": "lmstudio-community/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF",
-     "downloads_30d": 63393,
+     "downloads_30d": 84232,
      "likes": 4,
      "params": null,
      "pipeline": null,
@@ -1939,44 +1878,105 @@
    ],
    "ollama": null,
    "params_b": 124.5,
-   "rank": 39
+   "rank": 38
   },
   {
-   "id": "Nanbeige/Nanbeige4.3-3B",
-   "name": "Nanbeige4.3 3B",
+   "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+   "name": "Nemotron 3 Nano 30B-A3B",
    "on_site": true,
-   "score_30d": 278002,
+   "score_30d": 331449,
    "base": {
-    "repo": "Nanbeige/Nanbeige4.3-3B",
-    "downloads_30d": 23144,
-    "likes": 1763,
-    "params": 4169800704,
+    "repo": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+    "downloads_30d": 272931,
+    "likes": 836,
+    "params": 31577937344,
     "pipeline": "text-generation",
-    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
    },
    "gguf": [
     {
-     "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
-     "downloads_30d": 254858,
-     "likes": 494,
+     "repo": "ggml-org/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF",
+     "downloads_30d": 49391,
+     "likes": 6,
      "params": null,
      "pipeline": "text-generation",
-     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF"
+     "url": "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF",
+     "downloads_30d": 9127,
+     "likes": 25,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/lmstudio-community/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF"
     }
    ],
-   "ollama": null,
-   "params_b": 4.2,
+   "ollama": {
+    "slug": "nemotron-3-nano",
+    "downloads_all_time": 1200000,
+    "shown": "1.2M",
+    "url": "https://ollama.com/library/nemotron-3-nano"
+   },
+   "params_b": 31.6,
+   "rank": 39
+  },
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+   "name": "Nemotron 3 Nano 4B",
+   "on_site": true,
+   "score_30d": 282620,
+   "base": {
+    "repo": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+    "downloads_30d": 82017,
+    "likes": 143,
+    "params": 3973556832,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16"
+   },
+   "gguf": [
+    {
+     "repo": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
+     "downloads_30d": 92797,
+     "likes": 90,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF",
+     "downloads_30d": 57613,
+     "likes": 9,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+    },
+    {
+     "repo": "nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF",
+     "downloads_30d": 50193,
+     "likes": 239,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+    }
+   ],
+   "ollama": {
+    "slug": "nemotron-3-nano",
+    "downloads_all_time": 1200000,
+    "shown": "1.2M",
+    "url": "https://ollama.com/library/nemotron-3-nano"
+   },
+   "params_b": 4.0,
    "rank": 40
   },
   {
    "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
    "name": null,
    "on_site": false,
-   "score_30d": 220353,
+   "score_30d": 228120,
    "base": {
     "repo": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
-    "downloads_30d": 62750,
-    "likes": 893,
+    "downloads_30d": 68364,
+    "likes": 894,
     "params": 8030261248,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
@@ -1984,7 +1984,7 @@
    "gguf": [
     {
      "repo": "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF",
-     "downloads_30d": 101886,
+     "downloads_30d": 103403,
      "likes": 315,
      "params": null,
      "pipeline": "text-generation",
@@ -1992,7 +1992,7 @@
     },
     {
      "repo": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
-     "downloads_30d": 46918,
+     "downloads_30d": 47485,
      "likes": 53,
      "params": null,
      "pipeline": "text-generation",
@@ -2000,7 +2000,7 @@
     },
     {
      "repo": "lmstudio-community/DeepSeek-R1-Distill-Llama-8B-GGUF",
-     "downloads_30d": 8799,
+     "downloads_30d": 8868,
      "likes": 48,
      "params": null,
      "pipeline": "text-generation",
@@ -2009,73 +2009,22 @@
    ],
    "ollama": {
     "slug": "deepseek-r1",
-    "downloads_all_time": 96100000,
-    "shown": "96.1M",
+    "downloads_all_time": 96300000,
+    "shown": "96.3M",
     "url": "https://ollama.com/library/deepseek-r1"
    },
    "params_b": 8.0,
    "rank": 41
   },
   {
-   "id": "RecursiveSI/flint",
-   "name": "Flint 40B-A2.5B",
-   "on_site": true,
-   "score_30d": 183333,
-   "base": {
-    "repo": "RecursiveSI/flint",
-    "downloads_30d": 19803,
-    "likes": 1261,
-    "params": 39785287456,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/RecursiveSI/flint"
-   },
-   "gguf": [
-    {
-     "repo": "unsloth/flint-GGUF",
-     "downloads_30d": 88424,
-     "likes": 370,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/unsloth/flint-GGUF"
-    },
-    {
-     "repo": "bartowski/RecursiveSI_flint-GGUF",
-     "downloads_30d": 7890,
-     "likes": 7,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/bartowski/RecursiveSI_flint-GGUF"
-    },
-    {
-     "repo": "ggml-org/Flint-GGUF",
-     "downloads_30d": 10846,
-     "likes": 8,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/ggml-org/Flint-GGUF"
-    },
-    {
-     "repo": "lmstudio-community/flint-GGUF",
-     "downloads_30d": 56370,
-     "likes": 10,
-     "params": null,
-     "pipeline": null,
-     "url": "https://huggingface.co/lmstudio-community/flint-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 39.8,
-   "rank": 42
-  },
-  {
    "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
    "name": null,
    "on_site": false,
-   "score_30d": 176702,
+   "score_30d": 178911,
    "base": {
     "repo": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
-    "downloads_30d": 14533,
-    "likes": 815,
+    "downloads_30d": 14324,
+    "likes": 816,
     "params": 70553706496,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
@@ -2083,7 +2032,7 @@
    "gguf": [
     {
      "repo": "unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF",
-     "downloads_30d": 48816,
+     "downloads_30d": 53512,
      "likes": 124,
      "params": null,
      "pipeline": "text-generation",
@@ -2091,7 +2040,7 @@
     },
     {
      "repo": "bartowski/DeepSeek-R1-Distill-Llama-70B-GGUF",
-     "downloads_30d": 110375,
+     "downloads_30d": 108358,
      "likes": 48,
      "params": null,
      "pipeline": "text-generation",
@@ -2099,7 +2048,7 @@
     },
     {
      "repo": "lmstudio-community/DeepSeek-R1-Distill-Llama-70B-GGUF",
-     "downloads_30d": 2978,
+     "downloads_30d": 2717,
      "likes": 5,
      "params": null,
      "pipeline": "text-generation",
@@ -2108,22 +2057,100 @@
    ],
    "ollama": {
     "slug": "deepseek-r1",
-    "downloads_all_time": 96100000,
-    "shown": "96.1M",
+    "downloads_all_time": 96300000,
+    "shown": "96.3M",
     "url": "https://ollama.com/library/deepseek-r1"
    },
    "params_b": 70.6,
+   "rank": 42
+  },
+  {
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "name": "Nemotron-Labs Cascade-3 30B-A3B",
+   "on_site": true,
+   "score_30d": 165879,
+   "base": {
+    "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "downloads_30d": 23742,
+    "likes": 1250,
+    "params": 31577937344,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+   },
+   "gguf": [
+    {
+     "repo": "bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+     "downloads_30d": 142137,
+     "likes": 14,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": 31.6,
    "rank": 43
+  },
+  {
+   "id": "RecursiveSI/flint",
+   "name": "Flint 40B-A2.5B",
+   "on_site": true,
+   "score_30d": 158876,
+   "base": {
+    "repo": "RecursiveSI/flint",
+    "downloads_30d": 12795,
+    "likes": 1260,
+    "params": 39785287456,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/RecursiveSI/flint"
+   },
+   "gguf": [
+    {
+     "repo": "unsloth/flint-GGUF",
+     "downloads_30d": 67668,
+     "likes": 368,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/unsloth/flint-GGUF"
+    },
+    {
+     "repo": "bartowski/RecursiveSI_flint-GGUF",
+     "downloads_30d": 7522,
+     "likes": 7,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/bartowski/RecursiveSI_flint-GGUF"
+    },
+    {
+     "repo": "ggml-org/Flint-GGUF",
+     "downloads_30d": 9740,
+     "likes": 8,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/ggml-org/Flint-GGUF"
+    },
+    {
+     "repo": "lmstudio-community/flint-GGUF",
+     "downloads_30d": 61151,
+     "likes": 10,
+     "params": null,
+     "pipeline": null,
+     "url": "https://huggingface.co/lmstudio-community/flint-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": 39.8,
+   "rank": 44
   },
   {
    "id": "inclusionAI/Ling-3.2-air",
    "name": "Ling-3.2-air 124B-A5.5B",
    "on_site": true,
-   "score_30d": 168975,
+   "score_30d": 93435,
    "base": {
     "repo": "inclusionAI/Ling-3.2-air",
-    "downloads_30d": 10228,
-    "likes": 314,
+    "downloads_30d": 9421,
+    "likes": 321,
     "params": 127920654544,
     "pipeline": null,
     "url": "https://huggingface.co/inclusionAI/Ling-3.2-air"
@@ -2131,7 +2158,7 @@
    "gguf": [
     {
      "repo": "bartowski/Ling-3.2-air-GGUF",
-     "downloads_30d": 158747,
+     "downloads_30d": 84014,
      "likes": 28,
      "params": null,
      "pipeline": "image-text-to-text",
@@ -2140,71 +2167,17 @@
    ],
    "ollama": null,
    "params_b": 127.9,
-   "rank": 44
-  },
-  {
-   "id": "Kwaipilot/KAT-Coder-V2.5-Dev",
-   "name": null,
-   "on_site": false,
-   "score_30d": 137408,
-   "base": {
-    "repo": "Kwaipilot/KAT-Coder-V2.5-Dev",
-    "downloads_30d": 89261,
-    "likes": 650,
-    "params": 34660610688,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev"
-   },
-   "gguf": [
-    {
-     "repo": "bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF",
-     "downloads_30d": 48147,
-     "likes": 150,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 34.7,
    "rank": 45
-  },
-  {
-   "id": "thinkingmachines/Inkling-Small",
-   "name": null,
-   "on_site": false,
-   "score_30d": 128882,
-   "base": {
-    "repo": "thinkingmachines/Inkling-Small",
-    "downloads_30d": 105900,
-    "likes": 427,
-    "params": 265956439090,
-    "pipeline": "image-text-to-text",
-    "url": "https://huggingface.co/thinkingmachines/Inkling-Small"
-   },
-   "gguf": [
-    {
-     "repo": "unsloth/Inkling-Small-GGUF",
-     "downloads_30d": 22982,
-     "likes": 95,
-     "params": null,
-     "pipeline": "image-text-to-text",
-     "url": "https://huggingface.co/unsloth/Inkling-Small-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 266.0,
-   "rank": 46
   },
   {
    "id": "Nanbeige/Nanbeige4.3-33B",
    "name": "Nanbeige4.3 33B",
    "on_site": true,
-   "score_30d": 101914,
+   "score_30d": 89730,
    "base": {
     "repo": "Nanbeige/Nanbeige4.3-33B",
-    "downloads_30d": 12264,
-    "likes": 1036,
+    "downloads_30d": 10779,
+    "likes": 1035,
     "params": 33118977024,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B"
@@ -2212,7 +2185,7 @@
    "gguf": [
     {
      "repo": "bartowski/Nanbeige_Nanbeige4.3-33B-GGUF",
-     "downloads_30d": 89650,
+     "downloads_30d": 78951,
      "likes": 35,
      "params": null,
      "pipeline": "text-generation",
@@ -2221,17 +2194,71 @@
    ],
    "ollama": null,
    "params_b": 33.1,
+   "rank": 46
+  },
+  {
+   "id": "Kwaipilot/KAT-Coder-V2.5-Dev",
+   "name": null,
+   "on_site": false,
+   "score_30d": 82007,
+   "base": {
+    "repo": "Kwaipilot/KAT-Coder-V2.5-Dev",
+    "downloads_30d": 28281,
+    "likes": 648,
+    "params": 34660610688,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev"
+   },
+   "gguf": [
+    {
+     "repo": "bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF",
+     "downloads_30d": 53726,
+     "likes": 150,
+     "params": null,
+     "pipeline": "text-generation",
+     "url": "https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": 34.7,
    "rank": 47
+  },
+  {
+   "id": "thinkingmachines/Inkling-Small",
+   "name": null,
+   "on_site": false,
+   "score_30d": 68935,
+   "base": {
+    "repo": "thinkingmachines/Inkling-Small",
+    "downloads_30d": 50064,
+    "likes": 427,
+    "params": 265956439090,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-Small"
+   },
+   "gguf": [
+    {
+     "repo": "unsloth/Inkling-Small-GGUF",
+     "downloads_30d": 18871,
+     "likes": 94,
+     "params": null,
+     "pipeline": "image-text-to-text",
+     "url": "https://huggingface.co/unsloth/Inkling-Small-GGUF"
+    }
+   ],
+   "ollama": null,
+   "params_b": 266.0,
+   "rank": 48
   },
   {
    "id": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
    "name": "Mellum2.1 12B-A2.5B Instruct",
    "on_site": true,
-   "score_30d": 57296,
+   "score_30d": 48447,
    "base": {
     "repo": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
-    "downloads_30d": 2234,
-    "likes": 24,
+    "downloads_30d": 2809,
+    "likes": 26,
     "params": 12149923072,
     "pipeline": "text-generation",
     "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct"
@@ -2239,7 +2266,7 @@
    "gguf": [
     {
      "repo": "bartowski/Mellum2.1-12B-A2.5B-Instruct-GGUF",
-     "downloads_30d": 10244,
+     "downloads_30d": 8490,
      "likes": 3,
      "params": null,
      "pipeline": "text-generation",
@@ -2247,8 +2274,8 @@
     },
     {
      "repo": "JetBrains/Mellum2.1-12B-A2.5B-Instruct-GGUF",
-     "downloads_30d": 44818,
-     "likes": 19,
+     "downloads_30d": 37148,
+     "likes": 20,
      "params": null,
      "pipeline": "text-generation",
      "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct-GGUF"
@@ -2256,16 +2283,16 @@
    ],
    "ollama": null,
    "params_b": 12.1,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": "poolside/Laguna-XS-2.1",
    "name": "Laguna XS 2.1",
    "on_site": true,
-   "score_30d": 31326,
+   "score_30d": 29815,
    "base": {
     "repo": "poolside/Laguna-XS-2.1",
-    "downloads_30d": 11916,
+    "downloads_30d": 10095,
     "likes": 277,
     "params": 33442617088,
     "pipeline": "text-generation",
@@ -2274,7 +2301,7 @@
    "gguf": [
     {
      "repo": "bartowski/Laguna-XS-2.1-GGUF",
-     "downloads_30d": 6388,
+     "downloads_30d": 6094,
      "likes": 22,
      "params": null,
      "pipeline": "text-generation",
@@ -2282,7 +2309,7 @@
     },
     {
      "repo": "ggml-org/Laguna-XS-2.1-GGUF",
-     "downloads_30d": 1595,
+     "downloads_30d": 1746,
      "likes": 5,
      "params": null,
      "pipeline": "text-generation",
@@ -2290,7 +2317,7 @@
     },
     {
      "repo": "lmstudio-community/Laguna-XS-2.1-GGUF",
-     "downloads_30d": 2092,
+     "downloads_30d": 1779,
      "likes": 5,
      "params": null,
      "pipeline": null,
@@ -2298,7 +2325,7 @@
     },
     {
      "repo": "poolside/Laguna-XS-2.1-GGUF",
-     "downloads_30d": 9335,
+     "downloads_30d": 10101,
      "likes": 103,
      "params": null,
      "pipeline": "text-generation",
@@ -2307,44 +2334,17 @@
    ],
    "ollama": null,
    "params_b": 33.4,
-   "rank": 49
-  },
-  {
-   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "name": "Nemotron-Labs Cascade-3 30B-A3B",
-   "on_site": true,
-   "score_30d": 7907,
-   "base": {
-    "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "downloads_30d": 7907,
-    "likes": 646,
-    "params": 31577937344,
-    "pipeline": "text-generation",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-   },
-   "gguf": [
-    {
-     "repo": "bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
-     "downloads_30d": 0,
-     "likes": 0,
-     "params": null,
-     "pipeline": "text-generation",
-     "url": "https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF"
-    }
-   ],
-   "ollama": null,
-   "params_b": 31.6,
    "rank": 50
   },
   {
    "id": "ricursiveAI/Ripple-65B-Preview",
    "name": "Ripple 65B Preview",
    "on_site": true,
-   "score_30d": 6959,
+   "score_30d": 6599,
    "base": {
     "repo": "ricursiveAI/Ripple-65B-Preview",
-    "downloads_30d": 6959,
-    "likes": 574,
+    "downloads_30d": 6599,
+    "likes": 573,
     "params": 64782689360,
     "pipeline": null,
     "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"

@@ -1,16 +1,16 @@
 {
- "rows_total": 10501,
- "dropped_dup_of_scoreboard": 425,
+ "rows_total": 10511,
+ "dropped_dup_of_scoreboard": 429,
  "dropped_author_flagged_invalid": 2,
  "dropped_nonpositive": 0,
  "counts_by_source_raw": {
   "discussion-15013-scoreboard-tables": 112,
-  "discussion-15013-comments": 1414,
+  "discussion-15013-comments": 1416,
   "discussion-4167-scoreboard-tables": 108,
   "discussion-4167-comments": 259,
   "discussion-15021-scoreboard-tables": 46,
   "discussion-15021-comments": 457,
-  "discussion-10879-scoreboard-tables": 236,
+  "discussion-10879-scoreboard-tables": 240,
   "discussion-10879-comments": 1508,
   "discussion-16578-body": 0,
   "discussion-16578-comments": 318,
@@ -34,14 +34,14 @@
  },
  "counts_by_source_final": {
   "llamacpp-discussion-15013-scoreboard": 112,
-  "llamacpp-discussion-15013-comments": 1311,
+  "llamacpp-discussion-15013-comments": 1313,
   "llamacpp-discussion-4167-summary": 96,
   "llamacpp-discussion-4167-m2ultra-history": 12,
   "llamacpp-discussion-4167-comments": 172,
   "llamacpp-discussion-15021-scoreboard": 46,
   "llamacpp-discussion-15021-comments": 418,
-  "llamacpp-discussion-10879-scoreboard": 236,
-  "llamacpp-discussion-10879-comments": 1310,
+  "llamacpp-discussion-10879-scoreboard": 240,
+  "llamacpp-discussion-10879-comments": 1306,
   "llamacpp-discussion-16578-comments": 318,
   "llamacpp-discussion-23659-body": 28,
   "llamacpp-benches-dgx-spark": 138,
@@ -61,10 +61,10 @@
  "notes": {
   "discussion-15013": {
    "title": "Performance of llama.cpp on Nvidia CUDA",
-   "comments_total": 246,
+   "comments_total": 249,
    "replies_included_in_comment_list": 107,
-   "top_level": 139,
-   "comments_with_bench_tables": 144
+   "top_level": 142,
+   "comments_with_bench_tables": 145
   },
   "discussion-4167": {
    "title": "Performance of llama.cpp on Apple Silicon M-series",
@@ -142,18 +142,18 @@
    "license": "CC-BY-4.0"
   }
  },
- "rows_with_hw_id": 2559,
- "rows_device_unknown": 763,
- "generated": "2026-12-21 09:26 MST",
+ "rows_with_hw_id": 2560,
+ "rows_device_unknown": 761,
+ "generated": "2026-12-28 09:29 MST",
  "localscore": {
-  "rows": 1833,
-  "model_page_rows": 1823,
+  "rows": 1841,
+  "model_page_rows": 1831,
   "latest_rows": 10,
-  "hw_matched": 166,
-  "retrieved": "2026-12-21"
+  "hw_matched": 167,
+  "retrieved": "2026-12-28"
  },
  "pass2": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "new_rows": 3110,
   "by_source": {
    "llamacpp-discussion-15396": 942,
@@ -337,7 +337,7 @@
    "witcheer": {
     "license": "mit",
     "url": "https://huggingface.co/datasets/witcheer/rtx-5090-benchmarks",
-    "hf_last_modified": "2026-12-21",
+    "hf_last_modified": "2026-12-28",
     "rows": 198
    },
    "iblessi": {
@@ -349,7 +349,7 @@
    "steven": {
     "license": "cc-by-4.0",
     "url": "https://huggingface.co/datasets/steven0226/speculative-decoding-bench-rtx4090",
-    "hf_last_modified": "2026-11-26",
+    "hf_last_modified": "2026-12-22",
     "rows": 5
    },
    "mlx_apple": {

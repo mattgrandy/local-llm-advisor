@@ -374,9 +374,10 @@
   "non_llama2_rows": 110
  },
  "rtx-5060ti-16": {
-  "rows": 57,
+  "rows": 58,
   "sources": [
    "llamacpp-discussion-15013-scoreboard",
+   "localscore-latest-runs",
    "localscore-model-pages",
    "own-measurement"
   ],
@@ -394,7 +395,7 @@
    "Qwen3.6 35B-A3B",
    "gpt-oss 20B"
   ],
-  "non_llama2_rows": 55
+  "non_llama2_rows": 56
  },
  "rtx-5070": {
   "rows": 43,
